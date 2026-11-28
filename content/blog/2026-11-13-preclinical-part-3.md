@@ -1,6 +1,6 @@
 +++
 title = "Preclinical Research, Part 3: Quality, Governance, and Reusable Knowledge"
-date = 2026-11-16T11:00:00
+date = 2026-11-13T11:00:00
 description = "How study records, scientific appraisal, and accountable stewardship keep preclinical evidence useful as methods and decisions change."
 +++
 

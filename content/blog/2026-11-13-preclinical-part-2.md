@@ -1,6 +1,6 @@
 +++
 title = "Preclinical Research, Part 2: Exposure, Safety, and Translation"
-date = 2026-11-16T10:00:00
+date = 2026-11-13T10:00:00
 description = "How material identity, achieved exposure, safety findings, and model relevance shape a defensible decision to enter clinical development."
 +++
 
