@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1" name="viewport" />
+  <meta content="#ffffff" name="theme-color" />
+  <meta content="#da532c" name="msapplication-TileColor" />
+
+  <link rel="icon" type="image/jpeg" href="/images/psi.jpg?v=2">
+
+  <style>
+    .content img {
+        max-height: 500px;
+        width: auto;
+        display: block;
+        margin: 2rem auto;
+        border-radius: 8px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    
+    /* Small style for the navbar avatar */
+    .nav-avatar {
+        border-radius: 50%;
+        width: 32px;
+        height: 32px;
+        margin-right: 10px;
+        vertical-align: middle;
+    }
+
+    /* Fix for overflowing Markdown tables */
+    .content table {
+        display: block;
+        width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch; /* Smooth scrolling on mobile */
+    }
+  </style>
+
+  
+  
+  
+  
+  
+
+  
+
+  
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1.9.1/css/academicons.min.css" integrity="sha384-FIue+PI4SsI9XfHCz8dBLg33b0c1fMJgNU3X//L26FYbGnlSEfWmNT7zgWc2N9b6" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css" integrity="sha256-AbA177XfpSnFEvgpYu1jMygiLabzPCJCRIBtR5jGc0k=" crossorigin="anonymous">
+  <link href="https://darianharrison.github.io/deep-thought.css" rel="stylesheet" />
+  
+  
+
+  <title>
+    
+Darian Harrison | Organ and Body-on-a-Chip systems - Part 3: What can an engineered tissue do?
+
+  </title>
+
+  
+  
+  
+
+  
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.15.1/dist/katex.min.css" integrity="sha384-R4558gYOUz8mP9YWpZJjofhk+zx0AS11p36HnD2ZKj/6JR5z27gSSULCNHIRReVs" crossorigin="anonymous">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.15.1/dist/katex.min.js" integrity="sha384-z1fJDqw8ZApjGO3/unPWUPsIymfsJmyrDVWC8Tv/a1HeOtGmkwNd/7xUS0Xcnvsx" crossorigin="anonymous"></script>
+
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.15.1/dist/contrib/mathtex-script-type.min.js" integrity="sha384-jiBVvJ8NGGj5n7kJaiWwWp9AjC+Yh8rhZY3GtAX8yU28azcLgoRo4oukO87g7zDT" crossorigin="anonymous"></script>
+  
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.15.1/dist/contrib/auto-render.min.js" integrity="sha384-+XBljXPPiv+OzfbB3cVmLHf4hdUFHlWNZN5spNQ7rmHTXpd7WvJum6fIACpNNfIR" crossorigin="anonymous"></script>
+  
+  
+</head>
+
+<body class="has-background-white">
+  <nav aria-label="section navigation" class="navbar is-light" role="navigation">
+    <div class="container">
+      <div class="navbar-brand">
+        <a class="navbar-item is-size-5 has-text-weight-bold" href="https:&#x2F;&#x2F;darianharrison.github.io">
+            <img src="/images/darian-harrison.jpeg" alt="Avatar" class="nav-avatar">
+            Darian Harrison
+        </a>
+        <a aria-expanded="false" aria-label="menu" class="navbar-burger burger" data-target="navMenu" role="button">
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </a>
+      </div>
+      <div class="navbar-menu" id="navMenu">
+        <div class="navbar-end has-text-centered">
+          
+            
+                <a class="navbar-item has-text-weight-semibold" href="&#x2F;">
+                Home
+                </a>
+            
+          
+          <a class="navbar-item" id="nav-search" title="Search" data-target="#search-modal">
+            <span class="icon">
+              <i class="fas fa-search"></i>
+            </span>
+          </a>
+          <a class="navbar-item" id="dark-mode" title="Switch to dark theme">
+            <span class="icon">
+              <i class="fas fa-adjust"></i>
+            </span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  
+  
+
+  
+<section class="section">
+  <div class="container">
+    <div class="columns">
+      <div class="column is-8 is-offset-2">
+        <article class="box">
+          <h1 class="title">
+            Organ and Body-on-a-Chip systems - Part 3: What can an engineered tissue do?
+          </h1>
+          <p class="subtitle">An atlas of force, signaling and development, from a change in hormone secretion to the evidence needed for feedback.</p>
+          <div class="columns is-multiline is-gapless">
+            <div class="column is-8">
+              
+<span class="icon-text has-text-grey">
+  <span class="icon">
+    <i class="fas fa-user"></i>
+  </span>
+  <span>Darian Harrison published on</span>
+  <span class="icon">
+    <i class="far fa-calendar-alt"></i>
+  </span>
+  <span><time datetime="2026-11-27T03:00:00">November 27, 2026</time></span>
+</span>
+
+            </div>
+            <div class="column is-4 has-text-right-desktop">
+              
+<span class="icon-text has-text-grey">
+  <span class="icon">
+    <i class="far fa-clock"></i>
+  </span>
+  <span>29 min,</span>
+  <span class="icon">
+    <i class="fas fa-pencil-alt"></i>
+  </span>
+  <span>5770 words</span>
+</span>
+
+            </div>
+            <div class="column">
+              
+            </div>
+            <div class="column has-text-right-desktop">
+              
+            </div>
+          </div>
+          <div class="content mt-2">
+            <p><em>Organ and Body-on-a-Chip systems · Part 3 of 5</em></p>
+<p><a href="/blog/mps-part-1">1. Reading a study</a> · <a href="/blog/mps-part-2">2. Organ interfaces</a> · <strong>3. Tissue function</strong> · <a href="/blog/mps-part-4">4. Linked systems</a> · <a href="/blog/mps-part-5">5. Development decisions</a></p>
+<p>The parathyroid gland senses calcium in blood. When calcium falls, an increase in parathyroid hormone (PTH) can act through bone and kidney to help restore it. Lee and colleagues made the first half of that relationship visible in a chip. They changed calcium in a vessel channel beside parathyroid organoids and measured PTH in the collected medium. Who restored the normal-calcium medium later? The investigators did. That detail tells us exactly where the experiment ends and the physiological feedback loop begins. (<a href="https://darianharrison.github.io/blog/mps-part-3/#ref-1">1</a>)</p>
+<h2 id="a-calcium-sensitive-tissue">A calcium-sensitive tissue</h2>
+<p>Lee and colleagues started with human tonsil-derived mesenchymal stem cells. In the <strong>separate two-dimensional assay</strong>, medium from differentiated cells contained 11.4 ± 0.8 pg/mL PTH, compared with 6.0 ± 0.6 pg/mL in medium from the undifferentiated cells. Those values belong to Fig. 2f. For the <strong>chip assay</strong> in Fig. 4f, the group placed organoids beside an endothelial channel, supplied three calcium chloride concentrations, and assayed PTH in medium collected at 48-hour exchanges. (<a href="https://darianharrison.github.io/blog/mps-part-3/#ref-1">1</a>)</p>
+<table><thead><tr><th>Vessel-channel condition</th><th style="text-align: right">Initial PTH (pg/mL)</th><th style="text-align: right">Day 2 versus own initial concentration</th><th style="text-align: right">Day 4 versus own initial concentration</th></tr></thead><tbody>
+<tr><td>Low, 0.3 mM CaCl₂</td><td style="text-align: right">22.7 ± 0.91</td><td style="text-align: right">+11.6 ± 5.5%</td><td style="text-align: right">+12.2 ± 5.2%</td></tr>
+<tr><td>Normal, 1.8 mM CaCl₂</td><td style="text-align: right">25.2 ± 0.28</td><td style="text-align: right">+6.6 ± 7.1%</td><td style="text-align: right">−1.5 ± 8.9%</td></tr>
+<tr><td>High, 3.3 mM CaCl₂</td><td style="text-align: right">25.1 ± 0.35</td><td style="text-align: right">+5.0 ± 1.4%</td><td style="text-align: right">−2.6 ± 3.1%</td></tr>
+</tbody></table>
+<p><em>Chip values are from Fig. 4(f) and the accompanying results. The paper leaves the spread statistic unspecified.</em> (<a href="https://darianharrison.github.io/blog/mps-part-3/#ref-1">1</a>)</p>
+<p>The low-calcium condition showed the largest relative rise on days 2 and 4. By the last plotted point the normal condition was below the high condition, so the ordering across all three arms did not persist. The protocol specifies investigator replacement with normal-calcium medium at the day-6 exchange. The early samples support a calcium-sensitive PTH response under the imposed conditions. The readout integrates PTH accumulation across each collection interval. (<a href="https://darianharrison.github.io/blog/mps-part-3/#ref-1">1</a>)</p>
+<p>An <strong>open-loop</strong> challenge lets the investigator set the input. <strong>One-way signaling</strong> carries an effect from a source to a recipient. For <strong>feedback</strong>, something the downstream tissue does must change a later input to the upstream tissue. Here, the decisive evidence would be a change in ionized calcium returning to the organoids and a consequent change in their next PTH output, compared with a condition that holds the return fixed. Recirculating liquid alone would establish only a physical return path. (<a href="https://darianharrison.github.io/blog/mps-part-3/#ref-1">1</a>)</p>
+<p><img src="/images/2026-11-27-mps-part-3.png" alt="Three panels show a calcium challenge and PTH response, pacing and cardiac force, and vaccine-induced binding IgG in pooled day-9 inlet and outlet reservoir medium." /></p>
+<p><strong>Figure 1. Measuring a response and testing for feedback.</strong> Lee’s organoids responded to imposed calcium. The return of biologically altered calcium and its effect on later hormone secretion are proposed measurements. The heart and lymphoid panels show two other measured outputs, transducer force and binding antibody in pooled day-9 reservoir medium. (<a href="https://darianharrison.github.io/blog/mps-part-3/#ref-1">1</a>, <a href="https://darianharrison.github.io/blog/mps-part-3/#ref-2">2</a>, <a href="https://darianharrison.github.io/blog/mps-part-3/#ref-3">3</a>)</p>
+<details>
+<summary>Full figure description</summary>
+<p><strong>A · Parathyroid.</strong> The vessel channel received one of three calcium chloride concentrations. Medium collected at 48-hour exchanges supplied the PTH assay. The low-calcium arm had the largest relative rise on days 2 and 4. The 11.4 and 6.0 pg/mL values come from a separate two-dimensional cell experiment.</p>
+<p><strong>The proposed return test.</strong> Measure ionized calcium on both sides of a PTH-responsive tissue and again as medium returns to the organoids. Compare later PTH output when returning calcium can change and when it is held fixed. Lee and colleagues did not measure this return.</p>
+<p><strong>B · Engineered heart tissue.</strong> Electrical test pacing over 1–6 Hz was applied at controlled tissue length. A transducer measured force. Flexible posts had served a separate role during conditioning.</p>
+<p><strong>C · Lymphoid follicle.</strong> Human B and T cells with autologous dendritic cells were challenged with seasonal influenza vaccine. On day 9, investigators pooled medium from the inlet and outlet reservoirs and assayed IgG that bound hemagglutinin. This is an accumulated binding-antibody readout.</p>
+</details>
+<h2 id="find-a-measurement">Find a measurement</h2>
+<table><thead><tr><th>Tissue or process</th><th>What the instrument can tell you</th><th>A question the next measurement can answer</th></tr></thead><tbody>
+<tr><td><a href="https://darianharrison.github.io/blog/mps-part-3/#cardiac-system">Heart</a></td><td>Force at a controlled length and test-pacing frequency.</td><td>Does a chamber eject fluid against a pressure load? (<a href="https://darianharrison.github.io/blog/mps-part-3/#ref-2">2</a>, <a href="https://darianharrison.github.io/blog/mps-part-3/#ref-4">4</a>)</td></tr>
+<tr><td><a href="https://darianharrison.github.io/blog/mps-part-3/#neural-systems-and-neurovascular-interfaces">Neural and neurovascular</a></td><td>Electrical resistance across a barrier, or propagated activity in a neural preparation.</td><td>Which cells form the barrier, or where did the signal travel? (<a href="https://darianharrison.github.io/blog/mps-part-3/#ref-5">5</a>, <a href="https://darianharrison.github.io/blog/mps-part-3/#ref-6">6</a>, <a href="https://darianharrison.github.io/blog/mps-part-3/#ref-7">7</a>)</td></tr>
+<tr><td><a href="https://darianharrison.github.io/blog/mps-part-3/#endocrine-metabolic-and-circadian-systems">Endocrine and circadian</a></td><td>Hormone concentration after a challenge, or recurring reporter activity under constant conditions.</td><td>Does a returning signal change subsequent secretion? (<a href="https://darianharrison.github.io/blog/mps-part-3/#ref-1">1</a>, <a href="https://darianharrison.github.io/blog/mps-part-3/#ref-8">8</a>, <a href="https://darianharrison.github.io/blog/mps-part-3/#ref-9">9</a>)</td></tr>
+<tr><td><a href="https://darianharrison.github.io/blog/mps-part-3/#immune-and-hematopoietic-systems">Immune and marrow</a></td><td>Antigen-binding antibody in collected medium, cell migration, or counts of maturing blood cells.</td><td>Which donors and independent preparations produced the result? (<a href="https://darianharrison.github.io/blog/mps-part-3/#ref-3">3</a>, <a href="https://darianharrison.github.io/blog/mps-part-3/#ref-10">10</a>, <a href="https://darianharrison.github.io/blog/mps-part-3/#ref-11">11</a>, <a href="https://darianharrison.github.io/blog/mps-part-3/#ref-12">12</a>)</td></tr>
+<tr><td><a href="https://darianharrison.github.io/blog/mps-part-3/#reproductive-pregnancy-and-developmental-systems">Reproduction and development</a></td><td>Hormone profiles under a programmed schedule or directional placental transfer.</td><td>Which stage, species and tissue compartments supplied the observation? (<a href="https://darianharrison.github.io/blog/mps-part-3/#ref-13">13</a>, <a href="https://darianharrison.github.io/blog/mps-part-3/#ref-14">14</a>)</td></tr>
+<tr><td><a href="https://darianharrison.github.io/blog/mps-part-3/#musculoskeletal-tissues-and-interfaces">Muscle, bone and joints</a></td><td>Force, matrix change or friction under an imposed load.</td><td>How much mechanical work or tissue remodeling followed? (<a href="https://darianharrison.github.io/blog/mps-part-3/#ref-15">15</a>, <a href="https://darianharrison.github.io/blog/mps-part-3/#ref-16">16</a>, <a href="https://darianharrison.github.io/blog/mps-part-3/#ref-17">17</a>, <a href="https://darianharrison.github.io/blog/mps-part-3/#ref-18">18</a>)</td></tr>
+</tbody></table>
+<h2 id="cardiac-system">Cardiac system</h2>
+<p>Optical tracking measures displacement. Fractional shortening divides the change in length by starting length. A tissue contracting against a stiff boundary may move less under the same force. In a post-mounted preparation, the flexible posts supply the resisting load. Calibrating their deflection against force requires post properties, geometry, and the height at which the tissue pulls. Reporting force per cross-sectional area adds a second measurement and its assumptions. (<a href="https://darianharrison.github.io/blog/mps-part-3/#ref-2">2</a>, <a href="https://darianharrison.github.io/blog/mps-part-3/#ref-19">19</a>)</p>
+<p>Ronaldson-Bouchard and colleagues assembled human induced pluripotent stem cell-derived cardiomyocytes (hiPSC-CMs) with supporting fibroblasts in fibrin between flexible pillars. They compared tissues assembled with cardiomyocytes at differentiation day 12 or 28 and used unstimulated, constant 2 Hz, and intensity-trained conditions. Intensity training ramped from 2 to 6 Hz over two weeks and returned to 2 Hz for a week. At four weeks in culture, the early/intensity group showed 2.2 µm sarcomeres, a resting potential of −70 ± 2.7 mV, and conduction velocity of 25 ± 0.9 cm/s. In a separate organ-bath assay, a force transducer measured force as test pacing rose from 1 to 6 Hz at a controlled tissue length. The early/intensity group showed a positive force–frequency relation. Sarcomere length measures structure, conduction velocity measures propagation, and the force–frequency relation measures how the loaded tissue performs at different rates. The differentiation day describes the cells’ state at assembly. (<a href="https://darianharrison.github.io/blog/mps-part-3/#ref-2">2</a>)</p>
+<p>An engineered ventricle adds a cavity and a filling and ejection cycle. Preload refers to the starting fill or stretch. Afterload is the pressure or resistance opposed during ejection. Li and colleagues followed pressure and volume through a beat in miniature human pluripotent stem cell-derived ventricular chambers. Stroke volume is the volume displaced per beat, and the area inside the pressure–volume loop gives stroke work. In the pharmacology comparison at 1 Hz, 0.1 µM digoxin increased developed pressure, stroke volume, and stroke work relative to the drug-free baseline in five chambers. A representative loop with 1 µM verapamil was smaller, with three chambers in that drug arm. These results concern chamber performance under the test conditions. Establishing a drug-induced shift in the end-systolic pressure–volume relation would require measuring the relation across loads after drug exposure. (<a href="https://darianharrison.github.io/blog/mps-part-3/#ref-4">4</a>)</p>
+<p>A useful reading order for a cardiac study is <strong>recording, load, function</strong>. A camera can resolve shortening against a given load. A transducer measures force. A chamber with measured pressure and volume can supply stroke work from the area within its pressure–volume loop. An electrical recording describes excitation and propagation with yet another set of units. When comparing a new preparation with the human heart, match the endpoint and loading conditions first. (<a href="https://darianharrison.github.io/blog/mps-part-3/#ref-2">2</a>, <a href="https://darianharrison.github.io/blog/mps-part-3/#ref-4">4</a>, <a href="https://darianharrison.github.io/blog/mps-part-3/#ref-19">19</a>)</p>
+<h2 id="neural-systems-and-neurovascular-interfaces">Neural systems and neurovascular interfaces</h2>
+<p>In a barrier assay, first establish which cells line the interface. Lu and colleagues profiled cells produced by widely used pluripotent stem cell differentiation protocols for blood–brain barrier models. Despite tight-junction characteristics, the cells had an epithelial expression profile and lacked key endothelial features. Introducing endothelial ETS transcription factors shifted lineage identity. Molecular identity and tightness therefore answer separate questions. (<a href="https://darianharrison.github.io/blog/mps-part-3/#ref-6">6</a>)</p>
+<p>Electrical resistance measures how strongly the interface opposes ionic current. In Fig. 3, Jeong and colleagues measured approximately <strong>615 ± 122 Ω at day 0</strong> and <strong>3,368 ± 441 Ω at day 4</strong> in the same Matrigel-coated <strong>rat</strong> barrier-chip configuration (reported n = 12, p &lt; 0.001). These are resistance values in ohms. The comparison establishes a rise over time in culture. It cannot isolate shear, because the two values are sampled at different times and do not represent parallel human perfused and static arms. (<a href="https://darianharrison.github.io/blog/mps-part-3/#ref-5">5</a>)</p>
+<p>Tracer assays follow the movement of a defined molecule. Sample the receiving side, record the direction, and account for tracer remaining in the donor compartment or lost to materials. A test of transporter-mediated efflux benefits from measuring both directions and including an inhibitor or other transporter-specific perturbation. The blood–cerebrospinal fluid barrier poses a different lineage question because the specialized barrier is epithelial at the choroid plexus. Secretion of cerebrospinal fluid and passage of a tracer would also call for different measurements. (<a href="https://darianharrison.github.io/blog/mps-part-3/#ref-20">20</a>, <a href="https://darianharrison.github.io/blog/mps-part-3/#ref-21">21</a>)</p>
+<p>Extracellular spikes can show firing and propagation within an electrode array. A calcium transient reports a change in intracellular calcium at the imaged site. To test a neuromuscular junction, investigators can stimulate motor neurons in a compartment separate from muscle and ask whether the muscle responds. Receptor clustering establishes structural organization, calcium imaging gives an activation readout, and a calibrated mechanical measurement is needed to quantify transmitted force. Direct muscle stimulation and interruption of synaptic transmission help locate a deficit when the muscle response changes. (<a href="https://darianharrison.github.io/blog/mps-part-3/#ref-7">7</a>)</p>
+<p>In a human retina chip, Achberger and colleagues paired stem cell-derived retinal organoids with retinal pigment epithelium. Imaging documented uptake of photoreceptor outer-segment material by the pigment epithelium. That is a local phagocytic function. A neural or sensory claim should likewise stay at the scale of the recorded cells, stimulus, and behavior. (<a href="https://darianharrison.github.io/blog/mps-part-3/#ref-22">22</a>)</p>
+<h2 id="endocrine-metabolic-and-circadian-systems">Endocrine, metabolic and circadian systems</h2>
+<p>Glucose-stimulated insulin secretion tests whether islet cells secrete insulin in response to a defined glucose change. A time-resolved sample can distinguish a rapid rise from a sustained phase if medium transit and sampling are fast enough. In Tao and colleagues’ human iPSC-derived liver–islet system, the investigators compared linked culture with individual organoids and measured glucose and insulin in the shared medium after a glucose challenge. Their trajectories describe coupled glucose handling. A plateau in insulin concentration alone cannot locate a change in secretion rate because uptake, dilution, and degradation also affect the sample. The experiment did not perturb a return path separately. (<a href="https://darianharrison.github.io/blog/mps-part-3/#ref-8">8</a>, <a href="https://darianharrison.github.io/blog/mps-part-3/#ref-23">23</a>)</p>
+<p>A thyroid follicle assay asks whether organoids make hormone as well as retain the cells and structure for doing so. Carvalho and colleagues used mouse embryonic stem cell-derived follicles in a perfused chip. They sampled thyroid hormone and gene expression during a chemical challenge. A secretion change in that preparation addresses local thyroid function. Upstream control of thyroid-stimulating hormone requires its own preparation and readout. (<a href="https://darianharrison.github.io/blog/mps-part-3/#ref-24">24</a>)</p>
+<p>Time itself can be the intervention. A daily peak under a daily stimulus may follow the imposed schedule. March and colleagues tracked a BMAL1 clock reporter in primary human hepatocytes in micropatterned coculture over four days in free-running conditions. Persistence after entrainment supported a local cellular clock. Connecting that rhythm to another organ would require an appropriately timed downstream observation. This comparison is a hepatocyte coculture, a useful adjacent model for a question often asked of chips. (<a href="https://darianharrison.github.io/blog/mps-part-3/#ref-9">9</a>)</p>
+<h2 id="immune-and-hematopoietic-systems">Immune and hematopoietic systems</h2>
+<h3 id="blood-cell-production-and-release">Blood-cell production and release</h3>
+<p>Marrow cultures can support cell production, maturation, and release into a vessel-like channel. Each requires a separate measurement. In Glaser and colleagues’ vascularized chip, human cord-blood CD34⁺ cells occupied modeled perivascular and endosteal niches. Each experiment drew its hematopoietic cells from one cord-blood donor, with 14 such donors across the study. That provenance does not establish a match to the stromal or endothelial cells. Day-10 imaging localized CD14⁺ cells around and within vessels. Day-14 sampling recovered CD45⁺ cells, including cells with a CD66b⁺CD33⁻ mature-neutrophil phenotype, from the adjacent fluidic line. The first observation locates cells. The second demonstrates egress into the sampled line. (<a href="https://darianharrison.github.io/blog/mps-part-3/#ref-10">10</a>)</p>
+<p>Chou and colleagues’ human marrow chip combined CD34⁺ progenitors, marrow stroma, and an endothelial channel. In Fig. 3(a), chips, static suspension cultures, and static gel co-cultures matured for 10–12 days before a 48-hour dose series of 5-fluorouracil (5-FU). Investigators counted total and neutrophil-lineage cells immediately afterward by flow cytometry. Cell counts declined at low-micromolar concentrations in the chip under that regimen, while the static cultures required higher concentrations. In Fig. 3(b), chips made with progenitors from six donors received 4 µM 5-FU on day 12 for two days. The day-14 endpoint was <strong>total cell count</strong> relative to untreated controls, with three or four replicates per donor. The six donors describe the origin of the progenitors. These arms support regimen- and preparation-specific hematotoxicity. (<a href="https://darianharrison.github.io/blog/mps-part-3/#ref-11">11</a>)</p>
+<p>Chou and colleagues also used CD34⁺ cells from two people with Shwachman–Diamond syndrome alongside normal stroma and endothelium. After two weeks, the disease-derived cultures produced a smaller fraction of mature CD16-high neutrophils than normal-progenitor chips. This compares maturation of disease and control progenitors in a supportive niche. It addresses a different question from changes in cell number after 5-FU. (<a href="https://darianharrison.github.io/blog/mps-part-3/#ref-11">11</a>)</p>
+<h3 id="antibody-trafficking-and-filtration">Antibody, trafficking and filtration</h3>
+<p>Goyal and colleagues built lymphoid follicles with human blood-derived B and T cells. In the vaccination arm they included autologous dendritic cells. On <strong>day 9</strong>, investigators combined medium from the <strong>inlet and outlet reservoirs</strong> of the recirculating device. Digital ELISA measured IgG that bound the vaccine hemagglutinin in this pooled sample. Fig. 5a represents eight donors, with two to six chips averaged per donor. Fig. 5d examines the separate comparison with dendritic cells omitted. The sample supports accumulated antigen-binding antibody. A secretion rate, virus neutralization or durable immunity would each require another endpoint. (<a href="https://darianharrison.github.io/blog/mps-part-3/#ref-3">3</a>)</p>
+<p>Kwee and colleagues asked where immune cells moved. Dendritic cells and T cells migrated toward an engineered stromal network more readily than toward a blank hydrogel. Teufel and colleagues started from intact tonsil-derived cell mixtures and measured antibody and B-cell differentiation after vaccination. The first preparation makes trafficking observable. The second preserves a different set of donor and tissue relationships. (<a href="https://darianharrison.github.io/blog/mps-part-3/#ref-12">12</a>, <a href="https://darianharrison.github.io/blog/mps-part-3/#ref-25">25</a>)</p>
+<p>In the thymus, epithelial identity, naïve T-cell production, and antigen-specific negative selection are distinct endpoints. An isogenic human pluripotent stem cell-derived thymic organoid expressed thymic epithelial markers including AIRE and supported T-cell and some regulatory T-cell development. That establishes aspects of epithelial differentiation and lineage output. A claim of naïve T-cell production requires a defined naïve phenotype on recovered cells and provenance linking them to input progenitors. Negative selection requires preferential loss or apoptosis of tracked developing cells recognizing a defined self antigen in the relevant HLA context, relative to an antigen-negative or noncognate comparator. The AIRE readout alone leaves that test open. (<a href="https://darianharrison.github.io/blog/mps-part-3/#ref-26">26</a>)</p>
+<p>Spleen models can test blood filtration mechanically. In Qiang and colleagues’ microfluidic slit device, human sickle-cell red blood cells were retained more than AA reference cells under both oxygen conditions, with a larger contrast under hypoxia. Retention tests passage through the constriction under the imposed oxygen level. Engulfment by macrophages was studied in a separate assay. (<a href="https://darianharrison.github.io/blog/mps-part-3/#ref-27">27</a>)</p>
+<h2 id="reproductive-pregnancy-and-developmental-systems">Reproductive, pregnancy and developmental systems</h2>
+<h3 id="what-evatar-supplied">What EVATAR supplied</h3>
+<p>EVATAR linked a <strong>mouse ovarian explant</strong> with <strong>human fallopian tube, endometrium, ectocervix and liver</strong> in a recirculating system. Under a programmed follicle-stimulating hormone schedule and timed human chorionic gonadotropin stimulus, investigators observed estradiol and progesterone peaks in the acceptor medium. Ovarian-only and two-tissue configurations supplied comparisons for selected measurements. The apparatus supplied the timing signal normally associated with other endocrine organs. As a result, the platform exposed downstream tissues to a cycle with known timing and mixed species provenance. (<a href="https://darianharrison.github.io/blog/mps-part-3/#ref-13">13</a>)</p>
+<p>In ectocervix under the same imposed schedule, progesterone receptor staining was prominent at day 0 and undetectable at day 14. Sampling at two phases does not isolate the effect of one hormone. Liver cultures showed human albumin output over 28 days. A separate Quintet arm prolonged hCG and added 25 ng/mL prolactin during the luteal interval, with higher sampled progesterone and preserved corpus luteum structure relative to the standard cycling condition. That result concerns a pregnancy-like endocrine stimulus in a mouse ovary. The cycle and prolonged-stimulus arms both depended on external timing, with hypothalamic and pituitary feedback outside the preparation. (<a href="https://darianharrison.github.io/blog/mps-part-3/#ref-13">13</a>)</p>
+<h3 id="placental-exchange-and-fetal-membranes">Placental exchange and fetal membranes</h3>
+<p>Placental drug transport is a directional question. In Blundell and colleagues’ chip, a human BeWo trophoblast cell layer and primary human placental vascular endothelium separated maternal and fetal channels. Glyburide sampling and inhibition of the breast cancer resistance protein (BCRP) tested maternal-directed efflux in that barrier. The assay establishes transporter-dependent handling for the sampled compound in that preparation. (<a href="https://darianharrison.github.io/blog/mps-part-3/#ref-14">14</a>) In a separate study, Mosavati and colleagues supplied glucose to the maternal channel and measured transfer toward the fetal channel in a trophoblast–endothelial model. The two assays use different substrates and directions. The channel names describe sides of the interface. Extrapolating to a gestational stage requires matching the underlying cells and their state to that stage. (<a href="https://darianharrison.github.io/blog/mps-part-3/#ref-28">28</a>)</p>
+<p>In the fetal membranes, a cytokine in a stimulated decidual compartment, a change on the fetal side and a measurement of progesterone can come from different experiments. Safarzadeh and colleagues used a seven-population model to study intercompartmental responses. Richardson and colleagues’ 24-hour progesterone measurement came from a separate two-chamber preparation with primary maternal immune cells. The tissue sources and location of the hormone sample set the limits on any physiological interpretation. (<a href="https://darianharrison.github.io/blog/mps-part-3/#ref-29">29</a>, <a href="https://darianharrison.github.io/blog/mps-part-3/#ref-30">30</a>)</p>
+<h3 id="germ-cell-maturation-and-mammary-secretion">Germ-cell maturation and mammary secretion</h3>
+<p>Komeya and colleagues cultured neonatal mouse testis tissue in a microfluidic device and followed germ-cell development. They tested sperm function by microinsemination, obtaining offspring. That functional endpoint extends beyond identifying spermatids or sperm morphologically. The preparation tests ex vivo maturation in mouse tissue. (<a href="https://darianharrison.github.io/blog/mps-part-3/#ref-31">31</a>)</p>
+<p>Three mammary experiments illustrate how the measured endpoint changes the claim. In <strong>mouse mammary organoids</strong>, Sumbal and colleagues detected increased β-casein, luminal lipids and local contractions under lactation-promoting conditions. In <strong>human mammary epithelium on a chip</strong>, Hasenauer and colleagues reported layers with tight junctions and lactation-associated markers on a perfusable collagen scaffold. Structural organization establishes where a secretory surface could operate. (<a href="https://darianharrison.github.io/blog/mps-part-3/#ref-32">32</a>, <a href="https://darianharrison.github.io/blog/mps-part-3/#ref-33">33</a>)</p>
+<p>Lin and colleagues took the next step with a different preparation. They used primary human mammary epithelial cells for secretome analysis, collected medium from the central channel outlet after five days of stimulation, and compared the detected proteins with human milk. The two samples shared 80 identified proteins. That is direct evidence for selected milk-associated components in a collected sample. It leaves open the ejected volume and full nutritional composition of milk from a gland. (<a href="https://darianharrison.github.io/blog/mps-part-3/#ref-34">34</a>)</p>
+<h2 id="musculoskeletal-tissues-and-interfaces">Musculoskeletal tissues and interfaces</h2>
+<h3 id="muscle-force-and-donor-comparisons">Muscle force and donor comparisons</h3>
+<p>A single electrical pulse elicits a twitch. Repeated pulses can fuse into tetanus. The preparation’s length and loading determine how to interpret peak force. A fatigue assay follows force across repeated trains, while relaxation kinetics track force after excitation ends. Video displacement and calcium transients can inform those comparisons, but each needs calibration or an independent mechanical readout to establish force. (<a href="https://darianharrison.github.io/blog/mps-part-3/#ref-7">7</a>, <a href="https://darianharrison.github.io/blog/mps-part-3/#ref-15">15</a>)</p>
+<p>Khodabukus and colleagues measured twitch and tetanic force in primary human myobundles at <strong>112% of resting length</strong>, using a single pulse or a <strong>1-second, 20 Hz</strong> train. After seven days, tetanic specific force fell <strong>85% at 100 nM cerivastatin</strong>, <strong>36% at 10 nM cerivastatin</strong>, and <strong>26% at 250 nM pravastatin</strong>, relative to <strong>6.17 ± 0.77 mN/mm²</strong> in the drug-free control (mean ± SEM, eight bundles from two donors per comparison). Creatine kinase and lactate dehydrogenase rose with cerivastatin. At the highest pravastatin dose the force loss occurred without a significant rise in either marker. Different drug concentrations and two donor sources limit the comparison’s reach. Force normalized by cross section measures mechanical performance, and the sampled enzymes provide separate injury readouts. (<a href="https://darianharrison.github.io/blog/mps-part-3/#ref-15">15</a>)</p>
+<p>In an age-stratified study, biopsy-derived bundles from five younger active men aged 21–40 and five older sedentary men aged 65–90 showed different video displacement during electrical stimulation. Donor age and habitual activity changed together. The camera assay establishes motion in the tested cultures. An age-only force comparison would need independent measurement of force and a design that accounts for activity. (<a href="https://darianharrison.github.io/blog/mps-part-3/#ref-16">16</a>)</p>
+<h3 id="bone-cartilage-tendon-and-disc">Bone, cartilage, tendon and disc</h3>
+<p>Osteocytes sense local mechanical conditions, osteoclasts resorb bone, and osteoblasts form and mineralize matrix. Kim and colleagues exposed mouse ST-2 stromal cells in a parallel-plate apparatus to <strong>1 Pa peak fluid shear</strong>. After 3,600 cycles, the RANKL-to-osteoprotegerin transcript ratio fell about <strong>60% at 1 Hz</strong> and <strong>30% at 10 Hz</strong> relative to no-flow controls. Matching cycle count gave different durations, 60 and six minutes. The paper also included a separately matched-time experiment. The transcript ratio describes a signal relevant to osteoclast development. Quantifying resorption would require a measurement of matrix loss. (<a href="https://darianharrison.github.io/blog/mps-part-3/#ref-17">17</a>)</p>
+<p>In a vascularized human osteochondral chip, Salehi and colleagues applied IL-1β to <strong>both</strong> the bone and cartilage media channels and compared that condition with untreated and drug co-treatment arms. At day 14, matrix-degrading and hypertrophy-related markers rose. An IL-1 receptor antagonist partially protected vascular network area relative to its day-7 baseline. Osteoclasts were derived from pooled donor blood cells. The bilateral challenge tests simultaneous exposure of the two niches. A directional claim would need one-sided dosing and a measurement of transfer or signaling to the receiving side. (<a href="https://darianharrison.github.io/blog/mps-part-3/#ref-35">35</a>)</p>
+<p>Joint friction needs opposed surfaces and a defined load. Waller and colleagues measured friction in excised mouse knees and, separately, tested lubrication in a cartilage contact assay. In disc and tendon cultures, the distinction is between compressive loading and tensile constraint. A change in inflammatory markers after releasing tendon tension describes that tissue under that boundary condition. Transferring the result to an entire joint requires its geometry, surfaces and load path. (<a href="https://darianharrison.github.io/blog/mps-part-3/#ref-18">18</a>, <a href="https://darianharrison.github.io/blog/mps-part-3/#ref-36">36</a>, <a href="https://darianharrison.github.io/blog/mps-part-3/#ref-37">37</a>)</p>
+<h2 id="where-does-the-tissue-s-control-end">Where does the tissue’s control end?</h2>
+<p>Record the donor or species, the state the preparation reached in culture, and the stage represented by the experiment. An older donor and a mature engineered tissue describe different attributes. Likewise, multiple aliquots from a chip improve measurement precision, while separately treated chips and independent donors support different levels of inference. Cardiac force, PTH concentration and antibody binding can each be measured well without reproducing every function of the organ. (<a href="https://darianharrison.github.io/blog/mps-part-3/#ref-1">1</a>, <a href="https://darianharrison.github.io/blog/mps-part-3/#ref-2">2</a>, <a href="https://darianharrison.github.io/blog/mps-part-3/#ref-3">3</a>, <a href="https://darianharrison.github.io/blog/mps-part-3/#ref-13">13</a>, <a href="https://darianharrison.github.io/blog/mps-part-3/#ref-15">15</a>)</p>
+<p>The harder question arises when one tissue changes another. <a href="https://darianharrison.github.io/blog/mps-part-3/P04_Linked_Organ_Chips.md">Part 4 follows the fluid connection, the comparison and the measurements that make that claim possible</a>.</p>
+<p><em>This is a selective critical review. The original literature searches were supplemented by targeted checks of primary studies, corrections and issuing-body records through 27 November 2026. Conclusions refer to the preparation, sample, comparator and use stated in each example.</em></p>
+<h2 id="references">References</h2>
+<ol>
+<li>
+<p><a id="ref-1"></a>Lee S, Jung HI, Lee J, Kim Y, Chung J, Kim HS, et al. Parathyroid-on-a-chip simulating parathyroid hormone secretion in response to calcium concentration. Lab Chip. 2024;24:3243–3251. <a href="https://doi.org/10.1039/D4LC00249K">10.1039/D4LC00249K</a></p>
+</li>
+<li>
+<p><a id="ref-2"></a>Ronaldson-Bouchard K, Ma SP, Yeager K, Chen T, Song L, Sirabella D, et al. Advanced maturation of human cardiac tissue grown from pluripotent stem cells. Nature. 2018;556(7700):239–243. <a href="https://doi.org/10.1038/s41586-018-0016-3">10.1038/s41586-018-0016-3</a></p>
+</li>
+<li>
+<p><a id="ref-3"></a>Goyal G, Prabhala P, Mahajan G, Bausk B, Gilboa T, Xie L, et al. Ectopic lymphoid follicle formation and human seasonal influenza vaccination responses recapitulated in an organ-on-a-chip. Adv Sci (Weinh). 2022;9(14):e2103241. <a href="https://doi.org/10.1002/advs.202103241">10.1002/advs.202103241</a></p>
+</li>
+<li>
+<p><a id="ref-4"></a>Li RA, Keung W, Cashman TJ, Backeris PC, Johnson BV, Bardot ES, et al. Bioengineering an electro-mechanically functional miniature ventricular heart chamber from human pluripotent stem cells. Biomaterials. 2018;163:116–127. <a href="https://doi.org/10.1016/j.biomaterials.2018.02.024">10.1016/j.biomaterials.2018.02.024</a></p>
+</li>
+<li>
+<p><a id="ref-5"></a>Jeong S, Kim S, Buonocore J, Park J, Welsh CJ, Li J, et al. A three-dimensional arrayed microfluidic blood-brain barrier model with integrated electrical sensor array. IEEE Trans Biomed Eng. 2018;65(2):431–439. <a href="https://doi.org/10.1109/TBME.2017.2773463">10.1109/TBME.2017.2773463</a></p>
+</li>
+<li>
+<p><a id="ref-6"></a>Lu TM, Houghton S, Magdeldin T, Barcia Durán JG, Minotti AP, Snead A, et al. Pluripotent stem cell-derived epithelium misidentified as brain microvascular endothelium requires ETS factors to acquire vascular fate. Proc Natl Acad Sci U S A. 2021;118(8):e2016950118. <a href="https://doi.org/10.1073/pnas.2016950118">10.1073/pnas.2016950118</a></p>
+</li>
+<li>
+<p><a id="ref-7"></a>de Jongh R, Spijkers XM, Pasteuning-Vuhman S, Vulto P, Pasterkamp RJ. Neuromuscular junction-on-a-chip: ALS disease modeling and read-out development in microfluidic devices. J Neurochem. 2021;157(3):393–412. <a href="https://doi.org/10.1111/jnc.15289">10.1111/jnc.15289</a></p>
+</li>
+<li>
+<p><a id="ref-8"></a>Tao T, Deng P, Wang Y, Zhang X, Guo Y, Chen W, et al. Microengineered multi-organoid system from hiPSCs to recapitulate human liver-islet axis in normal and type 2 diabetes. Adv Sci (Weinh). 2022;9(5):2103495. <a href="https://doi.org/10.1002/advs.202103495">10.1002/advs.202103495</a></p>
+</li>
+<li>
+<p><a id="ref-9"></a>March S, et al. Autonomous circadian rhythms in the human hepatocyte regulate hepatic drug metabolism and inflammatory responses. Science Advances, 2024. <a href="https://doi.org/10.1126/sciadv.adm9281">10.1126/sciadv.adm9281</a></p>
+</li>
+<li>
+<p><a id="ref-10"></a>Glaser DE, Curtis MB, Sariano PA, Rollins ZA, Shergill BS, Anand A, et al. Organ-on-a-chip model of vascularized human bone marrow niches. Biomaterials. 2022;280:121245. <a href="https://doi.org/10.1016/j.biomaterials.2021.121245">10.1016/j.biomaterials.2021.121245</a></p>
+</li>
+<li>
+<p><a id="ref-11"></a>Chou DB, Frismantas V, Milton Y, David R, Pop-Damkov P, Ferguson D, et al. On-chip recapitulation of clinical bone marrow toxicities and patient-specific pathophysiology. Nat Biomed Eng. 2020;4(4):394–406. <a href="https://doi.org/10.1038/s41551-019-0495-z">10.1038/s41551-019-0495-z</a></p>
+</li>
+<li>
+<p><a id="ref-12"></a>Kwee BJ, Mansouri M, Akue A, Sung KE. On-chip human lymph node stromal network for evaluating dendritic cell and T-cell trafficking. Biofabrication. 2025;17(1):015009. <a href="https://doi.org/10.1088/1758-5090/ad80ce">10.1088/1758-5090/ad80ce</a></p>
+</li>
+<li>
+<p><a id="ref-13"></a>Xiao S, Coppeta JR, Rogers HB, Isenberg BC, Zhu J, Olalekan SA, et al. A microfluidic culture model of the human reproductive tract and 28-day menstrual cycle. Nat Commun. 2017;8:14584. <a href="https://doi.org/10.1038/ncomms14584">10.1038/ncomms14584</a></p>
+</li>
+<li>
+<p><a id="ref-14"></a>Blundell C, Yi YS, Ma L, Tess ER, Farrell MJ, Georgescu A, et al. Placental drug transport-on-a-chip: a microengineered in vitro model of transporter-mediated drug efflux in the human placental barrier. Adv Healthc Mater. 2018;7(2):e1700786. <a href="https://doi.org/10.1002/adhm.201700786">10.1002/adhm.201700786</a></p>
+</li>
+<li>
+<p><a id="ref-15"></a>Khodabukus A, Kaza A, Wang J, Prabhu N, Goldstein R, Vaidya VS, et al. Tissue-engineered human myobundle system as a platform for evaluation of skeletal muscle injury biomarkers. Toxicol Sci. 2020;176(1):124–136. <a href="https://doi.org/10.1093/toxsci/kfaa049">10.1093/toxsci/kfaa049</a></p>
+</li>
+<li>
+<p><a id="ref-16"></a>Giza S, Mojica-Santiago JA, Parafati M, Malany LK, Platt D, Schmidt CE, et al. Microphysiological system for studying contractile differences in young, active, and old, sedentary adult derived skeletal muscle cells. Aging Cell. 2022;21(7):e13650. <a href="https://doi.org/10.1111/acel.13650">10.1111/acel.13650</a></p>
+</li>
+<li>
+<p><a id="ref-17"></a>Kim CH, Kim KH, Jacobs CR. Effects of high frequency loading on RANKL and OPG mRNA expression in ST-2 murine stromal cells. BMC Musculoskelet Disord. 2009;10:109. <a href="https://doi.org/10.1186/1471-2474-10-109">10.1186/1471-2474-10-109</a></p>
+</li>
+<li>
+<p><a id="ref-18"></a>Waller KA, Zhang LX, Elsaid KA, Fleming BC, Warman ML, Jay GD. Role of lubricin and boundary lubrication in the prevention of chondrocyte apoptosis. Proc Natl Acad Sci U S A. 2013;110(15):5852–5857. <a href="https://doi.org/10.1073/pnas.1219289110">10.1073/pnas.1219289110</a></p>
+</li>
+<li>
+<p><a id="ref-19"></a>Murphy JF, Costa KD, Turnbull IC. Rianú: multi-tissue tracking software for increased throughput of engineered cardiac tissue screening. Comput Methods Programs Biomed Update. 2023;3:100107. <a href="https://doi.org/10.1016/j.cmpbup.2023.100107">10.1016/j.cmpbup.2023.100107</a></p>
+</li>
+<li>
+<p><a id="ref-20"></a>Grant J, Özkan A, Oh C, Mahajan G, Prantil-Baun R, Ingber DE. Simulating drug concentrations in PDMS microfluidic organ chips. Lab Chip. 2021;21(18):3509–3519. <a href="https://doi.org/10.1039/D1LC00348H">10.1039/D1LC00348H</a></p>
+</li>
+<li>
+<p><a id="ref-21"></a>Williams-Medina A, Deblock M, Janigro D. In vitro models of the blood-brain barrier: tools in translational medicine. Front Med Technol. 2021;2:623950. <a href="https://doi.org/10.3389/fmedt.2020.623950">10.3389/fmedt.2020.623950</a></p>
+</li>
+<li>
+<p><a id="ref-22"></a>Achberger K, Probst C, Haderspeck J, Bolz S, Rogal J, Chuchuy J, et al. Merging organoid and organ-on-a-chip technology to generate complex multi-layer tissue models in a human retina-on-a-chip platform. eLife. 2019;8:e46188. <a href="https://doi.org/10.7554/eLife.46188">10.7554/eLife.46188</a></p>
+</li>
+<li>
+<p><a id="ref-23"></a>Rodríguez-Comas J, Ramón-Azcón J. Islet-on-a-chip for the study of pancreatic β-cell function. In Vitro Model. 2022;1(1):41–57. <a href="https://doi.org/10.1007/s44164-021-00005-6">10.1007/s44164-021-00005-6</a></p>
+</li>
+<li>
+<p><a id="ref-24"></a>Carvalho DJ, Kip AM, Romitti M, Nazzari M, Tegel A, Stich M, et al. Thyroid-on-a-chip: an organoid platform for in vitro assessment of endocrine disruption. Adv Healthc Mater. 2023;12(8):e2201555. <a href="https://doi.org/10.1002/adhm.202201555">10.1002/adhm.202201555</a></p>
+</li>
+<li>
+<p><a id="ref-25"></a>Teufel C, Schlemmer AS, Eiken AW, Wagoner ZW, Vöhringer D, Christ L, et al. Lymphoid-tissue-on-chip recapitulates human antibody responses in vitro. Adv Sci (Weinh). 2026;13(37):e21007. <a href="https://doi.org/10.1002/advs.202521007">10.1002/advs.202521007</a></p>
+</li>
+<li>
+<p><a id="ref-26"></a>Ramos SA, Armitage LH, Morton JJ, Alzofon N, Handler D, Kelly G, et al. Generation of functional thymic organoids from human pluripotent stem cells. Stem Cell Reports. 2023;18(4):829–840. <a href="https://doi.org/10.1016/j.stemcr.2023.02.013">10.1016/j.stemcr.2023.02.013</a></p>
+</li>
+<li>
+<p><a id="ref-27"></a>Qiang Y, Sissoko A, Liu ZL, Dong T, Zheng F, Kong F, et al. Microfluidic study of retention and elimination of abnormal red blood cells by human spleen with implications for sickle cell disease. Proc Natl Acad Sci U S A. 2023;120:e2217607120. <a href="https://doi.org/10.1073/pnas.2217607120">10.1073/pnas.2217607120</a></p>
+</li>
+<li>
+<p><a id="ref-28"></a>Mosavati B, Oleinikov AV, Du E. Development of an organ-on-a-chip-device for study of placental pathologies. Int J Mol Sci. 2020;21(22):8755. <a href="https://doi.org/10.3390/ijms21228755">10.3390/ijms21228755</a></p>
+</li>
+<li>
+<p><a id="ref-29"></a>Safarzadeh M, Richardson LS, Kammala AK, Mosebarger A, Bettayeb M, Kim S, et al. A multi-organ, feto-maternal interface organ-on-chip, models pregnancy pathology and is a useful preclinical extracellular vesicle drug trial platform. Extracell Vesicle. 2024;3:100035. <a href="https://doi.org/10.1016/j.vesic.2024.100035">10.1016/j.vesic.2024.100035</a></p>
+</li>
+<li>
+<p><a id="ref-30"></a>Richardson L, Radnaa E, Lintao RCV, Urrabaz-Garza R, Maredia R, Han A, et al. A microphysiological device to model the choriodecidual interface immune status during pregnancy. J Immunol. 2023;210(9):1437–1446. <a href="https://doi.org/10.4049/jimmunol.2200821">10.4049/jimmunol.2200821</a></p>
+</li>
+<li>
+<p><a id="ref-31"></a>Komeya M, Kimura H, Nakamura H, Yokonishi T, Sato T, Kojima K, et al. Long-term ex vivo maintenance of testis tissues producing fertile sperm in a microfluidic device. Sci Rep. 2016;6:21472. <a href="https://doi.org/10.1038/srep21472">10.1038/srep21472</a></p>
+</li>
+<li>
+<p><a id="ref-32"></a>Sumbal J, Chiche A, Charifou E, Koledova Z, Li H. Primary mammary organoid model of lactation and involution. Front Cell Dev Biol. 2020;8:68. <a href="https://doi.org/10.3389/fcell.2020.00068">10.3389/fcell.2020.00068</a></p>
+</li>
+<li>
+<p><a id="ref-33"></a>Hasenauer A, et al. In-chip volumetric printing of perfusable and stretchable collagen-I scaffolds for mammary tissue models. Biofabrication, 2026. <a href="https://doi.org/10.1088/1758-5090/aebbf5">10.1088/1758-5090/aebbf5</a></p>
+</li>
+<li>
+<p><a id="ref-34"></a>Lin X, et al. Biomimetic mammary gland organoid-on-a-chip for producing selected human milk components. Research, 2026. <a href="https://doi.org/10.34133/research.1356">10.34133/research.1356</a></p>
+</li>
+<li>
+<p><a id="ref-35"></a>Salehi S, Brambilla S, Rasponi M, Lopa S, Moretti M. Development of a microfluidic vascularized osteochondral model as a drug testing platform for osteoarthritis. Adv Healthc Mater. 2024;13(31):e2402350. <a href="https://doi.org/10.1002/adhm.202402350">10.1002/adhm.202402350</a></p>
+</li>
+<li>
+<p><a id="ref-36"></a>Xie W, Xing Y, Xiao L, Zhang P, Oh R, Zhang Y, et al. Intervertebral Disc-on-a-ChipMF: a new model for mouse disc culture via integrating mechanical loading and dynamic media flow. Adv Mater Technol. 2023;8(21):2300606. <a href="https://doi.org/10.1002/admt.202300606">10.1002/admt.202300606</a></p>
+</li>
+<li>
+<p><a id="ref-37"></a>Bayer ML, Schjerling P, Herchenhan A, Zeltz C, Heinemeier KM, Christensen L, et al. Release of tensile strain on engineered human tendon tissue disturbs cell adhesions, changes matrix architecture, and induces an inflammatory phenotype. PLoS One. 2014;9(1):e86078. <a href="https://doi.org/10.1371/journal.pone.0086078">10.1371/journal.pone.0086078</a></p>
+</li>
+</ol>
+
+          </div>
+        </article>
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+
+  
+  <section class="modal" id="search-modal">
+    <div class="modal-background"></div>
+    <div class="modal-card">
+      <header class="modal-card-head">
+        <p class="modal-card-title">Search</p>
+      </header>
+      <section class="modal-card-body">
+        <div class="field mb-2">
+          <div class="control">
+            <input class="input" id="search" placeholder="Search this website." type="search" />
+          </div>
+        </div>
+        <div class="search-results">
+          <div class="search-results__items"></div>
+        </div>
+      </section>
+    </div>
+    <button aria-label="close" class="modal-close is-large"></button>
+  </section>
+  
+
+
+  
+
+<section class="section">
+  <div class="container">
+    <div class="columns is-centered">
+      <div class="column is-8">
+        <nav class="level">
+              
+          <div class="level-item has-text-centered">
+            <a class="button is-black is-outlined" href="https:&#x2F;&#x2F;darianharrison.github.io&#x2F;blog&#x2F;mps-part-2&#x2F;">
+              <span class="icon mr-2">
+                <i class="fas fa-arrow-circle-left"></i>
+              </span>
+              Organ and Body-on-a-Chip systems - Part 2: What crosses an organ interface?
+            </a>
+          </div>
+           
+          <div class="level-item has-text-centered">
+            <a class="button is-black is-outlined" href="https:&#x2F;&#x2F;darianharrison.github.io&#x2F;blog&#x2F;mps-part-4&#x2F;">
+              Organ and Body-on-a-Chip systems - Part 4: What changes when organ chips are linked?<span class="icon ml-2">
+                <i class="fas fa-arrow-circle-right"></i>
+              </span>
+            </a>
+          </div>
+          
+        </nav>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+  
+
+
+
+  
+  <footer class="footer py-4">
+    <div class="content has-text-centered">
+      <p>
+        © 2026 Darian Harrison
+      </p>
+    </div>
+  </footer>
+  
+
+  
+  
+  
+  
+  <script src="https://darianharrison.github.io/elasticlunr.min.js"></script>
+  <script src="https://darianharrison.github.io/search_index.en.js"></script><script src="https://darianharrison.github.io/js/site.js"></script>
+
+  
+
+
+
+
+
+  
+  
+</body>
+
+</html>

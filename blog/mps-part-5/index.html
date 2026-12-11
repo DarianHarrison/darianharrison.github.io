@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1" name="viewport" />
+  <meta content="#ffffff" name="theme-color" />
+  <meta content="#da532c" name="msapplication-TileColor" />
+
+  <link rel="icon" type="image/jpeg" href="/images/psi.jpg?v=2">
+
+  <style>
+    .content img {
+        max-height: 500px;
+        width: auto;
+        display: block;
+        margin: 2rem auto;
+        border-radius: 8px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    
+    /* Small style for the navbar avatar */
+    .nav-avatar {
+        border-radius: 50%;
+        width: 32px;
+        height: 32px;
+        margin-right: 10px;
+        vertical-align: middle;
+    }
+
+    /* Fix for overflowing Markdown tables */
+    .content table {
+        display: block;
+        width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch; /* Smooth scrolling on mobile */
+    }
+  </style>
+
+  
+  
+  
+  
+  
+
+  
+
+  
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1.9.1/css/academicons.min.css" integrity="sha384-FIue+PI4SsI9XfHCz8dBLg33b0c1fMJgNU3X//L26FYbGnlSEfWmNT7zgWc2N9b6" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css" integrity="sha256-AbA177XfpSnFEvgpYu1jMygiLabzPCJCRIBtR5jGc0k=" crossorigin="anonymous">
+  <link href="https://darianharrison.github.io/deep-thought.css" rel="stylesheet" />
+  
+  
+
+  <title>
+    
+Darian Harrison | Organ and Body-on-a-Chip systems - Part 5: When should an organ-chip result change a decision?
+
+  </title>
+
+  
+  
+  
+
+  
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.15.1/dist/katex.min.css" integrity="sha384-R4558gYOUz8mP9YWpZJjofhk+zx0AS11p36HnD2ZKj/6JR5z27gSSULCNHIRReVs" crossorigin="anonymous">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.15.1/dist/katex.min.js" integrity="sha384-z1fJDqw8ZApjGO3/unPWUPsIymfsJmyrDVWC8Tv/a1HeOtGmkwNd/7xUS0Xcnvsx" crossorigin="anonymous"></script>
+
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.15.1/dist/contrib/mathtex-script-type.min.js" integrity="sha384-jiBVvJ8NGGj5n7kJaiWwWp9AjC+Yh8rhZY3GtAX8yU28azcLgoRo4oukO87g7zDT" crossorigin="anonymous"></script>
+  
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.15.1/dist/contrib/auto-render.min.js" integrity="sha384-+XBljXPPiv+OzfbB3cVmLHf4hdUFHlWNZN5spNQ7rmHTXpd7WvJum6fIACpNNfIR" crossorigin="anonymous"></script>
+  
+  
+</head>
+
+<body class="has-background-white">
+  <nav aria-label="section navigation" class="navbar is-light" role="navigation">
+    <div class="container">
+      <div class="navbar-brand">
+        <a class="navbar-item is-size-5 has-text-weight-bold" href="https:&#x2F;&#x2F;darianharrison.github.io">
+            <img src="/images/darian-harrison.jpeg" alt="Avatar" class="nav-avatar">
+            Darian Harrison
+        </a>
+        <a aria-expanded="false" aria-label="menu" class="navbar-burger burger" data-target="navMenu" role="button">
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </a>
+      </div>
+      <div class="navbar-menu" id="navMenu">
+        <div class="navbar-end has-text-centered">
+          
+            
+                <a class="navbar-item has-text-weight-semibold" href="&#x2F;">
+                Home
+                </a>
+            
+          
+          <a class="navbar-item" id="nav-search" title="Search" data-target="#search-modal">
+            <span class="icon">
+              <i class="fas fa-search"></i>
+            </span>
+          </a>
+          <a class="navbar-item" id="dark-mode" title="Switch to dark theme">
+            <span class="icon">
+              <i class="fas fa-adjust"></i>
+            </span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  
+  
+
+  
+<section class="section">
+  <div class="container">
+    <div class="columns">
+      <div class="column is-8 is-offset-2">
+        <article class="box">
+          <h1 class="title">
+            Organ and Body-on-a-Chip systems - Part 5: When should an organ-chip result change a decision?
+          </h1>
+          <p class="subtitle">A liver safety benchmark and a peripheral-nerve trial application show how to match evidence to an action.</p>
+          <div class="columns is-multiline is-gapless">
+            <div class="column is-8">
+              
+<span class="icon-text has-text-grey">
+  <span class="icon">
+    <i class="fas fa-user"></i>
+  </span>
+  <span>Darian Harrison published on</span>
+  <span class="icon">
+    <i class="far fa-calendar-alt"></i>
+  </span>
+  <span><time datetime="2026-11-27T05:00:00">November 27, 2026</time></span>
+</span>
+
+            </div>
+            <div class="column is-4 has-text-right-desktop">
+              
+<span class="icon-text has-text-grey">
+  <span class="icon">
+    <i class="far fa-clock"></i>
+  </span>
+  <span>15 min,</span>
+  <span class="icon">
+    <i class="fas fa-pencil-alt"></i>
+  </span>
+  <span>2972 words</span>
+</span>
+
+            </div>
+            <div class="column">
+              
+            </div>
+            <div class="column has-text-right-desktop">
+              
+            </div>
+          </div>
+          <div class="content mt-2">
+            <p><em>Organ and Body-on-a-Chip systems · Part 5 of 5</em></p>
+<p><a href="/blog/mps-part-1">1. Reading a study</a> · <a href="/blog/mps-part-2">2. Organ interfaces</a> · <a href="/blog/mps-part-3">3. Tissue function</a> · <a href="/blog/mps-part-4">4. Linked systems</a> · <strong>5. Development decisions</strong></p>
+<p>A development team has a liver signal from a new small molecule. It could repeat the experiment, commission a different injury assay, change the compound, or stop work on it. If the chip shows little injury, the team could also let the candidate proceed. Those actions carry different costs when the assay is wrong. The useful question is what evidence justifies the particular action on the table.</p>
+<p>Two studies show how that question changes the reading. One tested a Liver-Chip against drugs whose clinical liver-injury histories were already known. The other supplied peripheral-nerve-chip evidence for an application to test a treatment in patients. The first tells us how a rule classified a panel. The second lets us trace where a chip measurement entered an actual development program. (<a href="https://darianharrison.github.io/blog/mps-part-5/#ref-1">1</a>, <a href="https://darianharrison.github.io/blog/mps-part-5/#ref-2">2</a>, <a href="https://darianharrison.github.io/blog/mps-part-5/#ref-3">3</a>)</p>
+<h2 id="write-down-the-decision-first">Write down the decision first</h2>
+<p>A <strong>context of use</strong> names the tool and exactly how its result will be used. For a lead-selection team, that might be “flag small molecules for a second liver-injury test when the exposure is credible and a prespecified signal appears.” A stronger action would be to clear all unflagged candidates. That action needs evidence about the chance of missing a consequential injury signal in the intended population. A failed control or inadequate exposure gives a third result, <strong>inconclusive</strong>. (<a href="https://darianharrison.github.io/blog/mps-part-5/#ref-1">1</a>, <a href="https://darianharrison.github.io/blog/mps-part-5/#ref-4">4</a>)</p>
+<p>Before interpreting a liver signal, locate the exposure and the readout. Albumin loss, alanine aminotransferase (ALT) release and an injury seen in tissue morphology measure different aspects of hepatic response. Protein binding in the medium and uptake into device material can change the unbound concentration. Ewart and colleagues applied an estimated unbound-exposure adjustment. They did not directly measure free concentration at the cells for every drug. (<a href="https://darianharrison.github.io/blog/mps-part-5/#ref-1">1</a>)</p>
+<h2 id="count-drugs-in-the-liver-chip-benchmark">Count drugs in the Liver-Chip benchmark</h2>
+<p>Ewart and colleagues ran a developer-led, blinded retrospective study with <strong>27 small molecules and 870 analyzed devices</strong>. Known clinical drug-induced liver injury (DILI) labels supplied the reference classes. Separate chips and repeat measurements helped characterize responses to each drug. The classification question, however, has one outcome per <strong>drug</strong>. (<a href="https://darianharrison.github.io/blog/mps-part-5/#ref-1">1</a>)</p>
+<p>For the binding-adjusted comparison in corrected Table 6, <strong>18 drugs had results in both hepatocyte donors</strong>. Fifteen were reference-positive and three were reference-negative. Injury in either donor counted as a positive drug call. The investigators selected a margin-of-safety cutoff of <strong>375</strong> using the available data. At that threshold, the rule flagged <strong>13 of 15</strong> reference positives and missed <strong>two</strong>. It called <strong>all three</strong> reference negatives negative. The reported sensitivity was 87%, with a 95% interval of 61.5–96.0%. Observed specificity was 3/3. Three correctly classified negatives leave substantial uncertainty about performance among future negatives. (<a href="https://darianharrison.github.io/blog/mps-part-5/#ref-1">1</a>, <a href="https://darianharrison.github.io/blog/mps-part-5/#ref-5">5</a>, <a href="https://darianharrison.github.io/blog/mps-part-5/#ref-6">6</a>)</p>
+<p><img src="/images/2026-11-27-mps-part-5.png" alt="Among 18 drugs shared across two donors, the adjusted Liver-Chip rule flagged 13 of 15 known positives and none of three known negatives. Two known positives were missed." /></p>
+<p><strong>Figure 1. Match the Liver-Chip result to the decision.</strong> The unit is a drug. In the shared two-donor panel, 13 of 15 reference-positive drugs were flagged and all three reference-negative drugs were called negative. The cutoff of 375 was selected on these data. A positive can trigger investigation. Clearing a new candidate on a negative needs evidence from independent drugs. (<a href="https://darianharrison.github.io/blog/mps-part-5/#ref-1">1</a>, <a href="https://darianharrison.github.io/blog/mps-part-5/#ref-5">5</a>, <a href="https://darianharrison.github.io/blog/mps-part-5/#ref-6">6</a>)</p>
+<details>
+<summary>Full figure description</summary>
+<p><strong>Study population.</strong> The campaign included 27 drugs and 870 analyzed devices. The figure uses the 18 drugs tested in both donors in the binding-adjusted comparison. A signal in either donor counted as a positive drug call.</p>
+<p><strong>Observed calls.</strong> Of 15 drugs with known liver-injury risk, 13 were flagged and two were missed. Of three reference-negative drugs, zero were flagged and three were called negative. These are the four cells of the classification table.</p>
+<p><strong>Decision.</strong> A flagged result at a credible exposure can prompt an independent injury measurement. To use a negative result for clearance, first fix the rule and evaluate the miss rate on previously unused drugs representative of the intended pipeline. Inadequate exposure or failed controls leave the result inconclusive.</p>
+</details>
+<table><thead><tr><th>Clinical reference class</th><th style="text-align: right">Flagged by the chip</th><th style="text-align: right">Called negative</th><th style="text-align: right">Drugs in class</th></tr></thead><tbody>
+<tr><td>DILI-positive</td><td style="text-align: right">13</td><td style="text-align: right">2</td><td style="text-align: right">15</td></tr>
+<tr><td>DILI-negative</td><td style="text-align: right">0</td><td style="text-align: right">3</td><td style="text-align: right">3</td></tr>
+</tbody></table>
+<p>The original unadjusted either-donor rule identified 12 of the 15 positives. Binding adjustment recovered stavudine. The previously published spheroid comparison used a different 22-drug overlap, exposure window and cutoff. The January 2023 correction changed the <strong>unadjusted spheroid specificity</strong> to 67%. A February correction replaced a duplicated Table 3. Read both notices with the corrected paper. (<a href="https://darianharrison.github.io/blog/mps-part-5/#ref-1">1</a>, <a href="https://darianharrison.github.io/blog/mps-part-5/#ref-5">5</a>, <a href="https://darianharrison.github.io/blog/mps-part-5/#ref-6">6</a>)</p>
+<p>For a new pipeline, ask <em>how many candidates with a negative result will actually cause injury?</em> The answer depends on the prevalence and kinds of injury in that pipeline as well as test performance. To use a negative to clear a candidate, fix the assay, threshold, donor rule and exposure requirements in advance. Evaluate previously unused, relevant drugs and report both class denominators, uncertainty and inconclusive runs. In the published panel, two clinically positive drugs already show why this change in question matters. (<a href="https://darianharrison.github.io/blog/mps-part-5/#ref-1">1</a>)</p>
+<h2 id="what-a-receiving-laboratory-learns">What a receiving laboratory learns</h2>
+<p>Several chips from one donor improve precision for that donor. Independent donors reveal variation across people. An independent laboratory adds other potential sources of variation, including operators, cell lots, instruments and scheduling. For operational transfer, record all attempted runs, exclusions, repeats and released results for each site and device version. When multiple chips share a dosing reservoir, the treatment may have been assigned to the circuit.</p>
+<p>Sakolish and colleagues evaluated a commercial proximal-tubule chip alongside multiwell cultures. The platform supported studies of cellular uptake and direct toxicity. Compared with the multiwell preparation, it offered limited advantages for the transport functions they tested. A laboratory could reasonably adopt it for one of those questions and choose a simpler preparation for another. The comparator is part of the adoption decision. (<a href="https://darianharrison.github.io/blog/mps-part-5/#ref-7">7</a>)</p>
+<p>For the Liver-Chip specifically, Emulate reported work with Zoë and AVA platforms, three laboratories and three hepatocyte donors in its September 2026 package announcement. The public release describes the scope of that later work. The 13/15 and 3/3 counts come from the earlier retrospective panel. A receiving team assessing its own ability to use the rule still needs the locked procedure, local controls and its own release and classification records. (<a href="https://darianharrison.github.io/blog/mps-part-5/#ref-1">1</a>, <a href="https://darianharrison.github.io/blog/mps-part-5/#ref-8">8</a>)</p>
+<h2 id="a-nerve-chip-result-entered-a-trial-application">A nerve-chip result entered a trial application</h2>
+<p>Rumsey and colleagues modeled autoimmune demyelinating neuropathies using human motoneurons and Schwann cells. Exposure to patient serum impaired electrical function in the model. The anti-C1s antibody <strong>TNT005</strong> restored measures of electrical activity and conduction, whereas an isotype control did not. The authors report that the efficacy evidence entered an investigational new drug application. NCATS connects that work to Sanofi’s phase 2 program in chronic inflammatory demyelinating polyneuropathy (CIDP). The trial registry names the clinical agent <strong>riliprubart, SAR445088</strong>. (<a href="https://darianharrison.github.io/blog/mps-part-5/#ref-2">2</a>, <a href="https://darianharrison.github.io/blog/mps-part-5/#ref-3">3</a>, <a href="https://darianharrison.github.io/blog/mps-part-5/#ref-9">9</a>)</p>
+<p>The clinical follow-up is part of the story. On <strong>10 June 2026</strong>, Sanofi announced it would stop the later <strong>MOBILIZE</strong> phase 3 trial of riliprubart in patients with CIDP refractory to standard care. An independent interim analysis found sufficient efficacy unlikely. The decision concerned that trial and patient population. The chip supported a mechanistic rationale for testing the treatment. Evaluating clinical benefit in those patients required the trial itself. (<a href="https://darianharrison.github.io/blog/mps-part-5/#ref-10">10</a>)</p>
+<h2 id="what-the-public-regulatory-record-says">What the public regulatory record says</h2>
+<p>Evidence can be considered in an individual drug submission. <strong>Qualification</strong> is a separate judgment about using a specified tool in a defined context across programs. A sponsor filing, an agency accepting a stage of review, and an agency issuing a qualification decision each warrant different language. (<a href="https://darianharrison.github.io/blog/mps-part-5/#ref-4">4</a>, <a href="https://darianharrison.github.io/blog/mps-part-5/#ref-11">11</a>, <a href="https://darianharrison.github.io/blog/mps-part-5/#ref-12">12</a>)</p>
+<table><thead><tr><th>Public date</th><th>Issuer and action</th><th>What the entry establishes</th></tr></thead><tbody>
+<tr><td><strong>24 September 2024</strong></td><td>FDA announced acceptance of the Liver-Chip letter of intent.</td><td>The proposed use concerns relative adult DILI risk against a same-class drug known to cause DILI, as supporting evidence for an investigational new drug submission. (<a href="https://darianharrison.github.io/blog/mps-part-5/#ref-11">11</a>)</td></tr>
+<tr><td><strong>25 November 2025</strong></td><td>An NIAID presentation at an EMA workshop listed DDT-IST-000016 at the qualification-plan stage. The sponsor separately reported plan acceptance.</td><td>The slide is a dated public account of project stage. The sponsor supplied its own account of the letter. (<a href="https://darianharrison.github.io/blog/mps-part-5/#ref-13">13</a>, <a href="https://darianharrison.github.io/blog/mps-part-5/#ref-14">14</a>)</td></tr>
+<tr><td><strong>9 September 2026</strong></td><td>Emulate announced submission of a full qualification package.</td><td>This is the sponsor’s submission date. In the public sources checked through <strong>21 November 2026</strong>, a project-specific FDA receipt or qualification determination could not be independently verified. (<a href="https://darianharrison.github.io/blog/mps-part-5/#ref-4">4</a>, <a href="https://darianharrison.github.io/blog/mps-part-5/#ref-8">8</a>, <a href="https://darianharrison.github.io/blog/mps-part-5/#ref-12">12</a>)</td></tr>
+</tbody></table>
+<p>The wider policy context has its own dates. FDA’s March 2026 general guidance on new approach methodologies (NAMs) was issued as a <strong>draft</strong>. Its September direct final rule on nonclinical testing terminology had a comment deadline of <strong>7 December 2026</strong> and a conditional effective date of <strong>4 February 2027</strong>. EMA distinguishes advice on development of a methodology from a published qualification opinion for a stated use. OECD’s <em>Good In Vitro Method Practices</em> addresses the quality of in vitro work. Each document answers a different question about using evidence. (<a href="https://darianharrison.github.io/blog/mps-part-5/#ref-15">15</a>, <a href="https://darianharrison.github.io/blog/mps-part-5/#ref-16">16</a>, <a href="https://darianharrison.github.io/blog/mps-part-5/#ref-17">17</a>, <a href="https://darianharrison.github.io/blog/mps-part-5/#ref-18">18</a>)</p>
+<p>Adoption also needs a denominator. Hao and colleagues identified <strong>1,381 in vitro NAM-related reports among 574,963 nonclinical reports</strong> in a title-based analysis of CDER submissions from 2011–2025. A single submission can contain multiple reports, and NAM includes technologies beyond organ chips. Measuring the frequency of chip-informed decisions would require knowing which method contributed to which action. (<a href="https://darianharrison.github.io/blog/mps-part-5/#ref-19">19</a>)</p>
+<h2 id="what-does-a-usable-decision-cost">What does a usable decision cost?</h2>
+<p>A lab buys devices, cells, staff time and instrument access. A development team needs interpreted results at a decision deadline. Count every run started, then divide total cost by the number of usable candidate decisions delivered, including controls, repeats and parallel assays. Apply the same accounting to the existing workflow. Hundreds of imaging fields can increase detail about a single drug while adding no independent candidate decisions.</p>
+<p>Ewart and colleagues projected about <strong>$3 billion a year</strong> in industry-wide productivity gains from adding liver screening. Their printed spending base of $196 million, multiplied by a 56% small-molecule share and a 2.8% portfolio uplift, gives about <strong>$3.1 million</strong>. Reproducing the headline figure requires a billion-dollar spending base. The larger projection of over $24 billion also assumes four additional toxicity assays would perform like the liver assay. For a local budget, the relevant quantities are attempted runs, release rate and decisions completed. (<a href="https://darianharrison.github.io/blog/mps-part-5/#ref-1">1</a>)</p>
+<p>Data access affects transfer, too. The corrected article carries a CC BY 4.0 notice, subject to individual credit lines. For a team planning to train a model on the raw data, the relevant terms are those for the actual dataset. Cells and linked donor information have their own consent and transfer terms. (<a href="https://darianharrison.github.io/blog/mps-part-5/#ref-1">1</a>, <a href="https://darianharrison.github.io/blog/mps-part-5/#ref-5">5</a>, <a href="https://darianharrison.github.io/blog/mps-part-5/#ref-6">6</a>)</p>
+<h2 id="a-context-of-use-worksheet">A context-of-use worksheet</h2>
+<table><thead><tr><th>Record before interpreting the result</th><th>Entry to complete</th></tr></thead><tbody>
+<tr><td>Decision</td><td>Decision maker, candidate population, development stage, and action after a positive, negative or inconclusive finding.</td></tr>
+<tr><td>Exposure and measurement</td><td>Device version, tissue and donors, plausible exposure at the cells, sample location, clock, assay, blank and acceptance limits.</td></tr>
+<tr><td>Independent units</td><td>Assigned treatments, drugs, donors, circuits and sites. All starts, failures, exclusions, repeats and releases.</td></tr>
+<tr><td>Performance</td><td>Clinical reference, prior comparator, fixed threshold, four classification counts, uncertainty and independent outcomes.</td></tr>
+<tr><td>Transfer and practice</td><td>Receiving laboratory’s release record, time and cost per usable decision, version control and access to supporting data.</td></tr>
+<tr><td>Official status and follow-up</td><td>Issuer, action, exact context and date. Which result would change the disposition, who will obtain it, and when?</td></tr>
+</tbody></table>
+<p>Return to the team with a new liver signal. If the compound reached a credible exposure and controls passed, the team has a reason to investigate. It can repeat the result with a different injury endpoint and decide whether the finding changes its choice among candidates. A negative under an untested decision rule leaves a larger question open. The series began with the sample at a chip outlet. It ends with a written decision. Name the observation, the action it supports, and the evidence that would change your mind.</p>
+<p><em>This is a selective critical review. The original literature searches were supplemented by targeted checks of primary studies, corrections and issuing-body records through 21 November 2026. Conclusions refer to the preparation, sample, comparator and use stated in each example.</em></p>
+<h2 id="references">References</h2>
+<ol>
+<li>
+<p><a id="ref-1"></a>Ewart L, Apostolou A, Briggs SA, et al. Performance assessment and economic analysis of a human Liver-Chip for predictive toxicology. <em>Commun Med (Lond).</em> 2022;2:154. <a href="https://doi.org/10.1038/s43856-022-00209-1">10.1038/s43856-022-00209-1</a></p>
+</li>
+<li>
+<p><a id="ref-2"></a>Rumsey JW, et al. Classical complement pathway inhibition in a “human-on-a-chip” model of autoimmune demyelinating neuropathies. Advanced Therapeutics, 2022. <a href="https://doi.org/10.1002/adtp.202200030">10.1002/adtp.202200030</a></p>
+</li>
+<li>
+<p><a id="ref-3"></a>National Center for Advancing Translational Sciences. Researchers create 3-D model for rare neuromuscular disorders, setting stage for clinical trial. 19 April 2022. <a href="https://ncats.nih.gov/news-events/news/2022/researchers-create-3-D-model-for-rare-neuromuscular-disorders-setting-stage-for-clinical-trial">Source</a></p>
+</li>
+<li>
+<p><a id="ref-4"></a>US Food and Drug Administration. Drug Development Tool (DDT) qualification process. <a href="https://www.fda.gov/drugs/drug-development-tool-ddt-qualification-programs/drug-development-tool-ddt-qualification-process">Source</a></p>
+</li>
+<li>
+<p><a id="ref-5"></a>Ewart L, Apostolou A, Briggs SA, et al. Author correction: Performance assessment and economic analysis of a human Liver-Chip for predictive toxicology. <em>Commun Med (Lond).</em> 2023;3:7. <a href="https://doi.org/10.1038/s43856-023-00235-7">10.1038/s43856-023-00235-7</a></p>
+</li>
+<li>
+<p><a id="ref-6"></a>Ewart L, Apostolou A, Briggs SA, et al. Author correction: Performance assessment and economic analysis of a human Liver-Chip for predictive toxicology. <em>Commun Med (Lond).</em> 2023;3:16. <a href="https://doi.org/10.1038/s43856-023-00249-1">10.1038/s43856-023-00249-1</a></p>
+</li>
+<li>
+<p><a id="ref-7"></a>Sakolish C, et al. Analysis of reproducibility and robustness of a renal proximal tubule microphysiological system OrganoPlate 3-lane 40 for in vitro studies of drug transport and toxicity. Toxicological Sciences, 2023. <a href="https://doi.org/10.1093/toxsci/kfad080">10.1093/toxsci/kfad080</a></p>
+</li>
+<li>
+<p><a id="ref-8"></a>Emulate. Emulate enters final stage of FDA ISTAND program for human Liver-Chip with submission of qualification package covering both Zoë and AVA Organ-Chip platforms [Internet]. 2026 Sep 9. <a href="https://emulatebio.com/press/emulate-enters-final-stage-of-fda-istand-program/">Source</a></p>
+</li>
+<li>
+<p><a id="ref-9"></a>Sanofi. Phase 2 proof-of-concept study of SAR445088 in adults with chronic inflammatory demyelinating polyneuropathy. ClinicalTrials.gov, NCT04658472. <a href="https://clinicaltrials.gov/study/NCT04658472">Source</a></p>
+</li>
+<li>
+<p><a id="ref-10"></a>Sanofi. Update on the MOBILIZE phase 3 study of riliprubart in chronic inflammatory demyelinating polyneuropathy. 10 June 2026. <a href="https://www.sanofi.com/assets/dotcom/pressreleases/2026/2026-06-10-05-00-00-3309444-en.pdf">Source</a></p>
+</li>
+<li>
+<p><a id="ref-11"></a>US Food and Drug Administration. FDA's ISTAND Pilot Program accepts a submission of first organ-on-a-chip technology designed to predict human drug-induced liver injury (DILI) [Internet]. 2024 Sep 24. <a href="https://www.fda.gov/drugs/drug-alerts-and-statements/fdas-istand-pilot-program-accepts-submission-first-organ-chip-technology-designed-predict-human-drug">Source</a></p>
+</li>
+<li>
+<p><a id="ref-12"></a>US Food and Drug Administration. Innovative Science and Technology Approaches for New Drugs (ISTAND) Program Submission Process [Internet]. <a href="https://www.fda.gov/drugs/innovative-science-and-technology-approaches-new-drugs-istand-program/innovative-science-and-technology-approaches-new-drugs-istand-program-submission-process">Source</a></p>
+</li>
+<li>
+<p><a id="ref-13"></a>Williams M. From innovation to regulation: opportunities and limitations of non-animal evidence for efficacy [presentation]. National Institute of Allergy and Infectious Diseases; EMA workshop, 2025 Nov 25, slide 7 (“Selected ISTAND Drug Development Tools Submission/Status”). <a href="https://www.ema.europa.eu/en/documents/presentation/presentation-innovation-regulation-opportunities-limitations-non-animal-evidence-efficacy_en.pdf">Source</a></p>
+</li>
+<li>
+<p><a id="ref-14"></a>Emulate, Inc. Qualification Plan acceptance-letter announcement [social media post]. LinkedIn. 2025 (exact posting day not independently verified). <a href="https://www.linkedin.com/posts/emulate-inc-_fda-drugdevelopment-dili-activity-7351263591896875010-W3RQ">Source</a></p>
+</li>
+<li>
+<p><a id="ref-15"></a>US Food and Drug Administration. General considerations for the use of new approach methodologies in drug development. Draft guidance, March 2026. <a href="https://www.fda.gov/regulatory-information/search-fda-guidance-documents/general-considerations-use-new-approach-methodologies-drug-development">Source</a></p>
+</li>
+<li>
+<p><a id="ref-16"></a>US Food and Drug Administration. Nonclinical testing terminology. Direct final rule, 91 FR 59988, 22 September 2026. <a href="https://www.govinfo.gov/content/pkg/FR-2026-09-22/html/2026-19350.htm">Source</a></p>
+</li>
+<li>
+<p><a id="ref-17"></a>European Medicines Agency. Qualification of novel methodologies for medicine development. <a href="https://www.ema.europa.eu/en/human-regulatory-overview/research-development/scientific-advice-protocol-assistance/qualification-novel-methodologies-medicine-development-qonm">Source</a></p>
+</li>
+<li>
+<p><a id="ref-18"></a>OECD. Guidance Document on Good In Vitro Method Practices (GIVIMP), second edition. OECD Publishing, 2025. <a href="https://doi.org/10.1787/5ba6777b-en">10.1787/5ba6777b-en</a></p>
+</li>
+<li>
+<p><a id="ref-19"></a>Hao Y, Dao T, Sadrieh N. Applications of in vitro new approach methodologies (NAMs) in drug development: a scoping analysis of titles of nonclinical study reports submitted to the FDA. Regulatory Toxicology and Pharmacology, 2026. <a href="https://doi.org/10.1016/j.yrtph.2026.106246">10.1016/j.yrtph.2026.106246</a></p>
+</li>
+</ol>
+
+          </div>
+        </article>
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+
+  
+  <section class="modal" id="search-modal">
+    <div class="modal-background"></div>
+    <div class="modal-card">
+      <header class="modal-card-head">
+        <p class="modal-card-title">Search</p>
+      </header>
+      <section class="modal-card-body">
+        <div class="field mb-2">
+          <div class="control">
+            <input class="input" id="search" placeholder="Search this website." type="search" />
+          </div>
+        </div>
+        <div class="search-results">
+          <div class="search-results__items"></div>
+        </div>
+      </section>
+    </div>
+    <button aria-label="close" class="modal-close is-large"></button>
+  </section>
+  
+
+
+  
+
+<section class="section">
+  <div class="container">
+    <div class="columns is-centered">
+      <div class="column is-8">
+        <nav class="level">
+              
+          <div class="level-item has-text-centered">
+            <a class="button is-black is-outlined" href="https:&#x2F;&#x2F;darianharrison.github.io&#x2F;blog&#x2F;mps-part-4&#x2F;">
+              <span class="icon mr-2">
+                <i class="fas fa-arrow-circle-left"></i>
+              </span>
+              Organ and Body-on-a-Chip systems - Part 4: What changes when organ chips are linked?
+            </a>
+          </div>
+           
+          <div class="level-item has-text-centered">
+            <a class="button is-black is-outlined" href="https:&#x2F;&#x2F;darianharrison.github.io&#x2F;blog&#x2F;2026-12-11&#x2F;">
+              Transcend by Reason and Virtue (TRV)<span class="icon ml-2">
+                <i class="fas fa-arrow-circle-right"></i>
+              </span>
+            </a>
+          </div>
+          
+        </nav>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+  
+
+
+
+  
+  <footer class="footer py-4">
+    <div class="content has-text-centered">
+      <p>
+        © 2026 Darian Harrison
+      </p>
+    </div>
+  </footer>
+  
+
+  
+  
+  
+  
+  <script src="https://darianharrison.github.io/elasticlunr.min.js"></script>
+  <script src="https://darianharrison.github.io/search_index.en.js"></script><script src="https://darianharrison.github.io/js/site.js"></script>
+
+  
+
+
+
+
+
+  
+  
+</body>
+
+</html>

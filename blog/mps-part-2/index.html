@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1" name="viewport" />
+  <meta content="#ffffff" name="theme-color" />
+  <meta content="#da532c" name="msapplication-TileColor" />
+
+  <link rel="icon" type="image/jpeg" href="/images/psi.jpg?v=2">
+
+  <style>
+    .content img {
+        max-height: 500px;
+        width: auto;
+        display: block;
+        margin: 2rem auto;
+        border-radius: 8px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    
+    /* Small style for the navbar avatar */
+    .nav-avatar {
+        border-radius: 50%;
+        width: 32px;
+        height: 32px;
+        margin-right: 10px;
+        vertical-align: middle;
+    }
+
+    /* Fix for overflowing Markdown tables */
+    .content table {
+        display: block;
+        width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch; /* Smooth scrolling on mobile */
+    }
+  </style>
+
+  
+  
+  
+  
+  
+
+  
+
+  
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1.9.1/css/academicons.min.css" integrity="sha384-FIue+PI4SsI9XfHCz8dBLg33b0c1fMJgNU3X//L26FYbGnlSEfWmNT7zgWc2N9b6" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css" integrity="sha256-AbA177XfpSnFEvgpYu1jMygiLabzPCJCRIBtR5jGc0k=" crossorigin="anonymous">
+  <link href="https://darianharrison.github.io/deep-thought.css" rel="stylesheet" />
+  
+  
+
+  <title>
+    
+Darian Harrison | Organ and Body-on-a-Chip systems - Part 2: What crosses an organ interface?
+
+  </title>
+
+  
+  
+  
+
+  
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.15.1/dist/katex.min.css" integrity="sha384-R4558gYOUz8mP9YWpZJjofhk+zx0AS11p36HnD2ZKj/6JR5z27gSSULCNHIRReVs" crossorigin="anonymous">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.15.1/dist/katex.min.js" integrity="sha384-z1fJDqw8ZApjGO3/unPWUPsIymfsJmyrDVWC8Tv/a1HeOtGmkwNd/7xUS0Xcnvsx" crossorigin="anonymous"></script>
+
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.15.1/dist/contrib/mathtex-script-type.min.js" integrity="sha384-jiBVvJ8NGGj5n7kJaiWwWp9AjC+Yh8rhZY3GtAX8yU28azcLgoRo4oukO87g7zDT" crossorigin="anonymous"></script>
+  
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.15.1/dist/contrib/auto-render.min.js" integrity="sha384-+XBljXPPiv+OzfbB3cVmLHf4hdUFHlWNZN5spNQ7rmHTXpd7WvJum6fIACpNNfIR" crossorigin="anonymous"></script>
+  
+  
+</head>
+
+<body class="has-background-white">
+  <nav aria-label="section navigation" class="navbar is-light" role="navigation">
+    <div class="container">
+      <div class="navbar-brand">
+        <a class="navbar-item is-size-5 has-text-weight-bold" href="https:&#x2F;&#x2F;darianharrison.github.io">
+            <img src="/images/darian-harrison.jpeg" alt="Avatar" class="nav-avatar">
+            Darian Harrison
+        </a>
+        <a aria-expanded="false" aria-label="menu" class="navbar-burger burger" data-target="navMenu" role="button">
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </a>
+      </div>
+      <div class="navbar-menu" id="navMenu">
+        <div class="navbar-end has-text-centered">
+          
+            
+                <a class="navbar-item has-text-weight-semibold" href="&#x2F;">
+                Home
+                </a>
+            
+          
+          <a class="navbar-item" id="nav-search" title="Search" data-target="#search-modal">
+            <span class="icon">
+              <i class="fas fa-search"></i>
+            </span>
+          </a>
+          <a class="navbar-item" id="dark-mode" title="Switch to dark theme">
+            <span class="icon">
+              <i class="fas fa-adjust"></i>
+            </span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  
+  
+
+  
+<section class="section">
+  <div class="container">
+    <div class="columns">
+      <div class="column is-8 is-offset-2">
+        <article class="box">
+          <h1 class="title">
+            Organ and Body-on-a-Chip systems - Part 2: What crosses an organ interface?
+          </h1>
+          <p class="subtitle">An atlas of barriers, transport and clearance, read from the source compartment to the place where a sample was collected.</p>
+          <div class="columns is-multiline is-gapless">
+            <div class="column is-8">
+              
+<span class="icon-text has-text-grey">
+  <span class="icon">
+    <i class="fas fa-user"></i>
+  </span>
+  <span>Darian Harrison published on</span>
+  <span class="icon">
+    <i class="far fa-calendar-alt"></i>
+  </span>
+  <span><time datetime="2026-11-27T02:00:00">November 27, 2026</time></span>
+</span>
+
+            </div>
+            <div class="column is-4 has-text-right-desktop">
+              
+<span class="icon-text has-text-grey">
+  <span class="icon">
+    <i class="far fa-clock"></i>
+  </span>
+  <span>31 min,</span>
+  <span class="icon">
+    <i class="fas fa-pencil-alt"></i>
+  </span>
+  <span>6024 words</span>
+</span>
+
+            </div>
+            <div class="column">
+              
+            </div>
+            <div class="column has-text-right-desktop">
+              
+            </div>
+          </div>
+          <div class="content mt-2">
+            <p><em>Organ and Body-on-a-Chip systems · Part 2 of 5</em></p>
+<p><a href="/blog/mps-part-1">1. Reading a study</a> · <strong>2. Organ interfaces</strong> · <a href="/blog/mps-part-3">3. Tissue function</a> · <a href="/blog/mps-part-4">4. Linked systems</a> · <a href="/blog/mps-part-5">5. Development decisions</a></p>
+<p>A kidney chip can have both a vascular outlet and a “urinary” outlet. Both carry culture medium. Musah and colleagues report a value of about 5% for the passage of an inulin tracer. Five percent of what? The investigators divided the concentration in the urinary outlet by the concentration in the paired vascular outlet. From that one detail, we can work out what the experiment demonstrated about selectivity and what a measurement of filtration would still require. (<a href="https://darianharrison.github.io/blog/mps-part-2/#ref-1">1</a>)</p>
+<h2 id="worked-example-with-two-glomerular-outlets">Worked example with two glomerular outlets</h2>
+<p><strong>Follow the two tracers.</strong> Musah and colleagues lined the lower channel with primary human glomerular endothelial cells and the upper urinary channel with podocytes derived from human induced pluripotent stem cells. A porous, laminin-511-coated membrane separated the channels, and each had its own flowing medium. The six-hour vascular feed contained <strong>100 µg/mL Alexa Fluor 555–albumin</strong> and <strong>10 µg/mL FITC–inulin</strong>. The investigators measured fluorescence in both outflows. The vascular outlet sampled the stream that continued along the vascular side. The urinary outlet sampled the separate receiver into which tracer could cross. (<a href="https://darianharrison.github.io/blog/mps-part-2/#ref-1">1</a>)</p>
+<p><strong>Read the percentage.</strong> Compare equal volumes of the two outflows. A result of <strong>about 5% for inulin</strong> means the urinary sample had about one-twentieth as much inulin per milliliter as the vascular sample. <strong>Below 1% for albumin</strong> means the urinary sample had less than one-hundredth as much albumin per milliliter as its paired vascular sample. Each percentage uses that tracer's measured vascular-side concentration as the denominator. In the authors' calculation, dividing their clearance expression by urinary volume cancels the volume, leaving the ratio of concentrations. The plotted 16.7 mm² is the chip area used for comparison. Calculating the share of the infused dose recovered would require the volumes as well as concentrations. (<a href="https://darianharrison.github.io/blog/mps-part-2/#ref-1">1</a>)</p>
+<table><thead><tr><th>What was observed</th><th>Sample and comparison</th><th>Function established</th></tr></thead><tbody>
+<tr><td><strong>Baseline selectivity</strong> (Fig. 5B–C)</td><td>Paired outlet concentrations in the endothelial/podocyte chip, compared with a matrix-coated separator without cells, endothelium alone, and endothelium paired with either fibroblasts or proximal-tubule cells. The in vivo inulin comparison was an estimate scaled to chip area. The panels report mean ± SD, n = 4.</td><td>Inulin appeared at a higher relative concentration than albumin in the urinary outflow of this construct. (<a href="https://darianharrison.github.io/blog/mps-part-2/#ref-1">1</a>)</td></tr>
+<tr><td><strong>Injury-associated albumin passage</strong> (Fig. 6D)</td><td>In the six-hour tracer assay, compare untreated chips with chips exposed to vascular adriamycin, also called doxorubicin, for up to five days. The panel reports mean ± SD, n = 3.</td><td>Higher urinary-side albumin after drug exposure supports injury-associated passage across the barrier. (<a href="https://darianharrison.github.io/blog/mps-part-2/#ref-1">1</a>)</td></tr>
+<tr><td><strong>Cellular uptake</strong> (Fig. 6E)</td><td>Albumin signal per urinary-side podocyte, in arbitrary units, in the treated and untreated conditions. The panel reports mean ± SD, n = 3.</td><td>Increased cell-associated albumin is an uptake response in the podocytes. Its denominator is a cell. (<a href="https://darianharrison.github.io/blog/mps-part-2/#ref-1">1</a>)</td></tr>
+</tbody></table>
+<p><strong>Measure net removal.</strong> For each timed fraction actually withdrawn from the urinary outlet, multiply its tracer concentration by the volume collected. Add the resulting masses and compare them with the mass delivered through the vascular inlet over the same interval. Account for vascular outflow, fluid left in the device or reservoirs, material and cellular retention, transformation and other withdrawals. Track whether outlet liquid leaves the circuit or returns to it. To estimate the rate at which fluid crosses into an independently perfused urinary channel, also account for its own inlet volume and for losses. The concentration ratio describes selectivity. Timed collections and the corresponding balances would quantify tracer removal and net fluid transfer separately. (<a href="https://darianharrison.github.io/blog/mps-part-2/#ref-1">1</a>)</p>
+<p><img src="/images/2026-11-27-mps-part-2.png" alt="Four routes end at paired kidney outlets, collagen beside a bile duct, the receiver of a gingival endothelial layer, and a native mouse salivary duct." /></p>
+<p><strong>Figure 1. What crosses an organ interface?</strong> The first three experiments follow tracers. The fourth measures fluid made by an isolated, perfused mouse gland. Each marked sampling site determines which quantity the investigators can report. (<a href="https://darianharrison.github.io/blog/mps-part-2/#ref-1">1</a>, <a href="https://darianharrison.github.io/blog/mps-part-2/#ref-2">2</a>, <a href="https://darianharrison.github.io/blog/mps-part-2/#ref-3">3</a>, <a href="https://darianharrison.github.io/blog/mps-part-2/#ref-4">4</a>)</p>
+<details>
+<summary>Full figure description</summary>
+<p><strong>Kidney.</strong> A tracer enters the vascular channel. Some crosses the endothelial layer, porous membrane and podocyte layer into the urinary channel. Samples from both outlets give a urinary-to-vascular concentration ratio for that tracer.</p>
+<p><strong>Bile duct.</strong> Dextran begins inside a cholangiocyte-lined duct. The readout is tracer appearing in the collagen around the duct. This experiment measures leakage across the wall.</p>
+<p><strong>Gingiva.</strong> Dextran moves from the upper donor across an endothelial layer on a porous support into the opposite compartment. Its size-dependent passage is the chip measurement. The paper’s electrical-resistance comparison used separate inserts.</p>
+<p><strong>Salivary gland.</strong> Arterial perfusion supports an isolated mouse gland. Saliva made by the gland exits its native duct into a dedicated capillary. Collected volume divided by time gives gland-specific flow.</p>
+</details>
+<h2 id="how-to-use-the-atlas">How to use the atlas</h2>
+<p>For any interface, name the <strong>source, tissue boundary, destination, collection interval and denominator</strong>. Finding a molecule inside a cell establishes uptake. Finding it in a separate receiver supports passage. Recovering a known mass per unit time adds a rate. If the receiver drains back to the reservoir, the material still belongs to the circuit.</p>
+<p><strong>Resistance and permeability.</strong> Electrical resistance describes opposition to ionic current. An area-normalized value is commonly reported in Ω·cm². For apparent permeability, divide a tracer’s rate of arrival in the receiver by the exposed area and the donor–receiver concentration difference. Donor concentration alone approximates that difference when receiver concentration is negligible. Account for tracer accumulated in the receiver, sample withdrawals and the cell-free separator. Two barriers with similar electrical resistance can have different permeability to the same solute. (<a href="https://darianharrison.github.io/blog/mps-part-2/#ref-3">3</a>, <a href="https://darianharrison.github.io/blog/mps-part-2/#ref-5">5</a>)</p>
+<table><thead><tr><th>Find a question</th><th>Sampling site that matters</th></tr></thead><tbody>
+<tr><td><a href="https://darianharrison.github.io/blog/mps-part-2/#circulation-and-lymphatics">Can fluid, solutes or cells enter a vessel?</a></td><td>The lumen, its downstream collection and the space outside the vessel.</td></tr>
+<tr><td><a href="https://darianharrison.github.io/blog/mps-part-2/#gut-and-microbiome">Where was a gut compound absorbed or transformed?</a></td><td>Apical and basal sides of a named segment, with parent compound and product distinguished.</td></tr>
+<tr><td><a href="https://darianharrison.github.io/blog/mps-part-2/#liver-and-bile">Was bile transported, recovered or leaking?</a></td><td>Canaliculus, duct lumen, external collection port or surrounding matrix.</td></tr>
+<tr><td><a href="https://darianharrison.github.io/blog/mps-part-2/#digestive-pancreas">Which pancreatic or renal function was represented?</a></td><td>Pancreatic duct fluid or the <a href="https://darianharrison.github.io/blog/mps-part-2/#kidney-and-urinary-tract">kidney’s tubular and vascular compartments</a>.</td></tr>
+<tr><td><a href="https://darianharrison.github.io/blog/mps-part-2/#lung-and-airways">Did something move along an airway or across an alveolus?</a></td><td>Downstream airway surface or vascular effluent.</td></tr>
+<tr><td><a href="https://darianharrison.github.io/blog/mps-part-2/#skin-and-appendages">How did a surface or sensory interface respond?</a></td><td>Skin surface and basal receiver, <a href="https://darianharrison.github.io/blog/mps-part-2/#eye">ocular outflow</a> or <a href="https://darianharrison.github.io/blog/mps-part-2/#ear">inner-ear chamber</a>.</td></tr>
+<tr><td><a href="https://darianharrison.github.io/blog/mps-part-2/#oral-dental-and-salivary-interfaces">Was a gingival tracer measured or saliva collected?</a></td><td>Opposite endothelial compartment, spent culture medium or a defined duct outlet.</td></tr>
+</tbody></table>
+<h2 id="circulation-and-lymphatics">Circulation and lymphatics</h2>
+<p>An endothelial lining supplies a blood-facing cell surface. Connected vessels add a path from supply to drain. Wang and colleagues imaged fluorescent particles moving between side channels through self-assembled capillaries, and followed 70 kDa dextran over a 15-minute test. The particle route established a patent connection over the observed window. The dextran time course addressed leakage separately. (<a href="https://darianharrison.github.io/blog/mps-part-2/#ref-6">6</a>) For sustained perfusion, repeat the route and leak checks across the biological assay and record which vessels and devices stay open. To study endothelial function, choose a wall-specific readout such as junction-dependent permeability, adherent platelets or fibrin deposition under a documented blood and flow condition. (<a href="https://darianharrison.github.io/blog/mps-part-2/#ref-7">7</a>)</p>
+<p>In a lymphatic assay, start in the <strong>interstitium</strong>, the space around cells. Kraus and Lee controlled pressure on both sides of an initial lymphatic vessel model and measured tracer uptake and retention in its lumen. That addresses entry and retention at an initial lymphatic wall. (<a href="https://darianharrison.github.io/blog/mps-part-2/#ref-8">8</a>) Cell trafficking calls for tracking labeled cells from their origin into a named receiver. A separate collecting-vessel model recorded calcium responses in lymphatic endothelial and muscle cells under pulsatile flow. A claim about active pumping calls for wall movement or pressure generation and valve behavior. Net drainage calls for fluid and tracer recovered over time at a connected downstream outlet. (<a href="https://darianharrison.github.io/blog/mps-part-2/#ref-9">9</a>)</p>
+<h2 id="gut-and-microbiome">Gut and microbiome</h2>
+<p><strong>Esophagus and stomach.</strong> Esophageal organoids grown in esophagus-derived matrix and in Matrigel give a comparison of growth and epithelial phenotype. In a stomach preparation, Jeong and colleagues located bacteria relative to gastric mucus and studied the protective role of trefoil factor 1. The experiments address tissue support and mucosal defense. Luminal acid output, pepsin activity and meal breakdown each require sampling a different substance. (<a href="https://darianharrison.github.io/blog/mps-part-2/#ref-10">10</a>, <a href="https://darianharrison.github.io/blog/mps-part-2/#ref-11">11</a>)</p>
+<p><strong>Small intestine.</strong> For digestion, sample the apical fluid for products released from a meal substrate. For absorption, deliver the compound to the apical side and measure its appearance in the basal fluid. For intestinal first-pass metabolism, identify the parent compound and products in the relevant streams and establish where conversion occurred. Abbas and colleagues used midazolam and its 1′-hydroxylated product with separate gut-only, liver-only and combined configurations. The chemical profiles give a way to assign transformation to the relevant configuration. The estimated fraction escaping gut extraction also depends on the model used to interpret those profiles. (<a href="https://darianharrison.github.io/blog/mps-part-2/#ref-12">12</a>)</p>
+<p>A small-intestinal model can put microbes in contact with epithelium or keep them across a separator that permits soluble exchange. One donor-organoid preparation represented <strong>ileum</strong>. Investigators sampled its microbial community in luminal effluent and tested barrier passage separately. In the HuMiX configuration, adjacent chambers permitted exchange while keeping the microbes physically separate from epithelial cells. The boundary changes what it means to find a microbial product on the host side. (<a href="https://darianharrison.github.io/blog/mps-part-2/#ref-13">13</a>, <a href="https://darianharrison.github.io/blog/mps-part-2/#ref-14">14</a>, <a href="https://darianharrison.github.io/blog/mps-part-2/#ref-15">15</a>)</p>
+<p><strong>Colon and rectum.</strong> A colon-derived organoid chip provides a genuine colonic measurement. A suspendable optical sensor followed oxygen consumption in the chip with a plate reader. That measures cellular respiration under the tested conditions. Quantifying rectal water absorption would require rectal tissue and a directional water balance. A segment name, an oxygen reading and a net transport rate cannot substitute for one another. (<a href="https://darianharrison.github.io/blog/mps-part-2/#ref-16">16</a>)</p>
+<h2 id="liver-and-bile">Liver and bile</h2>
+<p>Blood-facing liver models bring a vascular or medium supply near hepatocytes. To measure synthesis, assay a product such as albumin or urea in the sampled medium. To measure catalytic activity, assay formation of a specified metabolite from its parent compound. In a recirculating primary human liver tissue chip, Ohri and colleagues followed albumin and urea and used separate probe-substrate assays for drug-metabolizing enzymes. An outlet carrying tissue culture medium provides a sample for those endpoints. A claim about a zonated liver function would need spatially matched measurements, such as local oxygen and downstream changes in enzyme activity. (<a href="https://darianharrison.github.io/blog/mps-part-2/#ref-17">17</a>)</p>
+<p><strong>Follow four distinct biliary measurements.</strong> Canaliculi are the small channels formed between the apical surfaces of neighboring hepatocytes. A fluorescent probe inside a canaliculus, a continuous anatomical route, bile acids recovered outside a culture, and leakage across a duct wall answer different questions.</p>
+<table><thead><tr><th>Experiment</th><th>What the route and readout establish</th></tr></thead><tbody>
+<tr><td>Matsui and colleagues measured probe recovery from hepatocyte canaliculi.</td><td>The preparation established local canalicular handling. Its sampling site was the canalicular compartment. (<a href="https://darianharrison.github.io/blog/mps-part-2/#ref-18">18</a>)</td></tr>
+<tr><td>Westerfield and colleagues combined adult human hepatocytes and cholangiocytes with supporting mouse fibroblasts.</td><td>Imaging followed a bile-acid analogue into ductule-like lumina. The organoid supplied an internal route between cell types. (<a href="https://darianharrison.github.io/blog/mps-part-2/#ref-19">19</a>)</td></tr>
+<tr><td>Tokito and colleagues cultured rat and human hepatocyte preparations above patterned microchannels that led to a collection port.</td><td>They recovered endogenous bile acids at the port. An engineered drain links the producing cells to the sample. A question about modification by duct-lining cells would require those cells along the route. (<a href="https://darianharrison.github.io/blog/mps-part-2/#ref-20">20</a>)</td></tr>
+<tr><td>Du and colleagues placed dextran in a cholangiocyte-lined lumen and imaged surrounding collagen.</td><td>Tracer in the collagen measured leakage across the duct wall. This is the route drawn in Figure 1. (<a href="https://darianharrison.github.io/blog/mps-part-2/#ref-2">2</a>)</td></tr>
+</tbody></table>
+<h2 id="digestive-pancreas">Digestive pancreas</h2>
+<p>Acinar cells supply digestive enzymes, and duct cells supply ion-rich fluid that carries the secretions. In the patient-derived pancreas-chip study, a duct-cell current was measured on Transwell inserts. In a separate single-channel preparation, iodide loaded into duct cells appeared in the sampled channel during a CFTR transport assay. CFTR is an epithelial ion channel. In the two-channel duct–islet preparation, the investigators sampled insulin on the islet side after a duct-side perturbation. That measurement addressed islet response. To establish digestive output, collect from the duct and measure fluid volume, bicarbonate and acinar enzyme amount or activity over time. A downstream digestive receiver also needs its own sample. (<a href="https://darianharrison.github.io/blog/mps-part-2/#ref-21">21</a>)</p>
+<h2 id="kidney-and-urinary-tract">Kidney and urinary tract</h2>
+<p>The kidney changes both the amount and the composition of a moving sample. The glomerulus passes part of the vascular load toward the urinary side. Tubules can add solutes to that stream or return them toward blood. The <a href="https://darianharrison.github.io/blog/mps-part-2/#worked-example-with-two-glomerular-outlets">worked example</a> follows Musah and colleagues' paired glomerular outlet samples. (<a href="https://darianharrison.github.io/blog/mps-part-2/#ref-1">1</a>)</p>
+<p><strong>Tubular secretion</strong> goes from the blood-facing side into the lumen. Weber and colleagues supplied para-aminohippurate and indoxyl sulfate to a surrogate vascular channel and measured appearance in proximal-tubule outflow. Probenecid added to both streams reduced passage to the luminal outflow. This supports inhibitor-sensitive secretion across the preparation. (<a href="https://darianharrison.github.io/blog/mps-part-2/#ref-22">22</a>) <strong>Tubular reabsorption</strong> runs the other way. In Lin and colleagues' printed construct, glucose movement from the proximal-tubule perfusate toward the recirculating vascular perfusate declined during inhibition of the glucose transporter SGLT2 and recovered after withdrawal. Intracellular signal would establish uptake as one step on that route. The paired perfusates give evidence about where the glucose goes. (<a href="https://darianharrison.github.io/blog/mps-part-2/#ref-23">23</a>)</p>
+<p><strong>Lower tract and collection.</strong> Separate samples can distinguish bacteria retained in bladder tissue from bacteria released into luminal wash. In a human bladder chip with urothelium and vascular endothelium under filling-like mechanical cycles, investigators imaged intracellular bacterial communities and tracked their fate during antibiotic exposure. The mechanical cycle defined the imposed filling conditions. To follow a nephron preparation all the way to excretion, identify the stream that physically leaves the circuit. An isolated loop of Henle, a collecting-duct water-channel response or a bladder wash each addresses an individual step. Testing urine concentration needs a water and solute balance across the relevant segments and a sampled terminal outlet. (<a href="https://darianharrison.github.io/blog/mps-part-2/#ref-24">24</a>)</p>
+<h2 id="lung-and-airways">Lung and airways</h2>
+<p><strong>Conducting airways</strong> move mucus and trapped material along the air-facing surface. An air–liquid interface exposes the apical side to air while medium supplies the cells below. High-speed imaging of cilia measures beats per second. Tracking particles over that surface measures movement along it. To quantify airway clearance from the device, recover the particles in a defined downstream luminal sample over time. A basal sample would instead test passage across the wall. (<a href="https://darianharrison.github.io/blog/mps-part-2/#ref-25">25</a>)</p>
+<p><strong>Alveoli</strong> put air near capillary perfusate. In Huh and colleagues' study, fluorescent particles applied on the epithelial side were recovered from vascular effluent. Passage increased under cyclic strain compared with static chip and Transwell conditions. A separate inflammatory experiment tracked neutrophils moving from the vascular channel to the alveolar surface. The receiving side and the object being tracked reverse between those assays. To measure gas exchange, pair air and perfusate inlet and outlet gas measurements with flow and an acellular device control. To measure an inhaled dose, separately account for the mass deposited on tissue and the mass remaining on device surfaces, in exhaust or in the basal receiver. (<a href="https://darianharrison.github.io/blog/mps-part-2/#ref-26">26</a>)</p>
+<h2 id="skin-and-appendages">Skin and appendages</h2>
+<p>For a topical dose, sample the named compound on the basal side and account for what remains on the surface, in the tissue and in the device. Transepidermal water loss instead follows water vapor leaving the exposed surface. Closing a wound provides a third endpoint. Shabestani Monfared and colleagues used imaging to track a gap in a fibroblast layer. Repeating a permeability test after closure would establish whether barrier function returned. (<a href="https://darianharrison.github.io/blog/mps-part-2/#ref-27">27</a>, <a href="https://darianharrison.github.io/blog/mps-part-2/#ref-28">28</a>)</p>
+<p>In the StrataChip, live imaging followed individual human basal keratinocytes as they divided or left the basal layer. Marker imaging and single-cell profiling characterized the layers and cell states that emerged. This makes the preparation useful for asking how an epidermis forms. A measured change in resistance, water loss, sweat output or sebum would answer a separate question about what that epidermis or its appendages can do. (<a href="https://darianharrison.github.io/blog/mps-part-2/#ref-29">29</a>)</p>
+<h2 id="eye">Eye</h2>
+<p><strong>Tears and cornea.</strong> A topical drop can remain in the tear film, wash away at the surface or cross the cornea. Yu and colleagues supplied 5 kDa dextran to the upper channel of a human corneal chip and sampled its lower reservoir one hour later. They reported apparent permeability of 6.63 × 10⁻⁷ cm/s with a cell-free blank. A separate resistance series reached about 862 Ω·cm² at day 14. Neither measurement uses the tear-film runoff as its sample. (<a href="https://darianharrison.github.io/blog/mps-part-2/#ref-5">5</a>)</p>
+<p><strong>Aqueous outflow.</strong> Lu and colleagues built a human trabecular meshwork–Schlemm’s canal interface, imposed a fluid-height difference and followed fluid redistribution over 12 hours. Dividing the transferred volume by time and area gave an average flux. Whole-eye outflow facility also relates flow to its pressure difference, so the normalization matters. Anterior-segment outflow, corneal permeability and posterior retinal transport need distinct preparations and receivers. (<a href="https://darianharrison.github.io/blog/mps-part-2/#ref-30">30</a>, <a href="https://darianharrison.github.io/blog/mps-part-2/#ref-31">31</a>, <a href="https://darianharrison.github.io/blog/mps-part-2/#ref-32">32</a>)</p>
+<p><strong>Retina.</strong> The outer blood–retinal barrier includes retinal pigment epithelium (RPE), with the choroidal supply on one side and photoreceptors on the other. In Achberger and colleagues' model, an independently perfused media channel supplied tissue compartments with human RPE and a retinal organoid. The authors sampled VEGF-A in the media outflow and imaged photoreceptor outer-segment material taken up by RPE. The latter route goes from photoreceptors into RPE cells. At the inner blood–retinal barrier, a blood-to-retina permeability assay would start in a retinal vascular lumen and recover a specified solute on the neural retinal side of the endothelial layer. (<a href="https://darianharrison.github.io/blog/mps-part-2/#ref-30">30</a>, <a href="https://darianharrison.github.io/blog/mps-part-2/#ref-33">33</a>)</p>
+<h2 id="ear">Ear</h2>
+<p><strong>Cochlea.</strong> A neonatal cochlear explant retains native sensory tissue. Hu and colleagues instead grew cochlear organoids from dissociated neonatal mouse sensory epithelium. Their device mixed two pumped inlet streams into six concentrations and used rhodamine to visualize delivery to the organoid chambers. Hair-cell markers and morphology were observed in those chambers. Electrical stimulation via a cochlear implant was evaluated through proliferation and the share of cells positive for a hair-cell marker. In separate exposures, cisplatin reduced viability and alpha-lipoic-acid pretreatment increased viability relative to cisplatin alone. The gradient established the route of applied medium, and the biological readouts concerned development and survival in the organoids. (<a href="https://darianharrison.github.io/blog/mps-part-2/#ref-34">34</a>)</p>
+<p><strong>Hair-cell transduction and vestibular function.</strong> In isolated mouse cochlear and utricular preparations, Kawashima and colleagues measured hair-cell currents evoked by bundle deflection and used Tmc1/Tmc2 deletion to test the channel contribution. That is a cell-level test of conversion of motion into current. An acceleration-sensing claim would need a calibrated mechanical input and a response at the intended vestibular output. Synapse counts and recorded spikes from an afferent neuron would also answer different questions. (<a href="https://darianharrison.github.io/blog/mps-part-2/#ref-35">35</a>)</p>
+<p><strong>Blood–labyrinth barrier.</strong> The stria vascularis helps maintain the potassium-rich fluid and electrical potential of the cochlea. A voltage or potassium readout across a strial epithelial preparation addresses ion handling. Passage from blood to an inner-ear fluid would require a vascular-side donor, a defined endothelial boundary and timed samples on the inner-ear side. Fluid delivered straight to the Hu organoid chambers gives known exposure to the organoids. The route bypasses the blood–labyrinth interface. (<a href="https://darianharrison.github.io/blog/mps-part-2/#ref-34">34</a>, <a href="https://darianharrison.github.io/blog/mps-part-2/#ref-36">36</a>)</p>
+<h2 id="oral-dental-and-salivary-interfaces">Oral, dental and salivary interfaces</h2>
+<h3 id="gingiva-mucosa-and-tooth">Gingiva, mucosa and tooth</h3>
+<p>Makkar and colleagues imposed flow through a gingival tissue model toward its surface and followed colonization and inflammatory responses. Jin and colleagues used a gingival chip for a different question. Smaller fluorescent dextran passed more readily through its endothelial layer than larger dextran. Their resistance comparison of cell types was performed in separate Transwells. A further gum-chip study measured a resistance change following whole-bacterium exposure. These experiments assign fluid movement, cell type and electrical response to different preparations. (<a href="https://darianharrison.github.io/blog/mps-part-2/#ref-3">3</a>, <a href="https://darianharrison.github.io/blog/mps-part-2/#ref-37">37</a>, <a href="https://darianharrison.github.io/blog/mps-part-2/#ref-38">38</a>, <a href="https://darianharrison.github.io/blog/mps-part-2/#ref-39">39</a>)</p>
+<p>An oral restorative can injure surface cells or pass through hard tissue to the pulp. Rahimi and colleagues measured local viability in a layered oral mucosa model. França and colleagues placed dentin between a cavity-facing material and pulp-side cells. Identifying the compound in timed pulp-side collections would add a transport measurement to that tissue-response experiment. In periodontal ligament studies, what reaches the tissue is a mechanical load. The tensile and compressive loads act at different boundaries. (<a href="https://darianharrison.github.io/blog/mps-part-2/#ref-40">40</a>, <a href="https://darianharrison.github.io/blog/mps-part-2/#ref-41">41</a>, <a href="https://darianharrison.github.io/blog/mps-part-2/#ref-42">42</a>)</p>
+<h3 id="salivary-glands">Salivary glands</h3>
+<p>Acinar cells produce primary saliva and ducts modify it on the way to the mouth. A protein in culture medium can come from secretory cells. Measuring the rate at which a gland supplies fluid requires a collector attached to that output.</p>
+<table><thead><tr><th>Preparation</th><th>Sample and interpretation</th></tr></thead><tbody>
+<tr><td>Human parotid microtissues on a chip</td><td>Song and colleagues imaged amylase activity in individual microwells and assayed calcium responses separately. The wells located enzyme activity. (<a href="https://darianharrison.github.io/blog/mps-part-2/#ref-43">43</a>)</td></tr>
+<tr><td>Human salivary organoids</td><td>Amylase-reactive protein in surrounding medium or culture supernatant documents protein release. Calcium imaging supplies a cellular response. These readouts use the culture as their sampling boundary. (<a href="https://darianharrison.github.io/blog/mps-part-2/#ref-44">44</a>, <a href="https://darianharrison.github.io/blog/mps-part-2/#ref-45">45</a>, <a href="https://darianharrison.github.io/blog/mps-part-2/#ref-46">46</a>)</td></tr>
+<tr><td>Human organoids transplanted into mouse glands</td><td>Stimulated flow and human-derived peptides were measured in recipient-mouse saliva. A separate tissue-chip study also used whole saliva from live mice for animal validation. (<a href="https://darianharrison.github.io/blog/mps-part-2/#ref-45">45</a>, <a href="https://darianharrison.github.io/blog/mps-part-2/#ref-47">47</a>)</td></tr>
+<tr><td>Isolated, perfused mouse glands</td><td>Kondo and colleagues collected saliva from native gland ducts into separate calibrated capillaries. Volume divided by time gave gland-specific secretion. The human-chip examples above have different collectors. (<a href="https://darianharrison.github.io/blog/mps-part-2/#ref-4">4</a>)</td></tr>
+</tbody></table>
+<h2 id="from-a-paired-sample-to-tissue-function">From a paired sample to tissue function</h2>
+<p>The same route-reading habit applies at the placenta. Separately collected maternal and fetal outflows allowed investigators to test glucose transfer against acellular and single-layer controls. In the brain, the identity of the barrier itself becomes decisive. An endothelial blood–brain barrier and an epithelial choroid plexus model put the receiver on different anatomical paths. (<a href="https://darianharrison.github.io/blog/mps-part-2/#ref-48">48</a>)</p>
+<p>The kidney outlets answer <em>where did the tracer go?</em> A force trace, a hormone sample and an antibody assay ask <em>what did the tissue do?</em> <a href="https://darianharrison.github.io/blog/mps-part-2/P03_Engineered_Tissue_Function.md">Part 3 takes up those questions, including the evidence required to show that a tissue changed its own subsequent input</a>.</p>
+<p><em>This is a selective critical review. The original literature searches were supplemented by targeted checks of primary studies, corrections and issuing-body records through 21 November 2026. Conclusions refer to the preparation, sample, comparator and use stated in each example.</em></p>
+<h2 id="references">References</h2>
+<ol>
+<li>
+<p><a id="ref-1"></a>Musah S, Mammoto A, Ferrante TC, Jeanty SSF, Hirano-Kobayashi M, Mammoto T, et al. Mature induced-pluripotent-stem-cell-derived human podocytes reconstitute kidney glomerular-capillary-wall function on a chip. Nat Biomed Eng. 2017;1:0069. <a href="https://doi.org/10.1038/s41551-017-0069">10.1038/s41551-017-0069</a></p>
+</li>
+<li>
+<p><a id="ref-2"></a>Du Y, Khandekar G, Llewellyn J, Polacheck W, Chen CS, Wells RG. A bile duct-on-a-chip with organ-level functions. Hepatology. 2020;71(4):1350–63. <a href="https://doi.org/10.1002/hep.30918">10.1002/hep.30918</a></p>
+</li>
+<li>
+<p><a id="ref-3"></a>Jin L, Kou N, An F, Gao Z, Tian T, Hui J, et al. Analyzing human periodontal soft tissue inflammation and drug responses in vitro using epithelium-capillary interface on-a-chip. Biosensors (Basel). 2022;12(5):345. <a href="https://doi.org/10.3390/bios12050345">10.3390/bios12050345</a></p>
+</li>
+<li>
+<p><a id="ref-4"></a>Kondo Y, Melvin JE, Catalan MA. Physiological cAMP-elevating secretagogues differentially regulate fluid and protein secretions in mouse submandibular and sublingual glands. Am J Physiol Cell Physiol. 2019;316(5):C690–7. <a href="https://doi.org/10.1152/ajpcell.00421.2018">10.1152/ajpcell.00421.2018</a></p>
+</li>
+<li>
+<p><a id="ref-5"></a>Yu Z, Hao R, Du J, Wu X, Chen X, Zhang Y, et al. A human cornea-on-a-chip for the study of epithelial wound healing by extracellular vesicles. iScience. 2022;25(5):104200. <a href="https://doi.org/10.1016/j.isci.2022.104200">10.1016/j.isci.2022.104200</a></p>
+</li>
+<li>
+<p><a id="ref-6"></a>Wang X, Phan DTT, Sobrino A, George SC, Hughes CCW, Lee AP. Engineering anastomosis between living capillary networks and endothelial cell-lined microfluidic channels. Lab Chip. 2016;16(2):282–90. <a href="https://doi.org/10.1039/c5lc01050k">10.1039/c5lc01050k</a></p>
+</li>
+<li>
+<p><a id="ref-7"></a>Okorie UM, Denney WS, Chatterjee MS, Neeves KB, Diamond SL. Determination of surface tissue factor thresholds that trigger coagulation at venous and arterial shear rates: amplification of 100 fM circulating tissue factor requires flow. Blood. 2008;111(7):3507–13. <a href="https://doi.org/10.1182/blood-2007-08-106229">10.1182/blood-2007-08-106229</a></p>
+</li>
+<li>
+<p><a id="ref-8"></a>Kraus S, Lee E. A human initial lymphatic chip reveals distinct mechanisms of primary lymphatic valve dysfunction in acute and chronic inflammation. Lab Chip. 2023;23(24):5180–94. <a href="https://doi.org/10.1039/d3lc00486d">10.1039/d3lc00486d</a></p>
+</li>
+<li>
+<p><a id="ref-9"></a>Selahi A, Chakraborty S, Muthuchamy M, Zawieja DC, Jain A. Intracellular calcium dynamics of lymphatic endothelial and muscle cells co-cultured in a Lymphangion-Chip under pulsatile flow. Analyst. 2022;147(13):2953–65. <a href="https://doi.org/10.1039/d2an00396a">10.1039/d2an00396a</a></p>
+</li>
+<li>
+<p><a id="ref-10"></a>Park S, Jeon EJ, Koh WG, Cho SW. Esophagus extracellular matrix with microenvironmental complexity for esophageal organoids. Bioact Mater. 2026;59:535–54. <a href="https://doi.org/10.1016/j.bioactmat.2025.12.046">10.1016/j.bioactmat.2025.12.046</a></p>
+</li>
+<li>
+<p><a id="ref-11"></a>Jeong HJ, Park JH, Kang JH, Sabaté Del Río J, Kong SH, Park TE. Organoid-based human stomach micro-physiological system to recapitulate the dynamic mucosal defense mechanism. Adv Sci (Weinh). 2023;10(27):e2300164. <a href="https://doi.org/10.1002/advs.202300164">10.1002/advs.202300164</a></p>
+</li>
+<li>
+<p><a id="ref-12"></a>Abbas Y, van Wyk M, Sze H, Christophi J, Spreen AA, Bliton RJ, et al. A primary human Gut/Liver microphysiological system to estimate human oral bioavailability. Drug Metab Dispos. 2025;53(9):100130. <a href="https://doi.org/10.1016/j.dmd.2025.100130">10.1016/j.dmd.2025.100130</a></p>
+</li>
+<li>
+<p><a id="ref-13"></a>Kim HJ, Li H, Collins JJ, Ingber DE. Contributions of microbiome and mechanical deformation to intestinal bacterial overgrowth and inflammation in a human gut-on-a-chip. Proc Natl Acad Sci U S A. 2016;113(1):E7–15. <a href="https://doi.org/10.1073/pnas.1522193112">10.1073/pnas.1522193112</a></p>
+</li>
+<li>
+<p><a id="ref-14"></a>Jalili-Firoozinezhad S, Gazzaniga FS, Calamari EL, Camacho DM, Fadel CW, Bein A, et al. A complex human gut microbiome cultured in an anaerobic intestine-on-a-chip. Nat Biomed Eng. 2019;3(7):520–31. <a href="https://doi.org/10.1038/s41551-019-0397-0">10.1038/s41551-019-0397-0</a></p>
+</li>
+<li>
+<p><a id="ref-15"></a>Shah P, Fritz JV, Glaab E, Desai MS, Greenhalgh K, Frachet A, et al. A microfluidics-based in vitro model of the gastrointestinal human–microbe interface. Nat Commun. 2016;7:11535. <a href="https://doi.org/10.1038/ncomms11535">10.1038/ncomms11535</a></p>
+</li>
+<li>
+<p><a id="ref-16"></a>Devriese S, et al. Liquid-suspendable metabolic sensors allow real-time oxygen consumption monitoring in Caco-2 and colon organoid-based gut-on-a-chip models. Biotechnology Journal, 2026. <a href="https://doi.org/10.1002/biot.70333">10.1002/biot.70333</a></p>
+</li>
+<li>
+<p><a id="ref-17"></a>Ohri S, Parekh P, Nichols L, Rajan SAP, Cirit M. Utilization of a human Liver Tissue Chip for drug-metabolizing enzyme induction studies of perpetrator and victim drugs. Drug Metab Dispos. 2025;53(1):100004. <a href="https://doi.org/10.1124/dmd.124.001497">10.1124/dmd.124.001497</a></p>
+</li>
+<li>
+<p><a id="ref-18"></a>Matsui H, Takeuchi S, Osada T, Fujii T, Sakai Y. Enhanced bile canaliculi formation enabling direct recovery of biliary metabolites of hepatocytes in 3D collagen gel microcavities. Lab Chip. 2012;12(10):1857–64. <a href="https://doi.org/10.1039/c2lc40046d">10.1039/c2lc40046d</a></p>
+</li>
+<li>
+<p><a id="ref-19"></a>Westerfield AD, et al. A 3D in vitro model of the human hepatobiliary junction. Advanced Science, 2026. <a href="https://doi.org/10.1002/advs.202514855">10.1002/advs.202514855</a></p>
+</li>
+<li>
+<p><a id="ref-20"></a>Tokito F, et al. Continuous bile excretion from polarized hepatocytes on a microchannel-patterned device. Cell Reports Physical Science, 2026. <a href="https://doi.org/10.1016/j.xcrp.2026.103229">10.1016/j.xcrp.2026.103229</a></p>
+</li>
+<li>
+<p><a id="ref-21"></a>Mun KS, Arora K, Huang Y, Yang F, Yarlagadda S, Ramananda Y, et al. Patient-derived pancreas-on-a-chip to model cystic fibrosis-related disorders. Nat Commun. 2019;10(1):3124. <a href="https://doi.org/10.1038/s41467-019-11178-w">10.1038/s41467-019-11178-w</a></p>
+</li>
+<li>
+<p><a id="ref-22"></a>Weber EJ, Chapron A, Chapron BD, Voellinger JL, Lidberg KA, Yeung CK, et al. Development of a microphysiological model of human kidney proximal tubule function. Kidney Int. 2016;90(3):627–37. <a href="https://doi.org/10.1016/j.kint.2016.06.011">10.1016/j.kint.2016.06.011</a></p>
+</li>
+<li>
+<p><a id="ref-23"></a>Lin NYC, Homan KA, Robinson SS, Kolesky DB, Duarte N, Moisan A, et al. Renal reabsorption in 3D vascularized proximal tubule models. Proc Natl Acad Sci U S A. 2019;116(12):5399–404. <a href="https://doi.org/10.1073/pnas.1815208116">10.1073/pnas.1815208116</a></p>
+</li>
+<li>
+<p><a id="ref-24"></a>Sharma K, Dhar N, Thacker VV, Simonet TM, Signorino-Gelo F, Knott GW, et al. Dynamic persistence of UPEC intracellular bacterial communities in a human bladder-chip model of urinary tract infection. eLife. 2021;10:e66481. <a href="https://doi.org/10.7554/eLife.66481">10.7554/eLife.66481</a></p>
+</li>
+<li>
+<p><a id="ref-25"></a>Nawroth JC, Roth D, van Schadewijk A, Ravi A, Maulana TI, Senger CN, et al. Breathing on chip: dynamic flow and stretch accelerate mucociliary maturation of airway epithelium in vitro. Mater Today Bio. 2023;21:100713. <a href="https://doi.org/10.1016/j.mtbio.2023.100713">10.1016/j.mtbio.2023.100713</a></p>
+</li>
+<li>
+<p><a id="ref-26"></a>Huh D, Matthews BD, Mammoto A, Montoya-Zavala M, Hsin HY, Ingber DE. Reconstituting organ-level lung functions on a chip. Science. 2010;328(5986):1662–8. <a href="https://doi.org/10.1126/science.1188302">10.1126/science.1188302</a></p>
+</li>
+<li>
+<p><a id="ref-27"></a>Ghiță-Răileanu M, Tihăuan BM, Lixandru-Petre IO, Gheorghiu GL, Gradisteanu Pircalabioru G, Cioca G, et al. Skin-on-chip: quo vadis?. APL Bioeng. 2025;9(4):041502. <a href="https://doi.org/10.1063/5.0268706">10.1063/5.0268706</a></p>
+</li>
+<li>
+<p><a id="ref-28"></a>Shabestani Monfared G, Ertl P, Rothbauer M. An on-chip wound healing assay fabricated by xurography for evaluation of dermal fibroblast cell migration and wound closure. Sci Rep. 2020;10(1):16192. <a href="https://doi.org/10.1038/s41598-020-73055-7">10.1038/s41598-020-73055-7</a></p>
+</li>
+<li>
+<p><a id="ref-29"></a>Amakor JK, et al. StrataChip: a microphysiological system to capture dynamic keratinocyte fate and mechanical transitions during human epidermal morphogenesis. npj Biomedical Innovations, 2026. <a href="https://doi.org/10.1038/s44385-026-00124-3">10.1038/s44385-026-00124-3</a></p>
+</li>
+<li>
+<p><a id="ref-30"></a>Lu R. Advances in ophthalmic organ-on-a-chip models: bridging translational gaps in disease modeling and drug screening. Int J Transl Med. 2024;4(4):710–25. <a href="https://doi.org/10.3390/ijtm4040049">10.3390/ijtm4040049</a></p>
+</li>
+<li>
+<p><a id="ref-31"></a>Tamm ER. The trabecular meshwork outflow pathways: structural and functional aspects. Exp Eye Res. 2009;88(4):648–55. <a href="https://doi.org/10.1016/j.exer.2009.02.007">10.1016/j.exer.2009.02.007</a></p>
+</li>
+<li>
+<p><a id="ref-32"></a>Lu R, et al. Human ocular fluid outflow on-chip reveals trabecular meshwork-mediated Schlemm’s canal endothelial dysfunction in steroid-induced glaucoma. Nature Cardiovascular Research, 2025. <a href="https://doi.org/10.1038/s44161-025-00704-3">10.1038/s44161-025-00704-3</a></p>
+</li>
+<li>
+<p><a id="ref-33"></a>Achberger K, Probst C, Haderspeck J, Bolz S, Rogal J, Chuchuy J, et al. Merging organoid and organ-on-a-chip technology to generate complex multi-layer tissue models in a human retina-on-a-chip platform. eLife. 2019;8:e46188. <a href="https://doi.org/10.7554/eLife.46188">10.7554/eLife.46188</a></p>
+</li>
+<li>
+<p><a id="ref-34"></a>Hu Y, Xing J, Zhang H, Pang X, Zhai Y, Cheng H, et al. Electroacoustic responsive cochlea-on-a-chip. Adv Mater. 2024;36(24):e2309002. <a href="https://doi.org/10.1002/adma.202309002">10.1002/adma.202309002</a></p>
+</li>
+<li>
+<p><a id="ref-35"></a>Kawashima Y, Géléoc GSG, Kurima K, Labay V, Lelli A, Asai Y, et al. Mechanotransduction in mouse inner ear hair cells requires transmembrane channel-like genes. J Clin Invest. 2011;121(12):4796–809. <a href="https://doi.org/10.1172/JCI60405">10.1172/JCI60405</a></p>
+</li>
+<li>
+<p><a id="ref-36"></a>Nyberg S, Abbott NJ, Shi X, Steyger PS, Dabdoub A. Delivery of therapeutics to the inner ear: the challenge of the blood-labyrinth barrier. Sci Transl Med. 2019;11(482):eaao0935. <a href="https://doi.org/10.1126/scitranslmed.aao0935">10.1126/scitranslmed.aao0935</a></p>
+</li>
+<li>
+<p><a id="ref-37"></a>Makkar H, Zhou Y, Tan KS, Lim CT, Sriram G. Modeling crevicular fluid flow and host-oral microbiome interactions in a gingival crevice-on-chip. Adv Healthc Mater. 2023;12(6):e2202376. <a href="https://doi.org/10.1002/adhm.202202376">10.1002/adhm.202202376</a></p>
+</li>
+<li>
+<p><a id="ref-38"></a>Groeger S, Doman E, Chakraborty T, Meyle J. Effects of Porphyromonas gingivalis infection on human gingival epithelial barrier function in vitro. Eur J Oral Sci. 2010;118(6):582–9. <a href="https://doi.org/10.1111/j.1600-0722.2010.00782.x">10.1111/j.1600-0722.2010.00782.x</a></p>
+</li>
+<li>
+<p><a id="ref-39"></a>Hu Q, Acharya A, Shum HC, Leung WK, Pelekos G. Gum-on-a-chip exploring host-microbe interactions: periodontal disease modeling and drug discovery. J Tissue Eng. 2025;16:20417314251314356. <a href="https://doi.org/10.1177/20417314251314356">10.1177/20417314251314356</a></p>
+</li>
+<li>
+<p><a id="ref-40"></a>Huang C, Sanaei F, Verdurmen WPR, Yang F, Ji W, Walboomers XF. The application of organs-on-a-chip in dental, oral, and craniofacial research. J Dent Res. 2023;102(4):364–75. <a href="https://doi.org/10.1177/00220345221145555">10.1177/00220345221145555</a></p>
+</li>
+<li>
+<p><a id="ref-41"></a>Rahimi C, Rahimi B, Padova D, Rooholghodos SA, Bienek DR, Luo X, et al. Oral mucosa-on-a-chip to assess layer-specific responses to bacteria and dental materials. Biomicrofluidics. 2018;12(5):054106. <a href="https://doi.org/10.1063/1.5048938">10.1063/1.5048938</a></p>
+</li>
+<li>
+<p><a id="ref-42"></a>França CM, Tahayeri A, Rodrigues NS, Ferdosian S, Puppin Rontani RM, Sereda G, et al. The tooth on a-chip: a microphysiologic model system mimicking the biologic interface of the tooth with biomaterials. Lab Chip. 2020;20(2):405–13. <a href="https://doi.org/10.1039/c9lc00915a">10.1039/c9lc00915a</a></p>
+</li>
+<li>
+<p><a id="ref-43"></a>Song Y, Uchida H, Sharipol A, Piraino L, Mereness JA, Ingalls MH, et al. Development of a functional salivary gland tissue chip with potential for high-content drug screening. Commun Biol. 2021;4(1):361. <a href="https://doi.org/10.1038/s42003-021-01876-x">10.1038/s42003-021-01876-x</a></p>
+</li>
+<li>
+<p><a id="ref-44"></a>Ehnes DD, Morishita A, Phal A, Jung HY, Lim YC, Foreman Z, et al. Human iPSC-derived salivary gland organoids model diabetic salivary gland dysfunction [preprint]. bioRxiv. 2025 Oct 3:2025.10.01.679897. <a href="https://doi.org/10.1101/2025.10.01.679897">10.1101/2025.10.01.679897</a></p>
+</li>
+<li>
+<p><a id="ref-45"></a>Zhang X, Chai Y, Qiu J, Shan X, Xie S, Sui Y, et al. Functional human salivary gland organoids for tissue regeneration in chemically defined culture systems. Cell Rep Med. 2026;7(2):102612. <a href="https://doi.org/10.1016/j.xcrm.2026.102612">10.1016/j.xcrm.2026.102612</a></p>
+</li>
+<li>
+<p><a id="ref-46"></a>Sherwood LJ, Samuel RZ, Bhamidipati SH, Nam K, Maslow F, Small T, et al. Development-inspired approach for the derivation of functional and transplantable salivary gland organoids from human pluripotent stem cells. Nat Commun. 2026;17(1):10935. <a href="https://doi.org/10.1038/s41467-026-77724-5">10.1038/s41467-026-77724-5</a></p>
+</li>
+<li>
+<p><a id="ref-47"></a>Piraino LR, Chen CY, Mereness JA, Dunman PM, Ovitt CE, Benoit DSW, et al. Salivary gland tissue chip screening identifies candidate radioprotective drugs. Commun Med (Lond). 2025;5(1):420. <a href="https://doi.org/10.1038/s43856-025-01136-7">10.1038/s43856-025-01136-7</a></p>
+</li>
+<li>
+<p><a id="ref-48"></a>Lee JS, Romero R, Han YM, Kim HC, Kim CJ, Hong JS, et al. Placenta-on-a-chip: a novel platform to study the biology of the human placenta. J Matern Fetal Neonatal Med. 2016;29(7):1046–54. <a href="https://doi.org/10.3109/14767058.2015.1038518">10.3109/14767058.2015.1038518</a></p>
+</li>
+</ol>
+
+          </div>
+        </article>
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+
+  
+  <section class="modal" id="search-modal">
+    <div class="modal-background"></div>
+    <div class="modal-card">
+      <header class="modal-card-head">
+        <p class="modal-card-title">Search</p>
+      </header>
+      <section class="modal-card-body">
+        <div class="field mb-2">
+          <div class="control">
+            <input class="input" id="search" placeholder="Search this website." type="search" />
+          </div>
+        </div>
+        <div class="search-results">
+          <div class="search-results__items"></div>
+        </div>
+      </section>
+    </div>
+    <button aria-label="close" class="modal-close is-large"></button>
+  </section>
+  
+
+
+  
+
+<section class="section">
+  <div class="container">
+    <div class="columns is-centered">
+      <div class="column is-8">
+        <nav class="level">
+              
+          <div class="level-item has-text-centered">
+            <a class="button is-black is-outlined" href="https:&#x2F;&#x2F;darianharrison.github.io&#x2F;blog&#x2F;mps-part-1&#x2F;">
+              <span class="icon mr-2">
+                <i class="fas fa-arrow-circle-left"></i>
+              </span>
+              Organ and Body-on-a-Chip systems - Part 1: How to read an organ-chip study
+            </a>
+          </div>
+           
+          <div class="level-item has-text-centered">
+            <a class="button is-black is-outlined" href="https:&#x2F;&#x2F;darianharrison.github.io&#x2F;blog&#x2F;mps-part-3&#x2F;">
+              Organ and Body-on-a-Chip systems - Part 3: What can an engineered tissue do?<span class="icon ml-2">
+                <i class="fas fa-arrow-circle-right"></i>
+              </span>
+            </a>
+          </div>
+          
+        </nav>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+  
+
+
+
+  
+  <footer class="footer py-4">
+    <div class="content has-text-centered">
+      <p>
+        © 2026 Darian Harrison
+      </p>
+    </div>
+  </footer>
+  
+
+  
+  
+  
+  
+  <script src="https://darianharrison.github.io/elasticlunr.min.js"></script>
+  <script src="https://darianharrison.github.io/search_index.en.js"></script><script src="https://darianharrison.github.io/js/site.js"></script>
+
+  
+
+
+
+
+
+  
+  
+</body>
+
+</html>

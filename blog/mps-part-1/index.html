@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1" name="viewport" />
+  <meta content="#ffffff" name="theme-color" />
+  <meta content="#da532c" name="msapplication-TileColor" />
+
+  <link rel="icon" type="image/jpeg" href="/images/psi.jpg?v=2">
+
+  <style>
+    .content img {
+        max-height: 500px;
+        width: auto;
+        display: block;
+        margin: 2rem auto;
+        border-radius: 8px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    
+    /* Small style for the navbar avatar */
+    .nav-avatar {
+        border-radius: 50%;
+        width: 32px;
+        height: 32px;
+        margin-right: 10px;
+        vertical-align: middle;
+    }
+
+    /* Fix for overflowing Markdown tables */
+    .content table {
+        display: block;
+        width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch; /* Smooth scrolling on mobile */
+    }
+  </style>
+
+  
+  
+  
+  
+  
+
+  
+
+  
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1.9.1/css/academicons.min.css" integrity="sha384-FIue+PI4SsI9XfHCz8dBLg33b0c1fMJgNU3X//L26FYbGnlSEfWmNT7zgWc2N9b6" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css" integrity="sha256-AbA177XfpSnFEvgpYu1jMygiLabzPCJCRIBtR5jGc0k=" crossorigin="anonymous">
+  <link href="https://darianharrison.github.io/deep-thought.css" rel="stylesheet" />
+  
+  
+
+  <title>
+    
+Darian Harrison | Organ and Body-on-a-Chip systems - Part 1: How to read an organ-chip study
+
+  </title>
+
+  
+  
+  
+
+  
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.15.1/dist/katex.min.css" integrity="sha384-R4558gYOUz8mP9YWpZJjofhk+zx0AS11p36HnD2ZKj/6JR5z27gSSULCNHIRReVs" crossorigin="anonymous">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.15.1/dist/katex.min.js" integrity="sha384-z1fJDqw8ZApjGO3/unPWUPsIymfsJmyrDVWC8Tv/a1HeOtGmkwNd/7xUS0Xcnvsx" crossorigin="anonymous"></script>
+
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.15.1/dist/contrib/mathtex-script-type.min.js" integrity="sha384-jiBVvJ8NGGj5n7kJaiWwWp9AjC+Yh8rhZY3GtAX8yU28azcLgoRo4oukO87g7zDT" crossorigin="anonymous"></script>
+  
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.15.1/dist/contrib/auto-render.min.js" integrity="sha384-+XBljXPPiv+OzfbB3cVmLHf4hdUFHlWNZN5spNQ7rmHTXpd7WvJum6fIACpNNfIR" crossorigin="anonymous"></script>
+  
+  
+</head>
+
+<body class="has-background-white">
+  <nav aria-label="section navigation" class="navbar is-light" role="navigation">
+    <div class="container">
+      <div class="navbar-brand">
+        <a class="navbar-item is-size-5 has-text-weight-bold" href="https:&#x2F;&#x2F;darianharrison.github.io">
+            <img src="/images/darian-harrison.jpeg" alt="Avatar" class="nav-avatar">
+            Darian Harrison
+        </a>
+        <a aria-expanded="false" aria-label="menu" class="navbar-burger burger" data-target="navMenu" role="button">
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </a>
+      </div>
+      <div class="navbar-menu" id="navMenu">
+        <div class="navbar-end has-text-centered">
+          
+            
+                <a class="navbar-item has-text-weight-semibold" href="&#x2F;">
+                Home
+                </a>
+            
+          
+          <a class="navbar-item" id="nav-search" title="Search" data-target="#search-modal">
+            <span class="icon">
+              <i class="fas fa-search"></i>
+            </span>
+          </a>
+          <a class="navbar-item" id="dark-mode" title="Switch to dark theme">
+            <span class="icon">
+              <i class="fas fa-adjust"></i>
+            </span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  
+  
+
+  
+<section class="section">
+  <div class="container">
+    <div class="columns">
+      <div class="column is-8 is-offset-2">
+        <article class="box">
+          <h1 class="title">
+            Organ and Body-on-a-Chip systems - Part 1: How to read an organ-chip study
+          </h1>
+          <p class="subtitle">Four questions connect a device, a tissue and a measurement to the claim a paper can support.</p>
+          <div class="columns is-multiline is-gapless">
+            <div class="column is-8">
+              
+<span class="icon-text has-text-grey">
+  <span class="icon">
+    <i class="fas fa-user"></i>
+  </span>
+  <span>Darian Harrison published on</span>
+  <span class="icon">
+    <i class="far fa-calendar-alt"></i>
+  </span>
+  <span><time datetime="2026-11-27T01:00:00">November 27, 2026</time></span>
+</span>
+
+            </div>
+            <div class="column is-4 has-text-right-desktop">
+              
+<span class="icon-text has-text-grey">
+  <span class="icon">
+    <i class="far fa-clock"></i>
+  </span>
+  <span>26 min,</span>
+  <span class="icon">
+    <i class="fas fa-pencil-alt"></i>
+  </span>
+  <span>5184 words</span>
+</span>
+
+            </div>
+            <div class="column">
+              
+            </div>
+            <div class="column has-text-right-desktop">
+              
+            </div>
+          </div>
+          <div class="content mt-2">
+            <p>When a drug changes a tissue on a chip, what reached the cells, what did the instrument measure, and what could a team reasonably do with the result? This five-part guide follows those questions from one interface to a linked system and a clinical-trial application.</p>
+<ol>
+<li><strong>Part 1: How to read an organ-chip study</strong> — Four questions connect a device, a tissue and a measurement to the claim a paper can support.</li>
+<li><a href="/blog/mps-part-2">Part 2: What crosses an organ interface?</a> — An atlas of barriers, transport and clearance, read from the source compartment to the place where a sample was collected.</li>
+<li><a href="/blog/mps-part-3">Part 3: What can an engineered tissue do?</a> — An atlas of force, signaling and development, from a change in hormone secretion to the evidence needed for feedback.</li>
+<li><a href="/blog/mps-part-4">Part 4: What changes when organ chips are linked?</a> — Follow a drug, a metabolite or a cell through a circuit to see what coupling adds to an experiment.</li>
+<li><a href="/blog/mps-part-5">Part 5: When should an organ-chip result change a decision?</a> — A liver safety benchmark and a peripheral-nerve trial application show how to match evidence to an action.</li>
+</ol>
+<p><em>Organ and Body-on-a-Chip systems · Part 1 of 5</em></p>
+<p>A drug disrupts the contractions of engineered human heart tissue. In Horiuchi and colleagues’ experiment, heart tissue sharing a circuit with liver cells recovered much of its contraction amplitude by the next day. Heart tissue exposed to the same starting dose on its own recovered far less. The apparatus changed what the heart encountered. To understand the result, we need to follow the drug as well as the heartbeat. We will return to this study in <a href="https://darianharrison.github.io/blog/mps-part-1/P04_Linked_Organ_Chips.md">Part 4</a>. (<a href="https://darianharrison.github.io/blog/mps-part-1/#ref-1">1</a>)</p>
+<p>An organ chip is a way of making a selected function experimentally accessible. A <strong>microphysiological system</strong> (MPS) is the broader family of engineered in vitro preparations that reproduce aspects of tissue physiology. In this guide, <strong>body-on-a-chip</strong> means a system that links tissue models to study selected interactions between them. Tissues may share a circulating fluid, or an investigator may transfer medium between them at intervals. Some studies connect separately run tissues only in a calculation. In those cases the link is computational. Which connection a paper used determines what the downstream tissue could actually encounter. (<a href="https://darianharrison.github.io/blog/mps-part-1/#ref-2">2</a>, <a href="https://darianharrison.github.io/blog/mps-part-1/#ref-3">3</a>)</p>
+<p>Four questions will take us from one device to a decision. <strong>What function is represented? What conditions reached the cells? What did the instrument record? What did the comparison establish?</strong> Try them on Kim and colleagues’ gut chip. A micrograph shows villus-like projections about 100 hours into culture. A neighboring panel includes a static Transwell. Does that mean the projections arose sooner on the chip? The answer lies in what each panel measured. (<a href="https://darianharrison.github.io/blog/mps-part-1/#ref-4">4</a>)</p>
+<p><img src="/images/2026-11-27-mps-part-1.png" alt="Two perfused channels flank a cell-lined membrane. A sample from the upper outlet reaches a detector. Calibration converts its signal to an outlet concentration." /></p>
+<p><strong>Figure 1. From device to measured function.</strong> The prepared concentration, exposure at the cell surface and concentration in the collected sample describe three different locations. Only the outlet sample goes through the detector shown here. (<a href="https://darianharrison.github.io/blog/mps-part-1/#ref-2">2</a>, <a href="https://darianharrison.github.io/blog/mps-part-1/#ref-4">4</a>)</p>
+<details>
+<summary>Full figure description</summary>
+<p><strong>Delivery.</strong> The prepared dose moves through tubing into the upper channel. The cells sit on extracellular matrix above a porous membrane. The lower channel carries its own stream. Solid arrows mark the direction of bulk flow.</p>
+<p><strong>Local conditions.</strong> Device materials can take up the compound, oxygen can exchange with the surroundings, and the support can transmit a mechanical load. A marker identifies the cell surface where exposure matters. The diagram assigns no measured concentration to that location.</p>
+<p><strong>Measurement.</strong> An upper-outlet sample supplies the detector. Its recorded signal and a relationship established with calibration standards yield an estimated concentration for that sample. The dotted connectors follow the measurement steps.</p>
+</details>
+<h2 id="what-function-is-represented">What function is represented?</h2>
+<p>Start by naming the process, anatomical region and interface. A lung chip can represent the alveolar–capillary interface, with an air-facing epithelium and a liquid-perfused endothelium across a flexible membrane. Huh and colleagues used that arrangement to study how cyclic deformation affected nanoparticle uptake and passage into the vascular channel. That description identifies the exposed surface, the route through the device and the endpoint. “Lung chip” leaves all three open. (<a href="https://darianharrison.github.io/blog/mps-part-1/#ref-5">5</a>)</p>
+<h3 id="find-the-two-sides-of-the-interface">Find the two sides of the interface</h3>
+<p>Distinguish the platform family, hardware version, assembled configuration and particular experiment. A family name leaves open which compartments were seeded, what was connected, where the perturbation entered and which outlet supplied the sample. The same format can accommodate different cells or assay routes. A plate footprint counts wells. In one published OrganoPlate configuration, 384 wells provided access to 40 three-lane culture structures. The experimental unit still depends on how the treatment was assigned. (<a href="https://darianharrison.github.io/blog/mps-part-1/#ref-2">2</a>, <a href="https://darianharrison.github.io/blog/mps-part-1/#ref-6">6</a>)</p>
+<table><thead><tr><th>Architecture</th><th>What the configuration lets you ask</th></tr></thead><tbody>
+<tr><td><strong>Stacked channels with a porous membrane</strong></td><td>Supply the two sides independently and sample what crosses. Membrane thickness, pores and coating set part of the transport path. The installed membrane’s deformation depends on how it is bonded and supported. (<a href="https://darianharrison.github.io/blog/mps-part-1/#ref-2">2</a>, <a href="https://darianharrison.github.io/blog/mps-part-1/#ref-4">4</a>, <a href="https://darianharrison.github.io/blog/mps-part-1/#ref-5">5</a>)</td></tr>
+<tr><td><strong>Side-by-side channels with a patterned gel</strong></td><td>A small ridge can pin the liquid meniscus until the gel sets. In the three-lane intestinal example, an epithelial tube forms against the gel and imaging follows tracer appearance on the other side. The gel remains part of the path. (<a href="https://darianharrison.github.io/blog/mps-part-1/#ref-6">6</a>)</td></tr>
+<tr><td><strong>Open well, insert or perfused tissue compartment</strong></td><td>Access a tissue or fluid directly, collect an outlet sample, or compare a static insert with a perfused preparation. An outlet integrates the path upstream of it. A well sample depends on the sampled location, mixing and when medium was last replaced. (<a href="https://darianharrison.github.io/blog/mps-part-1/#ref-2">2</a>)</td></tr>
+<tr><td><strong>Cell-built vessel in a gel</strong></td><td>Study transport through a living lumen and into surrounding tissue. To interpret delivery, establish which lumens connect to the inlet and outlet and which tissue regions they perfuse. (<a href="https://darianharrison.github.io/blog/mps-part-1/#ref-2">2</a>)</td></tr>
+</tbody></table>
+<p>A <strong>spheroid</strong> is a three-dimensional cellular aggregate. An <strong>organoid</strong> self-organizes to reproduce selected features of a tissue. In nervous-system research, an <strong>assembloid</strong> integrates an organoid with another organoid or with specialized cells in a self-organizing preparation. An organoid placed in a device retains its own developmental history. The device adds access to particular surfaces, control of delivery, or a way to collect an output. The name of the preparation alone tells us little about the quality of those functions. (<a href="https://darianharrison.github.io/blog/mps-part-1/#ref-2">2</a>, <a href="https://darianharrison.github.io/blog/mps-part-1/#ref-7">7</a>, <a href="https://darianharrison.github.io/blog/mps-part-1/#ref-8">8</a>)</p>
+<h3 id="establish-what-the-cells-can-do">Establish what the cells can do</h3>
+<p>Primary cells bring a donor, a tissue of origin and sometimes differentiated activity that changes after isolation. Expandable cell lines give a more standardized starting material and may carry properties of a tumor or immortalized lineage. Stem-cell derivatives make donor-specific and isogenic comparisons possible, but their state depends on differentiation and conditioning. Tissue slices preserve some native cell arrangement and extracellular matrix. Slicing and culture can change the activity being studied, so check the assay used to establish viable tissue separately from the assay for metabolism or transport. (<a href="https://darianharrison.github.io/blog/mps-part-1/#ref-2">2</a>, <a href="https://darianharrison.github.io/blog/mps-part-1/#ref-9">9</a>)</p>
+<p>The extracellular matrix (ECM) supplies attachment sites and biochemical and mechanical cues. A coating of collagen and Matrigel is part of the gut-chip preparation, and Matrigel itself is a complex murine basement-membrane extract. Matrix composition, lot and stiffness can influence how cells organize or respond. Cocultured support cells can change that environment and contribute to the measured signal. Follow the provenance of each component through the donor or line, clone, passage, preparation batch and chip. A patient-derived epithelium can be part of a mixed-donor model. A claim of autologous coculture requires a donor match for the populations it covers. (<a href="https://darianharrison.github.io/blog/mps-part-1/#ref-2">2</a>, <a href="https://darianharrison.github.io/blog/mps-part-1/#ref-4">4</a>, <a href="https://darianharrison.github.io/blog/mps-part-1/#ref-10">10</a>)</p>
+<p>Kim’s gut epithelium illustrates why provenance matters. It came from Caco-2BBE, a line derived from a human colorectal carcinoma. In this experiment the intended feature was small-intestinal architecture. The cells grew on a flexible, matrix-coated membrane above a second channel. The evidence for that feature is the structure the cells developed under these conditions. Other experiments in the paper added endothelium for a different question. (<a href="https://darianharrison.github.io/blog/mps-part-1/#ref-4">4</a>)</p>
+<p>A donor’s age and a tissue’s maturity also describe different things. Ronaldson-Bouchard and colleagues conditioned engineered heart tissues assembled with stem-cell-derived cardiomyocytes at different developmental stages. In one group, structural features including transverse tubules appeared alongside an increase in force at higher test-pacing frequencies. Those observations characterize the preparation that was tested. A donor identifier alone could never supply them. (<a href="https://darianharrison.github.io/blog/mps-part-1/#ref-11">11</a>)</p>
+<h2 id="what-conditions-reached-the-cells">What conditions reached the cells?</h2>
+<p>Flow is often reported as one number. Ask where it was determined and what the controller held fixed. A syringe pump commands volume displacement, a pressure controller imposes a pressure difference, and a rocker changes the height difference as liquid levels move. A mean inlet flow leaves open the waveform, the allocation to parallel branches, and the stress on the cells. (<a href="https://darianharrison.github.io/blog/mps-part-1/#ref-2">2</a>, <a href="https://darianharrison.github.io/blog/mps-part-1/#ref-6">6</a>, <a href="https://darianharrison.github.io/blog/mps-part-1/#ref-12">12</a>)</p>
+<p>Consider two straight, wide, shallow channels. Halve the height and leave width, length and viscosity unchanged. The result depends on what you do next. (<a href="https://darianharrison.github.io/blog/mps-part-1/#ref-13">13</a>)</p>
+<table><thead><tr><th>Hypothetical change at fixed width, length and viscosity</th><th>What happens in the wide-channel limit</th></tr></thead><tbody>
+<tr><td><strong>Halve height at fixed actual channel flow</strong></td><td>Resistance rises eightfold and the controller has to supply eight times the pressure drop. The narrower gap steepens the velocity gradient and wall shear rises fourfold.</td></tr>
+<tr><td><strong>Halve height at fixed pressure drop across the channel</strong></td><td>Flow falls to one-eighth. The decrease in flow more than offsets the direct effect of narrowing at a given flow, so wall shear falls to one-half.</td></tr>
+</tbody></table>
+<p>A bubble in one branch, a deforming wall, or a growing cell layer alters the operating geometry. The nominal residence time in one well-mixed compartment is its liquid volume divided by the flow through it. A tracer pulse tests how quickly different fractions actually traverse the installed circuit. That distinction matters for a short hormone pulse or a drug given intermittently. (<a href="https://darianharrison.github.io/blog/mps-part-1/#ref-2">2</a>, <a href="https://darianharrison.github.io/blog/mps-part-1/#ref-12">12</a>, <a href="https://darianharrison.github.io/blog/mps-part-1/#ref-13">13</a>, <a href="https://darianharrison.github.io/blog/mps-part-1/#ref-14">14</a>)</p>
+<p>Convection carries a solute with liquid. Diffusion can still limit its passage across streamlines, into a gel or down to a cell surface. Consumption can sustain an oxygen gradient even when fresh medium enters continuously. Shear acts tangentially along a surface, pressure acts normally to it, and strain describes deformation relative to a reference length. An increase in perfusion can change shear, oxygen delivery and removal of secreted molecules together. (<a href="https://darianharrison.github.io/blog/mps-part-1/#ref-12">12</a>, <a href="https://darianharrison.github.io/blog/mps-part-1/#ref-15">15</a>, <a href="https://darianharrison.github.io/blog/mps-part-1/#ref-16">16</a>)</p>
+<h3 id="follow-a-prepared-dose-through-the-circuit">Follow a prepared dose through the circuit</h3>
+<table><thead><tr><th>Quantity</th><th>Where the evidence comes from</th></tr></thead><tbody>
+<tr><td><strong>Nominal concentration</strong></td><td>Amount added divided by intended volume at the dosing point. A freshly prepared sample can check what was actually added.</td></tr>
+<tr><td><strong>Measured total concentration</strong></td><td>An assay that recovers bound and unbound parent compound in the sampled fluid. An inlet sample measures what arrived there. An outlet sample measures what passed that location and, if collected downstream, includes the intervening path.</td></tr>
+<tr><td><strong>Unbound concentration</strong></td><td>A method validated to quantify the fraction free of medium binding components. The unbound fraction is the ratio of unbound to total concentrations from matched samples.</td></tr>
+<tr><td><strong>Tissue exposure</strong></td><td>Local concentration over time at the cell surface, within a matrix or inside cells, depending on the question. Tissue extraction measures total compound in the collected tissue. Free local concentration and gradients require their own measurements or a transport estimate.</td></tr>
+</tbody></table>
+<p>These distinctions follow the compound from the reservoir through tubing and medium to the tissue. <strong>Adsorption</strong> puts compound on a surface. <strong>Absorption</strong> transfers it into the bulk material. Reversible <strong>protein binding</strong> can leave compound in the sampled medium while reducing the free concentration. <strong>Leachables</strong> move from device materials into the liquid and can contribute their own assay signal or biological effect. The tubing can account for substantial loss even when the chip itself has low uptake. In a simple hypothetical case where the tissue consistently receives half the nominal concentration as unbound drug, the same cellular half-maximal response requires twice the nominal concentration. A loss fraction that changes with dose or time can also change the curve’s shape. (<a href="https://darianharrison.github.io/blog/mps-part-1/#ref-17">17</a>, <a href="https://darianharrison.github.io/blog/mps-part-1/#ref-18">18</a>)</p>
+<p>Kemas and colleagues tested liver spheroids made from primary human hepatocytes in polydimethylsiloxane (PDMS) and thiol–ene epoxy devices of the same design. After 24 hours of exposure, they measured ATP and normalized it to vehicle-treated controls. The apparent toxicity of chlorpromazine and tamoxifen was lower in PDMS, where these compounds showed greater absorption. Acetaminophen and montelukast showed similar dose responses across the two materials. The compound-specific contrasts help tie the viability readout to delivery in this experiment. (<a href="https://darianharrison.github.io/blog/mps-part-1/#ref-19">19</a>)</p>
+<p><strong>The empty circuit is an experiment.</strong> Grindulis and colleagues loaded cell-free devices with loperamide and followed the outlet during washout. Early fractions still contained loading solution. Later fractions showed continued passage of compound. To convert a concentration into recovered mass, multiply by the volume of each collected fraction and sum the masses. To report a percentage, specify which mass was present at the start. The measured concentration history answers the carryover question even when a full mass inventory is unavailable. (<a href="https://darianharrison.github.io/blog/mps-part-1/#ref-20">20</a>)</p>
+<p>Use a cell-free device and the actual tubing, vehicle and collection schedule to establish recovery. A reference spike in the sample matrix tests loss during analysis. A live-tissue arm can then add uptake and metabolism. OECD’s second edition of <em>Good In Vitro Method Practices</em> provides a framework for documenting test-system identity, controls and performance. Device- and compound-specific recovery still comes from the experiment. (<a href="https://darianharrison.github.io/blog/mps-part-1/#ref-16">16</a>, <a href="https://darianharrison.github.io/blog/mps-part-1/#ref-17">17</a>, <a href="https://darianharrison.github.io/blog/mps-part-1/#ref-18">18</a>, <a href="https://darianharrison.github.io/blog/mps-part-1/#ref-19">19</a>, <a href="https://darianharrison.github.io/blog/mps-part-1/#ref-20">20</a>)</p>
+<h2 id="what-did-the-instrument-record">What did the instrument record?</h2>
+<p>An electrode records a potential. A camera records light. A chromatograph and mass spectrometer produce an analyte-dependent signal. Calibration, sample handling and timing connect these observations to quantities with biological meaning. In Figure 1 the detector estimates concentration in collected outlet medium. A cell-surface exposure estimate would also need information about transport along the path. (<a href="https://darianharrison.github.io/blog/mps-part-1/#ref-2">2</a>, <a href="https://darianharrison.github.io/blog/mps-part-1/#ref-21">21</a>, <a href="https://darianharrison.github.io/blog/mps-part-1/#ref-22">22</a>)</p>
+<p>Transepithelial electrical resistance (TEER) measures the opposition to ionic current across an epithelial layer and the rest of the electrical path. The same approach can be used for endothelial barriers. In a simple setup, subtract the cell-free blank from the measured resistance in ohms and multiply by the active area in cm² to report Ω·cm². Temperature, medium conductivity, electrode placement and channel geometry affect the result. Four electrodes can separate current delivery from voltage sensing. Frequency sweeps and an electrical circuit model can help resolve the layer’s contribution, provided the blank and geometry support the fit. (<a href="https://darianharrison.github.io/blog/mps-part-1/#ref-23">23</a>, <a href="https://darianharrison.github.io/blog/mps-part-1/#ref-24">24</a>)</p>
+<p>Tracer passage measures transport of a specified solute, such as fluorescent dextran of a named molecular weight. In a simple barrier assay with a defined driving concentration difference $\Delta C$, the apparent permeability is $P_{\mathrm{app}}=\dot M_{\mathrm{transfer}}/(A\Delta C)$. Here $\dot M_{\mathrm{transfer}}$ is the rate of transfer to the receiving side in mol/s, $A$ is interface area in m² and $\Delta C$ is in mol/m³. The result is in m/s. For a well-mixed, perfused receiver with no tracer entering in its feed and negligible accumulation or loss, outlet concentration times receiver flow gives the transfer rate. If the receiver accumulates tracer or samples remove it, account for those amounts. (<a href="https://darianharrison.github.io/blog/mps-part-1/#ref-25">25</a>)</p>
+<p>Greater electrical resistance and less passage of one tracer are complementary observations. Layer coverage, localized lineage markers and junctional organization help establish which cells form the interface. A restrictive layer can also have the wrong cell identity, as shown for preparations from certain stem-cell differentiation protocols labelled as brain microvascular endothelium. (<a href="https://darianharrison.github.io/blog/mps-part-1/#ref-23">23</a>, <a href="https://darianharrison.github.io/blog/mps-part-1/#ref-26">26</a>)</p>
+<table><thead><tr><th>Endpoint</th><th>Interpretation</th></tr></thead><tbody>
+<tr><td>Force</td><td>A post deflection can yield force after calibration for stiffness and location. In the cardiac study in Part 3, the actual force–frequency test used a force transducer at controlled tissue length. (<a href="https://darianharrison.github.io/blog/mps-part-1/#ref-11">11</a>)</td></tr>
+<tr><td>Secretion</td><td>In a steady, single-pass compartment with negligible storage or other losses, the net appearance rate is flow multiplied by the outlet–inlet concentration difference. A recirculating reservoir instead needs its changing inventory, sample withdrawals and replenishment. (<a href="https://darianharrison.github.io/blog/mps-part-1/#ref-2">2</a>, <a href="https://darianharrison.github.io/blog/mps-part-1/#ref-16">16</a>, <a href="https://darianharrison.github.io/blog/mps-part-1/#ref-18">18</a>)</td></tr>
+<tr><td>Localization or composition</td><td>Microscopy can place a marker within a particular cell layer. Bulk expression pools cells, whereas spatial measurements preserve some positional information. A reference-based estimate of cell composition can be tested against independent counts. (<a href="https://darianharrison.github.io/blog/mps-part-1/#ref-4">4</a>, <a href="https://darianharrison.github.io/blog/mps-part-1/#ref-27">27</a>)</td></tr>
+</tbody></table>
+<p><strong>When images become a screen.</strong> Trietsch and colleagues used an optical tracer to assess barrier integrity in a plate containing 40 microfluidic culture structures. A field, a cell and an independently treated structure each count something different. In an adjacent high-content screening study, Ringers and colleagues profiled 52 drugs in plate-based 3D spheroids. Cell-level morphology resolved differences that flattened images obscured. To judge such a screen, look for the tissue depth actually imaged, the cells that could be segmented, the independent treatment units and an orthogonal assay for the inferred phenotype. (<a href="https://darianharrison.github.io/blog/mps-part-1/#ref-6">6</a>, <a href="https://darianharrison.github.io/blog/mps-part-1/#ref-28">28</a>)</p>
+<p>The detector also has a time history. A short secretion pulse can arrive late and spread as fluid travels at different speeds across the channel and solute diffuses between streamlines. Sampling over an interval then averages the signal. A cell-free pulse through the installed path can measure the delay and broadening under matched flow. A shortening pulse in the tissue, a change in circuit transit and a change in sensor response can all change the width of an observed peak. (<a href="https://darianharrison.github.io/blog/mps-part-1/#ref-12">12</a>, <a href="https://darianharrison.github.io/blog/mps-part-1/#ref-21">21</a>)</p>
+<h2 id="what-did-the-comparison-establish">What did the comparison establish?</h2>
+<p>Read the gut-chip figure as a series of separate measurements. For each panel, find the endpoint, the comparison and the sample unit before reading across to the discussion. (<a href="https://darianharrison.github.io/blog/mps-part-1/#ref-4">4</a>)</p>
+<table><thead><tr><th>Panel in Kim et al.</th><th>Observation and the comparison it permits</th></tr></thead><tbody>
+<tr><td><strong>Fig. 1C</strong></td><td>Differential interference contrast microscopy at about 100 hours shows villus-like projections and a depression the authors identify as a crypt. The scale bar is 50 µm. The image establishes that the structures were visible by that observation. First appearance would require earlier observations and a prespecified morphology criterion. (<a href="https://darianharrison.github.io/blog/mps-part-1/#ref-4">4</a>)</td></tr>
+<tr><td><strong>Fig. 1D</strong></td><td>A confocal section shows phalloidin-labelled F-actin at the apical brush border and DAPI-labelled nuclei. The scale bar is 50 µm. Localization supports apical polarity in the imaged structures. Mucin production, junction assembly and barrier function would each require its own assay. (<a href="https://darianharrison.github.io/blog/mps-part-1/#ref-4">4</a>)</td></tr>
+<tr><td><strong>Fig. 1E and Fig. S1A</strong></td><td>Microarrays compare a static Transwell, a flowing and stretched chip, and a chip with commensals added for 72 hours. The authors clustered normalized expression profiles averaged across two biological replicates per Caco-2 culture group. The culture conditions yielded different profiles, and for the consortium condition the authors reported greater resemblance to the published ileum profiles than to duodenum or jejunum profiles. The Transwell comparison concerns the transcriptome. Villus timing would require a matched morphology comparison. (<a href="https://darianharrison.github.io/blog/mps-part-1/#ref-4">4</a>)</td></tr>
+</tbody></table>
+<p>A later study by Shin and colleagues returned to the morphology itself. When basal flow ceased, villus-like structures failed to develop, and established structures regressed. Removing or diluting basal medium in static Transwells could also induce morphogenesis. Read together, the studies lead from a striking image to a mechanism that implicates the local soluble environment. A flow setting by itself could not distinguish shear from washout. (<a href="https://darianharrison.github.io/blog/mps-part-1/#ref-4">4</a>, <a href="https://darianharrison.github.io/blog/mps-part-1/#ref-29">29</a>)</p>
+<p>The phrase <strong>biological replicate</strong> needs a noun. The RNA comparison uses biological duplicates within each cell-line culture group. The branch bootstrap result describes support for the clustering of the analyzed profiles, while donor diversity is set by the lineage sampled. In the separate injury experiment in Fig. 2D, the lesion-area count of 30 comes from 15 image fields per device across two separate experiments. The villus-height count of 50 comes from 10 cross-sectional views at each of five positions. The authors report standard errors of the mean. More fields improve the description of the sampled tissue. Independent treatment assignment sets the unit for an intervention claim. A chip can be the unit when individually treated. Several chips supplied by one treatment circuit can share the same experimental unit. (<a href="https://darianharrison.github.io/blog/mps-part-1/#ref-4">4</a>, <a href="https://darianharrison.github.io/blog/mps-part-1/#ref-30">30</a>)</p>
+<p>When reading a study, use the paper to complete these four lines.</p>
+<table><thead><tr><th>Question</th><th>What to write down</th></tr></thead><tbody>
+<tr><td>What is represented?</td><td>The <strong>function, region and interface</strong>, the origin of the cells and the properties shown after culture.</td></tr>
+<tr><td>What reached the cells?</td><td>The <strong>compartment, local condition and duration</strong>, with imposed settings, estimates and measurements identified.</td></tr>
+<tr><td>What did the instrument record?</td><td>The <strong>signal, calibration, sample location and interval</strong>, and the steps used to infer the endpoint.</td></tr>
+<tr><td>What does the comparison support?</td><td>The <strong>difference, comparator and independent unit</strong>, and the additional comparison that would answer the next causal question.</td></tr>
+</tbody></table>
+<h2 id="technical-note-on-flow-and-transport">Technical note on flow and transport</h2>
+<p>For steady, fully developed laminar flow of an incompressible Newtonian fluid in a straight, rigid rectangular channel with no slip and height $h$ smaller than width $w$, a useful resistance approximation is (<a href="https://darianharrison.github.io/blog/mps-part-1/#ref-13">13</a>)</p>
+<p>$$
+R_h \simeq \frac{12\mu L}{w h^3[1-0.63(h/w)]},
+\qquad Q=\frac{\Delta P}{R_h}.
+$$</p>
+<p>Here $L,w,h$ are in metres, viscosity $\mu$ is in Pa·s, $R_h$ is in Pa·s/m³, $\Delta P$ is in Pa and $Q$ is in m³/s. Apply the pressure drop across the segment represented by the resistance. Tubing, fittings and other channels contribute their own drops. Near entrances, sidewalls or changing geometry, the local velocity field may need a more detailed model. (<a href="https://darianharrison.github.io/blog/mps-part-1/#ref-12">12</a>, <a href="https://darianharrison.github.io/blog/mps-part-1/#ref-13">13</a>)</p>
+<p>For a wide, shallow channel ($h\ll w$), the tangential stress on the broad wall away from sidewalls is approximately $\tau_w=6\mu Q/(wh^2)$, in Pa. It comes from viscosity times the velocity gradient normal to the wall. The same approximation gives $\tau_w\simeq h\Delta P/(2L)$ when the pressure drop across the channel is specified. The two expressions describe the same flow with different quantities held fixed. (<a href="https://darianharrison.github.io/blog/mps-part-1/#ref-13">13</a>)</p>
+<p>For the Péclet number, choose the length for the question being asked. A value calculated along the channel says little about diffusion over the much shorter distance perpendicular to a cell layer. In a gel, permeability and pressure gradient determine liquid flux, while the porosity influences average pore velocity. For a consumed solute, the competing transport and reaction times determine whether an inlet value is representative of the tissue. Relevant measurements include a tracer transit curve, a local oxygen measurement or a cell-free recovery experiment. (<a href="https://darianharrison.github.io/blog/mps-part-1/#ref-12">12</a>, <a href="https://darianharrison.github.io/blog/mps-part-1/#ref-13">13</a>, <a href="https://darianharrison.github.io/blog/mps-part-1/#ref-15">15</a>, <a href="https://darianharrison.github.io/blog/mps-part-1/#ref-16">16</a>)</p>
+<p>The next question is anatomical. When a tracer leaves one stream, where does it appear? <a href="https://darianharrison.github.io/blog/mps-part-1/P02_Organ_Interfaces.md">Part 2 follows it to two kidney outlets, through a duct wall and across other organ interfaces</a>.</p>
+<p><em>This is a selective critical review. The original literature searches were supplemented by targeted checks of primary studies, corrections and issuing-body records through 21 November 2026. Conclusions refer to the preparation, sample, comparator and use stated in each example.</em></p>
+<h2 id="references">References</h2>
+<ol>
+<li>
+<p><a id="ref-1"></a>Horiuchi S, et al. An oxygen-permeable, stirrer-pump-integrated liver-heart microphysiological system enables time-resolved analysis in PK-PD relationships of metabolism-dependent cardiotoxicity. NAM Journal, 2026. <a href="https://doi.org/10.1016/j.namjnl.2026.100107">10.1016/j.namjnl.2026.100107</a></p>
+</li>
+<li>
+<p><a id="ref-2"></a>Leung CM, de Haan P, Ronaldson-Bouchard K, Kim GA, Ko J, Rho HS, et al. A guide to the organ-on-a-chip. Nat Rev Methods Primers. 2022;2:33. <a href="https://doi.org/10.1038/s43586-022-00118-6">10.1038/s43586-022-00118-6</a></p>
+</li>
+<li>
+<p><a id="ref-3"></a>Viravaidya K, Sin A, Shuler ML. Development of a microscale cell culture analog to probe naphthalene toxicity. Biotechnol Prog. 2004;20(1):316-23. <a href="https://doi.org/10.1021/bp0341996">10.1021/bp0341996</a></p>
+</li>
+<li>
+<p><a id="ref-4"></a>Kim HJ, Li H, Collins JJ, Ingber DE. Contributions of microbiome and mechanical deformation to intestinal bacterial overgrowth and inflammation in a human gut-on-a-chip. Proc Natl Acad Sci U S A. 2016;113(1):E7-15. <a href="https://doi.org/10.1073/pnas.1522193112">10.1073/pnas.1522193112</a></p>
+</li>
+<li>
+<p><a id="ref-5"></a>Huh D, Matthews BD, Mammoto A, Montoya-Zavala M, Hsin HY, Ingber DE. Reconstituting organ-level lung functions on a chip. Science. 2010;328(5986):1662-8. <a href="https://doi.org/10.1126/science.1188302">10.1126/science.1188302</a></p>
+</li>
+<li>
+<p><a id="ref-6"></a>Trietsch SJ, Naumovska E, Kurek D, Setyawati MC, Vormann MK, Wilschut KJ, et al. Membrane-free culture and real-time barrier integrity assessment of perfused intestinal epithelium tubes. Nat Commun. 2017;8(1):262. <a href="https://doi.org/10.1038/s41467-017-00259-3">10.1038/s41467-017-00259-3</a></p>
+</li>
+<li>
+<p><a id="ref-7"></a>Sato T, Vries RG, Snippert HJ, van de Wetering M, Barker N, Stange DE, et al. Single Lgr5 stem cells build crypt-villus structures in vitro without a mesenchymal niche. Nature. 2009;459(7244):262-5. <a href="https://doi.org/10.1038/nature07935">10.1038/nature07935</a></p>
+</li>
+<li>
+<p><a id="ref-8"></a>Pașca SP, et al. A nomenclature consensus for nervous system organoids and assembloids. Nature, 2022. <a href="https://doi.org/10.1038/s41586-022-05219-6">10.1038/s41586-022-05219-6</a></p>
+</li>
+<li>
+<p><a id="ref-9"></a>de Graaf IAM, Olinga P, de Jager MH, Merema MT, de Kanter R, van de Kerkhof EG, et al. Preparation and incubation of precision-cut liver and intestinal slices for application in drug metabolism and toxicity studies. Nat Protoc. 2010;5(9):1540-51. <a href="https://doi.org/10.1038/nprot.2010.111">10.1038/nprot.2010.111</a></p>
+</li>
+<li>
+<p><a id="ref-10"></a>Hughes CS, Postovit LM, Lajoie GA. Matrigel: a complex protein mixture required for optimal growth of cell culture. Proteomics. 2010;10(9):1886-90. <a href="https://doi.org/10.1002/pmic.200900758">10.1002/pmic.200900758</a></p>
+</li>
+<li>
+<p><a id="ref-11"></a>Ronaldson-Bouchard K, Ma SP, Yeager K, Chen T, Song L, Sirabella D, et al. Advanced maturation of human cardiac tissue grown from pluripotent stem cells. Nature. 2018;556(7700):239-43. <a href="https://doi.org/10.1038/s41586-018-0016-3">10.1038/s41586-018-0016-3</a></p>
+</li>
+<li>
+<p><a id="ref-12"></a>Squires TM, Quake SR. Microfluidics: fluid physics at the nanoliter scale. Rev Mod Phys. 2005;77(3):977-1026. <a href="https://doi.org/10.1103/RevModPhys.77.977">10.1103/RevModPhys.77.977</a></p>
+</li>
+<li>
+<p><a id="ref-13"></a>Bruus H. Theoretical microfluidics. Oxford: Oxford University Press; 2007. <a href="https://doi.org/10.1093/oso/9780199235087.001.0001">10.1093/oso/9780199235087.001.0001</a></p>
+</li>
+<li>
+<p><a id="ref-14"></a>Gervais T, El-Ali J, Günther A, Jensen KF. Flow-induced deformation of shallow microfluidic channels. Lab Chip. 2006;6(4):500-7. <a href="https://doi.org/10.1039/b513524a">10.1039/b513524a</a></p>
+</li>
+<li>
+<p><a id="ref-15"></a>Ingebritsen SE, Sanford WE, Neuzil CE. Groundwater in geologic processes. 2nd ed. Cambridge (UK): Cambridge University Press; 2006. <a href="https://doi.org/10.1017/9780511807855">10.1017/9780511807855</a></p>
+</li>
+<li>
+<p><a id="ref-16"></a>Grant J, Lee E, Almeida M, Kim S, LoGrande N, Goyal G, et al. Establishment of physiologically relevant oxygen gradients in microfluidic organ chips. Lab Chip. 2022;22(8):1584-93. <a href="https://doi.org/10.1039/d2lc00069e">10.1039/d2lc00069e</a></p>
+</li>
+<li>
+<p><a id="ref-17"></a>OECD. Guidance Document on Good In Vitro Method Practices (GIVIMP), second edition. OECD Publishing, 2025. <a href="https://doi.org/10.1787/5ba6777b-en">10.1787/5ba6777b-en</a></p>
+</li>
+<li>
+<p><a id="ref-18"></a>Winkler TE, Herland A. Sorption of neuropsychopharmaca in microfluidic materials for in vitro studies. ACS Appl Mater Interfaces. 2021;13(38):45161-74. <a href="https://doi.org/10.1021/acsami.1c07639">10.1021/acsami.1c07639</a></p>
+</li>
+<li>
+<p><a id="ref-19"></a>Kemas AM, Zandi Shafagh R, Taebnia N, Michel M, Preiss L, Hofmann U, et al. Compound absorption in polymer devices impairs the translatability of preclinical safety assessments. Adv Healthc Mater. 2024;13(11):e2303561. <a href="https://doi.org/10.1002/adhm.202303561">10.1002/adhm.202303561</a></p>
+</li>
+<li>
+<p><a id="ref-20"></a>Grindulis K, Matusevica NG, Kozlova V, Rimsa R, Klavins K, Mozolevskis G. Sorption and release of small molecules in PDMS and COC for Organs on chip. Sci Rep. 2025;15(1):14012. <a href="https://doi.org/10.1038/s41598-025-97111-2">10.1038/s41598-025-97111-2</a></p>
+</li>
+<li>
+<p><a id="ref-21"></a>Zhang YS, Aleman J, Shin SR, Kilic T, Kim D, Mousavi Shaegh SA, et al. Multisensor-integrated organs-on-chips platform for automated and continual in situ monitoring of organoid behaviors. Proc Natl Acad Sci U S A. 2017;114(12):E2293-302. <a href="https://doi.org/10.1073/pnas.1612906114">10.1073/pnas.1612906114</a></p>
+</li>
+<li>
+<p><a id="ref-22"></a>International Council for Harmonisation of Technical Requirements for Pharmaceuticals for Human Use. ICH harmonised guideline: validation of analytical procedures Q2(R2) [Internet]. Geneva: ICH; 2023 Nov 30 [corrected 2025; cited 2026 Nov 18]. <a href="https://database.ich.org/sites/default/files/ICH_Q2%28R2%29_Guideline_2023_1130_ErrorCorrection_2025.pdf">Source</a></p>
+</li>
+<li>
+<p><a id="ref-23"></a>Srinivasan B, Kolli AR, Esch MB, Abaci HE, Shuler ML, Hickman JJ. TEER measurement techniques for in vitro barrier model systems. J Lab Autom. 2015;20(2):107-26. <a href="https://doi.org/10.1177/2211068214561025">10.1177/2211068214561025</a></p>
+</li>
+<li>
+<p><a id="ref-24"></a>Odijk M, van der Meer AD, Levner D, Kim HJ, van der Helm MW, Segerink LI, et al. Measuring direct current trans-epithelial electrical resistance in organ-on-a-chip microsystems. Lab Chip. 2015;15(3):745-52. <a href="https://doi.org/10.1039/c4lc01219d">10.1039/c4lc01219d</a></p>
+</li>
+<li>
+<p><a id="ref-25"></a>van der Helm MW, van der Meer AD, Eijkel JCT, van den Berg A, Segerink LI. Microfluidic organ-on-chip technology for blood-brain barrier research. Tissue Barriers. 2016;4(1):e1142493. <a href="https://doi.org/10.1080/21688370.2016.1142493">10.1080/21688370.2016.1142493</a></p>
+</li>
+<li>
+<p><a id="ref-26"></a>Lu TM, Houghton S, Magdeldin T, Barcia Durán JG, Minotti AP, Snead A, et al. Pluripotent stem cell-derived epithelium misidentified as brain microvascular endothelium requires ETS factors to acquire vascular fate. Proc Natl Acad Sci U S A. 2021;118(8):e2016950118. <a href="https://doi.org/10.1073/pnas.2016950118">10.1073/pnas.2016950118</a></p>
+</li>
+<li>
+<p><a id="ref-27"></a>Menden K, Marouf M, Oller S, Dalmia A, Magruder DS, Kloiber K, et al. Deep learning-based cell composition analysis from tissue expression profiles. Sci Adv. 2020;6(30):eaba2619. <a href="https://doi.org/10.1126/sciadv.aba2619">10.1126/sciadv.aba2619</a></p>
+</li>
+<li>
+<p><a id="ref-28"></a>Ringers C, et al. High-content morphological profiling by Cell Painting in 3D spheroids. Nature Communications, 2026. <a href="https://doi.org/10.1038/s41467-026-78596-5">10.1038/s41467-026-78596-5</a></p>
+</li>
+<li>
+<p><a id="ref-29"></a>Shin W, et al. Human intestinal morphogenesis controlled by transepithelial morphogen gradient and flow-dependent physical cues in a microengineered gut-on-a-chip. iScience, 2019. <a href="https://doi.org/10.1016/j.isci.2019.04.037">10.1016/j.isci.2019.04.037</a></p>
+</li>
+<li>
+<p><a id="ref-30"></a>Lazic SE, Clarke-Williams CJ, Munafò MR. What exactly is 'N' in cell culture and animal experiments? PLoS Biol. 2018;16(4):e2005282. <a href="https://doi.org/10.1371/journal.pbio.2005282">10.1371/journal.pbio.2005282</a></p>
+</li>
+</ol>
+
+          </div>
+        </article>
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+
+  
+  <section class="modal" id="search-modal">
+    <div class="modal-background"></div>
+    <div class="modal-card">
+      <header class="modal-card-head">
+        <p class="modal-card-title">Search</p>
+      </header>
+      <section class="modal-card-body">
+        <div class="field mb-2">
+          <div class="control">
+            <input class="input" id="search" placeholder="Search this website." type="search" />
+          </div>
+        </div>
+        <div class="search-results">
+          <div class="search-results__items"></div>
+        </div>
+      </section>
+    </div>
+    <button aria-label="close" class="modal-close is-large"></button>
+  </section>
+  
+
+
+  
+
+<section class="section">
+  <div class="container">
+    <div class="columns is-centered">
+      <div class="column is-8">
+        <nav class="level">
+              
+          <div class="level-item has-text-centered">
+            <a class="button is-black is-outlined" href="https:&#x2F;&#x2F;darianharrison.github.io&#x2F;blog&#x2F;preclinical-part-3&#x2F;">
+              <span class="icon mr-2">
+                <i class="fas fa-arrow-circle-left"></i>
+              </span>
+              Preclinical Research, Part 3: Quality, Governance, and Reusable Knowledge
+            </a>
+          </div>
+           
+          <div class="level-item has-text-centered">
+            <a class="button is-black is-outlined" href="https:&#x2F;&#x2F;darianharrison.github.io&#x2F;blog&#x2F;mps-part-2&#x2F;">
+              Organ and Body-on-a-Chip systems - Part 2: What crosses an organ interface?<span class="icon ml-2">
+                <i class="fas fa-arrow-circle-right"></i>
+              </span>
+            </a>
+          </div>
+          
+        </nav>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+  
+
+
+
+  
+  <footer class="footer py-4">
+    <div class="content has-text-centered">
+      <p>
+        © 2026 Darian Harrison
+      </p>
+    </div>
+  </footer>
+  
+
+  
+  
+  
+  
+  <script src="https://darianharrison.github.io/elasticlunr.min.js"></script>
+  <script src="https://darianharrison.github.io/search_index.en.js"></script><script src="https://darianharrison.github.io/js/site.js"></script>
+
+  
+
+
+
+
+
+  
+  
+</body>
+
+</html>

@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1" name="viewport" />
+  <meta content="#ffffff" name="theme-color" />
+  <meta content="#da532c" name="msapplication-TileColor" />
+
+  <link rel="icon" type="image/jpeg" href="/images/psi.jpg?v=2">
+
+  <style>
+    .content img {
+        max-height: 500px;
+        width: auto;
+        display: block;
+        margin: 2rem auto;
+        border-radius: 8px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    
+    /* Small style for the navbar avatar */
+    .nav-avatar {
+        border-radius: 50%;
+        width: 32px;
+        height: 32px;
+        margin-right: 10px;
+        vertical-align: middle;
+    }
+
+    /* Fix for overflowing Markdown tables */
+    .content table {
+        display: block;
+        width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch; /* Smooth scrolling on mobile */
+    }
+  </style>
+
+  
+  
+  
+  
+  
+
+  
+
+  
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1.9.1/css/academicons.min.css" integrity="sha384-FIue+PI4SsI9XfHCz8dBLg33b0c1fMJgNU3X//L26FYbGnlSEfWmNT7zgWc2N9b6" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css" integrity="sha256-AbA177XfpSnFEvgpYu1jMygiLabzPCJCRIBtR5jGc0k=" crossorigin="anonymous">
+  <link href="https://darianharrison.github.io/deep-thought.css" rel="stylesheet" />
+  
+  
+
+  <title>
+    
+Darian Harrison | Organ and Body-on-a-Chip systems - Part 4: What changes when organ chips are linked?
+
+  </title>
+
+  
+  
+  
+
+  
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.15.1/dist/katex.min.css" integrity="sha384-R4558gYOUz8mP9YWpZJjofhk+zx0AS11p36HnD2ZKj/6JR5z27gSSULCNHIRReVs" crossorigin="anonymous">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.15.1/dist/katex.min.js" integrity="sha384-z1fJDqw8ZApjGO3/unPWUPsIymfsJmyrDVWC8Tv/a1HeOtGmkwNd/7xUS0Xcnvsx" crossorigin="anonymous"></script>
+
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.15.1/dist/contrib/mathtex-script-type.min.js" integrity="sha384-jiBVvJ8NGGj5n7kJaiWwWp9AjC+Yh8rhZY3GtAX8yU28azcLgoRo4oukO87g7zDT" crossorigin="anonymous"></script>
+  
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.15.1/dist/contrib/auto-render.min.js" integrity="sha384-+XBljXPPiv+OzfbB3cVmLHf4hdUFHlWNZN5spNQ7rmHTXpd7WvJum6fIACpNNfIR" crossorigin="anonymous"></script>
+  
+  
+</head>
+
+<body class="has-background-white">
+  <nav aria-label="section navigation" class="navbar is-light" role="navigation">
+    <div class="container">
+      <div class="navbar-brand">
+        <a class="navbar-item is-size-5 has-text-weight-bold" href="https:&#x2F;&#x2F;darianharrison.github.io">
+            <img src="/images/darian-harrison.jpeg" alt="Avatar" class="nav-avatar">
+            Darian Harrison
+        </a>
+        <a aria-expanded="false" aria-label="menu" class="navbar-burger burger" data-target="navMenu" role="button">
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </a>
+      </div>
+      <div class="navbar-menu" id="navMenu">
+        <div class="navbar-end has-text-centered">
+          
+            
+                <a class="navbar-item has-text-weight-semibold" href="&#x2F;">
+                Home
+                </a>
+            
+          
+          <a class="navbar-item" id="nav-search" title="Search" data-target="#search-modal">
+            <span class="icon">
+              <i class="fas fa-search"></i>
+            </span>
+          </a>
+          <a class="navbar-item" id="dark-mode" title="Switch to dark theme">
+            <span class="icon">
+              <i class="fas fa-adjust"></i>
+            </span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  
+  
+
+  
+<section class="section">
+  <div class="container">
+    <div class="columns">
+      <div class="column is-8 is-offset-2">
+        <article class="box">
+          <h1 class="title">
+            Organ and Body-on-a-Chip systems - Part 4: What changes when organ chips are linked?
+          </h1>
+          <p class="subtitle">Follow a drug, a metabolite or a cell through a circuit to see what coupling adds to an experiment.</p>
+          <div class="columns is-multiline is-gapless">
+            <div class="column is-8">
+              
+<span class="icon-text has-text-grey">
+  <span class="icon">
+    <i class="fas fa-user"></i>
+  </span>
+  <span>Darian Harrison published on</span>
+  <span class="icon">
+    <i class="far fa-calendar-alt"></i>
+  </span>
+  <span><time datetime="2026-11-27T04:00:00">November 27, 2026</time></span>
+</span>
+
+            </div>
+            <div class="column is-4 has-text-right-desktop">
+              
+<span class="icon-text has-text-grey">
+  <span class="icon">
+    <i class="far fa-clock"></i>
+  </span>
+  <span>15 min,</span>
+  <span class="icon">
+    <i class="fas fa-pencil-alt"></i>
+  </span>
+  <span>2893 words</span>
+</span>
+
+            </div>
+            <div class="column">
+              
+            </div>
+            <div class="column has-text-right-desktop">
+              
+            </div>
+          </div>
+          <div class="content mt-2">
+            <p><em>Organ and Body-on-a-Chip systems · Part 4 of 5</em></p>
+<p><a href="/blog/mps-part-1">1. Reading a study</a> · <a href="/blog/mps-part-2">2. Organ interfaces</a> · <a href="/blog/mps-part-3">3. Tissue function</a> · <strong>4. Linked systems</strong> · <a href="/blog/mps-part-5">5. Development decisions</a></p>
+<p>Four human tissues sit above a circulating stream. Put doxorubicin into the reservoir and the medium passes liver, heart, bone and skin before it returns. Now build a second circuit with the same tissues and dose, and change the boundary between each tissue and the stream. Which experiment should show the clearer cardiac injury signal? The answer depends on what actually reached the heart. (<a href="https://darianharrison.github.io/blog/mps-part-4/#ref-1">1</a>)</p>
+<h2 id="same-tissues-different-exposure">Same tissues, different exposure</h2>
+<p>Ronaldson-Bouchard and colleagues matured heart, bone, liver and skin tissues separately. In InterOrgan, each tissue sat above a porous mesh bearing endothelial cells and supporting stromal cells, with local medium above and common vascular medium below. The pump moved medium from the reservoir past the liver, heart, bone and skin interfaces and back to the reservoir. In Mixed, the mesh lacked endothelium, so local and vascular media could mix. Both linked arms used the same four tissue types, and the study also used isolated controls. Flow, fresh medium and the skin’s air–liquid interface came from the apparatus or operators. The investigators evaluated beating, albumin secretion, bone resorption-related activity and epidermal structure during the four-week maintenance experiment. Resistance across the interface persisted beneath heart, bone and skin and declined at the liver interface by week 2. (<a href="https://darianharrison.github.io/blog/mps-part-4/#ref-1">1</a>)</p>
+<p><img src="/images/2026-11-27-mps-part-4.png" alt="Two four-tissue circuits compare local media behind endothelial barriers with a mixed-medium condition. Separate panels locate the maintenance, drug, cardiac and microRNA measurements." /></p>
+<p><strong>Figure 1. What makes a linked-system result interpretable?</strong> InterOrgan and Mixed contained the same four tissue types. Their interfaces and local media differed. The four-week maintenance experiment and the separate 72-hour drug challenge used different readouts. The circulation arrows show bulk flow. (<a href="https://darianharrison.github.io/blog/mps-part-4/#ref-1">1</a>)</p>
+<details>
+<summary>Full figure description</summary>
+<p><strong>Two architectures.</strong> A pump circulates medium past liver, heart, bone and skin and back to the reservoir. In InterOrgan an endothelial barrier on a porous mesh separates each local medium from the vascular stream. The Mixed configuration allows exchange across meshes without endothelium.</p>
+<p><strong>Four-week maintenance.</strong> Tissue morphology and interface electrical resistance were among the maintenance measurements. Investigators also replaced medium. The circuit diagram shows the tissues present and the support supplied.</p>
+<p><strong>Separate 72-hour drug challenge.</strong> Doxorubicin entered the reservoir in both arms. Investigators assayed drug and metabolite in reservoir and tissue-chamber media, recorded cardiac beat frequency and troponin I release, and profiled microRNAs in heart tissue and shared perfusate. Samples anchor measured concentrations. Interpolated profiles are model outputs.</p>
+<p><strong>Attribution.</strong> Three questions remain open for the proposed microRNA route. Did the signal originate in liver, reach the heart, and change a cardiac endpoint under a matched intervention? A circulating stream permits that route without establishing it.</p>
+</details>
+<p>In the separate <strong>72-hour doxorubicin study</strong>, both linked arms received the same nominal reservoir input, <strong>30 µM</strong>. Investigators measured doxorubicin and its metabolite doxorubicinol in reservoir and tissue-chamber supernatants at <strong>1, 24 and 72 h</strong>. The reported concentration profiles, which include fitted curves, showed earlier peaks and higher concentrations in Mixed. Equal reservoir dosing therefore left cardiac exposure unmatched. At 72 hours, the investigators measured cardiac troponin I release and beat frequency and profiled microRNAs (miRNAs) in heart tissue and shared vascular perfusate. (<a href="https://darianharrison.github.io/blog/mps-part-4/#ref-1">1</a>)</p>
+<p>Post-treatment microRNA profiles in heart tissue and shared vascular medium could be compared with published clinical profiles. That comparison can identify a pattern worth pursuing. To assign the pattern to a liver-to-heart signal, three additional observations matter. Which tissue produced the candidate microRNA? Did it reach the heart? Would changing its delivery change the cardiac response at comparable drug exposure? This design changed the barrier and the organization of local media together. The shared perfusate mixed contributions from several tissues. (<a href="https://darianharrison.github.io/blog/mps-part-4/#ref-1">1</a>)</p>
+<p>One experiment in the same paper shows what stronger evidence for a route looks like. After localized cardiac cryoinjury, investigators tracked circulating monocytes entering injured heart tissue within 24 hours. Here the object that traveled was a labeled cell and the receiving site was observed directly. The drug experiment measured heart function very well, but that provides a different kind of evidence from tracing a molecular messenger. (<a href="https://darianharrison.github.io/blog/mps-part-4/#ref-1">1</a>)</p>
+<h2 id="what-does-it-mean-to-link-two-organs">What does it mean to link two organs?</h2>
+<table><thead><tr><th>Connection</th><th>What a downstream tissue receives</th><th>What to check in the paper</th></tr></thead><tbody>
+<tr><td>One-way transfer</td><td>Medium previously exposed to an upstream tissue.</td><td>Collection time, dilution and an upstream-medium or bypass control. A one-way path can carry a signal to the recipient. (<a href="https://darianharrison.github.io/blog/mps-part-4/#ref-2">2</a>)</td></tr>
+<tr><td>Continuous circulation</td><td>Medium that can revisit the same tissue after mixing and exchange.</td><td>Reservoir volume, flow split, tissue interfaces and where the sample enters the circuit. (<a href="https://darianharrison.github.io/blog/mps-part-4/#ref-1">1</a>, <a href="https://darianharrison.github.io/blog/mps-part-4/#ref-3">3</a>)</td></tr>
+<tr><td>Timed robotic transfer</td><td>Discrete aliquots exchanged between locally perfused devices.</td><td>Transfer fractions and interval. A simulation can interpolate between transfers. (<a href="https://darianharrison.github.io/blog/mps-part-4/#ref-4">4</a>)</td></tr>
+<tr><td>Computational connection</td><td>A calculated input based on data from a separate experiment.</td><td>Which observations set the parameters and which were reserved for testing. (<a href="https://darianharrison.github.io/blog/mps-part-4/#ref-4">4</a>, <a href="https://darianharrison.github.io/blog/mps-part-4/#ref-5">5</a>)</td></tr>
+</tbody></table>
+<p>A <strong>body-on-a-chip</strong> experiment therefore has both a physical map and a list of functions supplied from outside. A pump moves medium. An investigator can replace fluid, add hormones or maintain an air-facing surface. Edington and colleagues linked four, seven and ten tissues in different runs monitored for two, three and four weeks, respectively. Individual functions had different trajectories, and parts of the largest preparation required replenishment. Naming the surviving function is more informative than attaching one lifetime to the entire system. (<a href="https://darianharrison.github.io/blog/mps-part-4/#ref-6">6</a>)</p>
+<h2 id="a-heart-only-comparison-that-changes-the-interpretation">A heart-only comparison that changes the interpretation</h2>
+<p>Return to the terfenadine experiment that opened this guide. Horiuchi and colleagues monitored engineered human heart tissues either alone or sharing a circuit with primary human hepatocytes. They recorded contractile motion and measured parent drug and its metabolite, fexofenadine. At a nominal <strong>1 µM</strong> terfenadine, contraction amplitude at 24 hours was about <strong>70% of baseline in the co-culture</strong> and <strong>8% in heart tissue alone</strong>. The parent compound also fell below the detection limit by 24 hours in the co-culture. At a higher starting concentration, recovery was slower and incomplete over the same observation period. (<a href="https://darianharrison.github.io/blog/mps-part-4/#ref-7">7</a>)</p>
+<p>The heart-only arm tells us what heart tissue did at the same starting dose. The chemical measurements show how the exposure diverged once the liver was present. This supports metabolism-associated attenuation of a cardiac effect in this preparation. Predicting clinical arrhythmia for a new compound would require additional drugs, physiological exposure estimates and independent outcome data. (<a href="https://darianharrison.github.io/blog/mps-part-4/#ref-7">7</a>)</p>
+<h2 id="from-gut-lumen-nicotine-to-human-plasma">From gut-lumen nicotine to human plasma</h2>
+<p>Herland and colleagues used gut, liver and kidney chips to ask a different question. Could a set of measured chip concentrations inform a model of human plasma exposure? The local channels were perfused, but a robot moved aliquots between chips through a mixing reservoir at 12-hour intervals. Some gut vascular effluent went to the liver. The kidney’s proximal-tubule-side feed included an imposed filtration surrogate. The system had no glomerulus of its own. (<a href="https://darianharrison.github.io/blog/mps-part-4/#ref-4">4</a>)</p>
+<table><thead><tr><th>Step</th><th>Quantity and inference</th></tr></thead><tbody>
+<tr><td><strong>Measured in the device</strong></td><td>With nicotine in the gut lumen, investigators measured it in sampled outlets and mixed reservoir medium. The measured reservoir peak was <strong>0.8 ± 0.08 µM</strong>. Cotinine was measured in liver-side effluent. These are physical samples from three independent linked systems. (<a href="https://darianharrison.github.io/blog/mps-part-4/#ref-4">4</a>)</td></tr>
+<tr><td><strong>Estimated for chip operation</strong></td><td>Single-chip transport data, cell-free loss experiments and literature inputs informed a compartment model. A continuous-flow reconstruction estimated what happened between physical transfers. Loss into device material and chemical conversion are different terms in the balance. (<a href="https://darianharrison.github.io/blog/mps-part-4/#ref-4">4</a>)</td></tr>
+<tr><td><strong>Fitted at human scale</strong></td><td>Gut and kidney areas, liver biomass, flows and distribution volume were rescaled. Human gum data informed the input and tuning. A 34% model-loss term gave the best fit in a parameter sweep. Its value belongs to that scaled model. (<a href="https://darianharrison.github.io/blog/mps-part-4/#ref-4">4</a>, <a href="https://darianharrison.github.io/blog/mps-part-4/#ref-8">8</a>)</td></tr>
+<tr><td><strong>Compared with human plasma</strong></td><td>Two scaled gum curves peaked at <strong>0.050 and 0.054 µM</strong>. Herland’s clinical comparison column gives <strong>0.052 µM</strong>. The scaled rise half-times were roughly <strong>20 minutes</strong>, against <strong>10.6 minutes</strong> estimated from the human curve. The peak agreed more closely than the timing. (<a href="https://darianharrison.github.io/blog/mps-part-4/#ref-4">4</a>, <a href="https://darianharrison.github.io/blog/mps-part-4/#ref-8">8</a>)</td></tr>
+</tbody></table>
+<p>Digard’s original crossover study reports the gum plasma peak as <strong>9.1 ng/mL</strong>, about <strong>0.056 µM</strong> using nicotine’s molar mass. Herland’s clinical column and Digard’s observation are separately reported values. The gum data used in the comparison also informed the scaling. A prospective test would fix the model first, then compare its estimates with observations that played no role in calibration. This is what the word <em>prediction</em> asks us to establish when the claim moves beyond reconstruction. (<a href="https://darianharrison.github.io/blog/mps-part-4/#ref-4">4</a>, <a href="https://darianharrison.github.io/blog/mps-part-4/#ref-8">8</a>)</p>
+<h2 id="assigning-a-chemical-change-to-an-organ">Assigning a chemical change to an organ</h2>
+<p>Abbas and colleagues sampled gut-apical and circulating liver-compartment media over 72 hours in coupled, gut-only and liver-only preparations. Parent midazolam and its hydroxylated product constrained estimates of intestinal and hepatic metabolism. Because a circulating chamber mixes inputs and outputs, stage-specific clearance came from fitting the concentration histories. A timed, separately sampled hepatic inlet and outlet would provide a different measurement. (<a href="https://darianharrison.github.io/blog/mps-part-4/#ref-9">9</a>)</p>
+<p>In a related diclofenac system, Tsamandouras and colleagues compared gut-only, liver-only and coupled preparations. Feng and Hedtrich later showed why matching a chamber-volume ratio can still leave circulation times and clearance relative to flow far from the human system. Before moving a result between scales, identify which quantity the comparison preserves. Tissue capacity, exposure history and residence time can each matter for a different question. (<a href="https://darianharrison.github.io/blog/mps-part-4/#ref-3">3</a>, <a href="https://darianharrison.github.io/blog/mps-part-4/#ref-5">5</a>)</p>
+<h2 id="arrival-preference-and-a-difference-between-effects">Arrival, preference and a difference between effects</h2>
+<p>Skardal and colleagues circulated medium between a gut construct containing fluorescent HCT-116 colorectal cancer cells and a liver construct. The labeled cells appeared in the circulation around day 14, colonized the downstream liver construct by day 18 in the reported time course, and occupied an increasing share of the imaged liver area through day 24. A run with SW480 colorectal cells showed growth in the original construct without detectable shedding or a downstream fluorescent signal. The two-tissue experiment establishes arrival and supports outgrowth at its sole destination. (<a href="https://darianharrison.github.io/blog/mps-part-4/#ref-10">10</a>)</p>
+<p>Aleman and Skardal later used a colorectal construct with liver, lung and endothelial destinations to compare where HCT-116 cells engrafted. Their image analysis separated cells inside each construct from cells around its edge. Fig. 4 found no significant difference in liver versus lung engraftment. A separate day-10 trend around the lung periphery was also statistically inconclusive. The destination comparison is specific to the constructs and conditions tested. (<a href="https://darianharrison.github.io/blog/mps-part-4/#ref-11">11</a>)</p>
+<p>Aleman and colleagues sent liver-conditioned medium to pancreatic islets in a one-way system. Under a metabolic challenge, the insulin secretion ratio at high versus low glucose declined significantly in the linked arm. The standalone islet arm showed no significant change. A direct comparison of the two change estimates, with uncertainty, would establish how much the liver connection modified the response. A significant result in one arm and a nonsignificant result in another do not, on their own, perform that comparison. (<a href="https://darianharrison.github.io/blog/mps-part-4/#ref-2">2</a>)</p>
+<p><strong>A single-organ comparison makes the distinction visible.</strong> Lidberg and colleagues challenged kidney tubules with serum in spaceflight and ground conditions. IL-6 increased in each setting. The direct test of whether flight changed the serum effect gave <em>p</em> = 0.073. The two questions use the same measurements and different contrasts. An estimated interaction with its uncertainty is what a linked versus standalone comparison needs, too. (<a href="https://darianharrison.github.io/blog/mps-part-4/#ref-12">12</a>)</p>
+<h2 id="a-worksheet-for-a-linked-experiment">A worksheet for a linked experiment</h2>
+<p>Choose one experiment and name the decision it is meant to inform. Record the paper version, figure or table, and run or treatment group so each answer refers to the same preparation.</p>
+<table><thead><tr><th>Question</th><th>What to record</th></tr></thead><tbody>
+<tr><td><strong>What was connected?</strong></td><td>List the tissues, cell sources and compartments present. Draw each physical connection and its direction. Identify separately run preparations and computational links.</td></tr>
+<tr><td><strong>What did the apparatus supply?</strong></td><td>Record flow, oxygenation, local and shared media, replacement or waste removal, timed inputs and temperature. Name the physiological functions supplied externally or absent.</td></tr>
+<tr><td><strong>What moved and where was it sampled?</strong></td><td>Trace the administered dose to the receiving tissue. Name the compound, metabolite, particle, cell or signal. Record the inlet, outlet, reservoir or tissue, sample matrix and collection time. Identify unmeasured routes and material losses.</td></tr>
+<tr><td><strong>Which comparator tests coupling?</strong></td><td>Record what changed between arms. Look for an exposure-matched isolated, bypassed, blocked or rescued arm. A vehicle comparison tests the challenge. Changes in medium and flow can each alter a response.</td></tr>
+<tr><td><strong>What was measured or modeled?</strong></td><td>Record the endpoint, assay, units, effect estimate and uncertainty. Count independent donors, chips and repeated samples separately and record exclusions. For a calculation, list inputs, fitted quantities and observations held out for testing.</td></tr>
+<tr><td><strong>Which missing observation would change the conclusion?</strong></td><td>Name the smallest decisive addition, such as a recipient inlet sample, matched uncoupled control, recovery measurement or prospective external test. For a positive or null result, record the population, duration, contrast and precision needed to extend the inference.</td></tr>
+</tbody></table>
+<p>Part 1 followed exposure to a cell. Parts 2 and 3 located a sample and established a function. The extra work in a linked system is to show how one tissue changed the conditions or response in another. When a study can do that, the next question is practical. <a href="https://darianharrison.github.io/blog/mps-part-4/P05_From_Evidence_to_Decision.md">Part 5 asks which drug-development decision the evidence can justify</a>.</p>
+<p><em>This is a selective critical review. The original literature searches were supplemented by targeted checks of primary studies, corrections and issuing-body records through 27 November 2026. Conclusions refer to the preparation, sample, comparator and use stated in each example.</em></p>
+<h2 id="references">References</h2>
+<ol>
+<li>
+<p><a id="ref-1"></a>Ronaldson-Bouchard K, Teles D, Yeager K, Tavakol DN, Zhao Y, Chramiec A, et al. A multi-organ chip with matured tissue niches linked by vascular flow. Nat Biomed Eng. 2022;6(4):351–371. <a href="https://doi.org/10.1038/s41551-022-00882-6">10.1038/s41551-022-00882-6</a></p>
+</li>
+<li>
+<p><a id="ref-2"></a>Aleman J, Ravikumar K, Wiegand C, Schurdak ME, Vernetti L, Gavlock D, et al. A metabolic dysfunction-associated steatotic liver acinus biomimetic induces pancreatic islet dysfunction in a coupled microphysiology system. Commun Biol. 2024;7(1):1317. <a href="https://doi.org/10.1038/s42003-024-07006-7">10.1038/s42003-024-07006-7</a></p>
+</li>
+<li>
+<p><a id="ref-3"></a>Tsamandouras N, Chen WLK, Edington CD, Stokes CL, Griffith LG, Cirit M. Integrated gut and liver microphysiological systems for quantitative in vitro pharmacokinetic studies. AAPS J. 2017;19(5):1499–1512. <a href="https://doi.org/10.1208/s12248-017-0122-4">10.1208/s12248-017-0122-4</a></p>
+</li>
+<li>
+<p><a id="ref-4"></a>Herland A, Maoz BM, Das D, Somayaji MR, Prantil-Baun R, Novak R, et al. Quantitative prediction of human pharmacokinetic responses to drugs via fluidically coupled vascularized organ chips. Nat Biomed Eng. 2020;4(4):421–436. <a href="https://doi.org/10.1038/s41551-019-0498-9">10.1038/s41551-019-0498-9</a></p>
+</li>
+<li>
+<p><a id="ref-5"></a>Feng JJ, Hedtrich S. A similarity scaling approach for organ-on-chip devices. Lab Chip. 2022;22(19):3663–3667. <a href="https://doi.org/10.1039/D2LC00641C">10.1039/D2LC00641C</a></p>
+</li>
+<li>
+<p><a id="ref-6"></a>Edington CD, Chen WLK, Geishecker E, Kassis T, Soenksen LR, Bhushan BM, et al. Interconnected microphysiological systems for quantitative biology and pharmacology studies. Sci Rep. 2018;8(1):4530. <a href="https://doi.org/10.1038/s41598-018-22749-0">10.1038/s41598-018-22749-0</a></p>
+</li>
+<li>
+<p><a id="ref-7"></a>Horiuchi S, et al. An oxygen-permeable, stirrer-pump-integrated liver-heart microphysiological system enables time-resolved analysis in PK-PD relationships of metabolism-dependent cardiotoxicity. NAM Journal, 2026. <a href="https://doi.org/10.1016/j.namjnl.2026.100107">10.1016/j.namjnl.2026.100107</a></p>
+</li>
+<li>
+<p><a id="ref-8"></a>Digard H, Proctor C, Kulasekaran A, Malmqvist U, Richter A. Determination of nicotine absorption from multiple tobacco products and nicotine gum. Nicotine Tob Res. 2013;15(1):255–261. <a href="https://doi.org/10.1093/ntr/nts123">10.1093/ntr/nts123</a></p>
+</li>
+<li>
+<p><a id="ref-9"></a>Abbas Y, van Wyk M, Sze H, Christophi J, Spreen AA, Bliton RJ, et al. A primary human gut/liver microphysiological system to estimate human oral bioavailability. Drug Metab Dispos. 2025;53(9):100130. <a href="https://doi.org/10.1016/j.dmd.2025.100130">10.1016/j.dmd.2025.100130</a></p>
+</li>
+<li>
+<p><a id="ref-10"></a>Skardal A, Devarasetty M, Forsythe S, Atala A, Soker S. A reductionist metastasis-on-a-chip platform for in vitro tumor progression modeling and drug screening. Biotechnol Bioeng. 2016;113(9):2020–2032. <a href="https://doi.org/10.1002/bit.25950">10.1002/bit.25950</a></p>
+</li>
+<li>
+<p><a id="ref-11"></a>Aleman J, Skardal A. A multi-site metastasis-on-a-chip microphysiological system for assessing metastatic preference of cancer cells. Biotechnol Bioeng. 2019;116(4):936–944. <a href="https://doi.org/10.1002/bit.26871">10.1002/bit.26871</a></p>
+</li>
+<li>
+<p><a id="ref-12"></a>Lidberg KA, Jones-Isaac K, Yang J, Bain J, Wang L, MacDonald JW, et al. Modeling cellular responses to serum and vitamin D in microgravity using a human kidney microphysiological system. NPJ Microgravity. 2024;10(1):75. <a href="https://doi.org/10.1038/s41526-024-00415-2">10.1038/s41526-024-00415-2</a></p>
+</li>
+</ol>
+
+          </div>
+        </article>
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+
+  
+  <section class="modal" id="search-modal">
+    <div class="modal-background"></div>
+    <div class="modal-card">
+      <header class="modal-card-head">
+        <p class="modal-card-title">Search</p>
+      </header>
+      <section class="modal-card-body">
+        <div class="field mb-2">
+          <div class="control">
+            <input class="input" id="search" placeholder="Search this website." type="search" />
+          </div>
+        </div>
+        <div class="search-results">
+          <div class="search-results__items"></div>
+        </div>
+      </section>
+    </div>
+    <button aria-label="close" class="modal-close is-large"></button>
+  </section>
+  
+
+
+  
+
+<section class="section">
+  <div class="container">
+    <div class="columns is-centered">
+      <div class="column is-8">
+        <nav class="level">
+              
+          <div class="level-item has-text-centered">
+            <a class="button is-black is-outlined" href="https:&#x2F;&#x2F;darianharrison.github.io&#x2F;blog&#x2F;mps-part-3&#x2F;">
+              <span class="icon mr-2">
+                <i class="fas fa-arrow-circle-left"></i>
+              </span>
+              Organ and Body-on-a-Chip systems - Part 3: What can an engineered tissue do?
+            </a>
+          </div>
+           
+          <div class="level-item has-text-centered">
+            <a class="button is-black is-outlined" href="https:&#x2F;&#x2F;darianharrison.github.io&#x2F;blog&#x2F;mps-part-5&#x2F;">
+              Organ and Body-on-a-Chip systems - Part 5: When should an organ-chip result change a decision?<span class="icon ml-2">
+                <i class="fas fa-arrow-circle-right"></i>
+              </span>
+            </a>
+          </div>
+          
+        </nav>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+  
+
+
+
+  
+  <footer class="footer py-4">
+    <div class="content has-text-centered">
+      <p>
+        © 2026 Darian Harrison
+      </p>
+    </div>
+  </footer>
+  
+
+  
+  
+  
+  
+  <script src="https://darianharrison.github.io/elasticlunr.min.js"></script>
+  <script src="https://darianharrison.github.io/search_index.en.js"></script><script src="https://darianharrison.github.io/js/site.js"></script>
+
+  
+
+
+
+
+
+  
+  
+</body>
+
+</html>
